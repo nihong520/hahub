@@ -1,0 +1,587 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "hahub_build")
+	(symbol "TJA1103AHN_0Z"
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at 0 30.48 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "TJA1103AHN/0Z"
+			(at 0 -27.94 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "hahub:HVQFN-36_L6.0-W6.0-P0.50-BL-EP"
+			(at 0 -30.48 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5364875.pdf"
+			(at 0 -33.02 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Manufacturer" "NXP(恩智浦)"
+			(at 0 -35.56 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "MPN" "TJA1103AHN/0Z"
+			(at 0 -38.10 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC Part" "C5364875"
+			(at 0 -40.64 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "TJA1103AHN_0Z_0_1"
+			(rectangle
+				(start -36.83 22.86)
+				(end 36.83 -25.40)
+				(stroke (width 0) (type default))
+				(fill (type background))
+			)
+			(circle
+				(center -35.56 21.59)
+				(radius 0.38)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(pin unspecified line
+				(at -39.37 20.32 0)
+				(length 2.54)
+				(name "MDC"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 17.78 0)
+				(length 2.54)
+				(name "INT_N"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 15.24 0)
+				(length 2.54)
+				(name "VDD_CORE"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 12.70 0)
+				(length 2.54)
+				(name "VREGD_IN"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 10.16 0)
+				(length 2.54)
+				(name "XO"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "5"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 7.62 0)
+				(length 2.54)
+				(name "XI/CLK_IN"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "6"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 5.08 0)
+				(length 2.54)
+				(name "VREGA_IN"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "7"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 2.54 0)
+				(length 2.54)
+				(name "VREGA_OUT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "8"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 -0.00 0)
+				(length 2.54)
+				(name "VDDA_AO"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "9"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 -2.54 0)
+				(length 2.54)
+				(name "RST_N"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "10"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 -5.08 0)
+				(length 2.54)
+				(name "WAKE_IN_OUT"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "11"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 -7.62 0)
+				(length 2.54)
+				(name "INH"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "12"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 -10.16 0)
+				(length 2.54)
+				(name "VDDA_TRX"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "13"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 -12.70 0)
+				(length 2.54)
+				(name "TRX_P"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "14"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 -15.24 0)
+				(length 2.54)
+				(name "TRX_M"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "15"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 -17.78 0)
+				(length 2.54)
+				(name "VDDA_TRX"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "16"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 -20.32 0)
+				(length 2.54)
+				(name "GPIO0/TMS/CONFIG0"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "17"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at -39.37 -22.86 0)
+				(length 2.54)
+				(name "GPIO1/TDI"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "18"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 -22.86 180)
+				(length 2.54)
+				(name "RX_ER/GPIO2/TDO/CONFIG1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "19"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 -20.32 180)
+				(length 2.54)
+				(name "RXD3/GPIO3/CONFIG2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "20"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 -17.78 180)
+				(length 2.54)
+				(name "RXD2/GPIO4/CONFIG3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "21"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 -15.24 180)
+				(length 2.54)
+				(name "VDDIO"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "22"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 -12.70 180)
+				(length 2.54)
+				(name "RXD1/CONFIG4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "23"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 -10.16 180)
+				(length 2.54)
+				(name "RXD0/CONFIG5"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "24"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 -7.62 180)
+				(length 2.54)
+				(name "RX_CTL/CONFIG6"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "25"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 -5.08 180)
+				(length 2.54)
+				(name "RXC/GPIO8/TX_TCLK"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "26"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 -2.54 180)
+				(length 2.54)
+				(name "VDDIO"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "27"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 -0.00 180)
+				(length 2.54)
+				(name "TX_ER/GPIO9/TCK"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "28"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 2.54 180)
+				(length 2.54)
+				(name "TXC"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "29"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 5.08 180)
+				(length 2.54)
+				(name "TX_CTL"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "30"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 7.62 180)
+				(length 2.54)
+				(name "TXD0"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "31"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 10.16 180)
+				(length 2.54)
+				(name "TXD1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "32"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 12.70 180)
+				(length 2.54)
+				(name "TXD2/GPIO10"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "33"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 15.24 180)
+				(length 2.54)
+				(name "TXD3/GPIO11"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "34"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 17.78 180)
+				(length 2.54)
+				(name "VDDIO"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "35"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 39.37 20.32 180)
+				(length 2.54)
+				(name "MDIO"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "36"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin unspecified line
+				(at 0.00 25.40 270)
+				(length 2.54)
+				(name "EP"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "37"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+)

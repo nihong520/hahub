@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TC387TP128F300SAEKXUMA1") (type "KiCad") (uri "${KIPRJMOD}/kicad_api_libs/TC387TP128F300SAEKXUMA1.kicad_sym") (options "") (descr ""))
+)

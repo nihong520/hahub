@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "hahub")(type "KiCad")(uri "${KIPRJMOD}/lib/hahub.pretty")(options "")(descr "HAHUB 工程本地库"))
+)
