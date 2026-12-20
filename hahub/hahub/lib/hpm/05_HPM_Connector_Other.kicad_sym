@@ -1,0 +1,365 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "hahub_build")
+	(symbol "USB_Type-C"
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 21.59 1.27 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "USB_Type-C"
+			(at 11.43 1.27 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:USB-C-SMD_KH-TYPE-C-16P"
+			(at 10.16 -63.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C709357"
+			(at 10.16 -63.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 -25.4 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "KH-TYPE-C-16P"
+			(at 11.43 -60.96 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "kinghelm(金航标)"
+			(at 11.43 -57.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_description" "USB连接器"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "USB_Type-C_1_0"
+			(rectangle
+				(start 0 0)
+				(end 22.86 -54.61)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+			(pin passive line
+				(at 27.94 -52.07 180)
+				(length 5.08)
+				(name "EP"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -49.53 180)
+				(length 5.08)
+				(name "EP"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -46.99 180)
+				(length 5.08)
+				(name "EP"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -44.45 180)
+				(length 5.08)
+				(name "EP"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -12.7 180)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "A1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -15.24 180)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "A12"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -2.54 180)
+				(length 5.08)
+				(name "VBUS"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "A4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -34.29 180)
+				(length 5.08)
+				(name "CC1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "A5"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -22.86 180)
+				(length 5.08)
+				(name "DP1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "A6"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -27.94 180)
+				(length 5.08)
+				(name "DN1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "A7"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -39.37 180)
+				(length 5.08)
+				(name "SUB1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "A8"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -5.08 180)
+				(length 5.08)
+				(name "VBUS"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "A9"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -20.32 180)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "B1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -17.78 180)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "B12"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -10.16 180)
+				(length 5.08)
+				(name "VBUS"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "B4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -36.83 180)
+				(length 5.08)
+				(name "CC2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "B5"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -25.4 180)
+				(length 5.08)
+				(name "DP2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "B6"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -30.48 180)
+				(length 5.08)
+				(name "DN2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "B7"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -41.91 180)
+				(length 5.08)
+				(name "SUB2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "B8"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 -7.62 180)
+				(length 5.08)
+				(name "VBUS"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "B9"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+		(symbol "USB_Type-C_1_1"
+			(text "USB TYPE-C"
+				(at 6.35 -2.54 0)
+				(effects
+					(font (size 1.27 1.27) bold italic)
+				)
+			)
+		)
+	)
+)

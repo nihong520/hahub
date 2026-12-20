@@ -212,7 +212,7 @@
 		)
 		(uuid 03086bd2-7804-4401-a56e-730bf06bdb2e)
 	)
-	(text "VANA_LDO_3V3"
+	(text "VANA/VREFH 直接 3V3"
 		(at 35.56 46.99 0)
 		(effects
 			(font
@@ -238,7 +238,7 @@
 		)
 		(uuid 149a441d-375f-468d-b77a-c541feca8c2f)
 	)
-	(text "HAHUB"
+	(text "HPM6E8YIGN1"
 		(at 92.71 137.16 90)
 		(effects
 			(font
@@ -259,7 +259,7 @@
 		)
 		(uuid 19acb71e-3406-4b9a-a040-c791d57ba2c7)
 	)
-	(text "TSN-P2/P3\n100BASE-T1\nTJA1103A"
+	(text "TSN-P1/P3\n100BASE-T1\nTJA1103A"
 		(at 113.03 132.08 0)
 		(effects
 			(font
@@ -298,7 +298,7 @@
 		)
 		(uuid 35c2d829-f7a3-485d-a981-e23448976782)
 	)
-	(text "基于 HPM6E00FULLPORTRevB:\n1、删除 RASPBERRY-PI,\n   TFTLCD\n\n2、删除 3路 ETHERCAT\n   (含 EEPROM/LED/拨码)\n\n3、删除 CH340 和 4个按键,\n   UART0 引出到排针 J18\n\n4、TSN-P2/P3 改为\n   TJA1103A 100BASE-T1\n\n5、保留 8路CAN-FD,\n   USB2.0, TSN-P1(RJ45)"
+	(text "基于 HPM6E00FULLPORTRevB:\n1、MCU 换 HPM6E8YIGN1\n   (BGA196, 片内4MB Flash)\n\n2、删除 RASPBERRY-PI,\n   TFTLCD, 3路 ETHERCAT\n\n3、删除 CH340 和 4个按键,\n   UART0 引出到排针 J18\n\n4、TSN-P1/P3: TJA1103A\n   (不用片内PHY/TX口)\n\n5、精简: 外部Flash/RTC/\n   1V8 LDO/VANA LDO/VBAT"
 		(at 180.34 154.94 0)
 		(effects
 			(font
@@ -332,7 +332,7 @@
 		)
 		(uuid 698666e9-ad03-43a7-80b6-0b42726819e7)
 	)
-	(text "FLASH 128Mb\n"
+	(text "片内4MB FLASH\n"
 		(at 114.3 64.77 0)
 		(effects
 			(font
@@ -358,7 +358,7 @@
 		)
 		(uuid 7d185d7c-2d1f-4a51-a731-7bd7e0e0b8cd)
 	)
-	(text "LDO_1V8"
+	(text "VIO 3V3"
 		(at 35.56 54.61 0)
 		(effects
 			(font
@@ -397,7 +397,7 @@
 		)
 		(uuid a1f44efb-de91-4a03-9244-27eb25c34466)
 	)
-	(text "TSN-P1\nRJ45"
+	(text "T1 端子\nKF2EDGR x2"
 		(at 114.3 105.41 0)
 		(effects
 			(font
@@ -410,7 +410,7 @@
 		)
 		(uuid b5b9a2ef-fdb6-4b01-bc96-9163c6281a80)
 	)
-	(text "3路TSN\n交换机\nP1:TX\nP2/P3:T1"
+	(text "2路TSN\n交换机\nP1/P3:T1"
 		(at 38.1 160.02 0)
 		(effects
 			(font

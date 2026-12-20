@@ -1,0 +1,129 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "hahub_build")
+	(symbol "KF2EDGR_3.81_2P"
+		(pin_names
+			(offset 1.016)
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 3.81 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "KF2EDGR-3.81-2P"
+			(at 0 -3.81 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:CONN-TH_2P-P3.81_KF2EDGR-3.81-2P"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C441182"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "KF2EDGR-3.81-2P"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" " 品牌: KEFA(科发) "
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_description" "插拔式接线端子,弯针"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "KF2EDGR_3.81_2P_0_1"
+			(rectangle
+				(start -1.27 2.54)
+				(end 1.27 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+			(rectangle
+				(start -1.27 1.397)
+				(end 0 1.143)
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(rectangle
+				(start -1.27 -1.143)
+				(end 0 -1.397)
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+		)
+		(symbol "KF2EDGR_3.81_2P_1_1"
+			(pin passive line
+				(at -5.08 1.27 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -1.27 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+)

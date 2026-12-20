@@ -1,0 +1,805 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "hahub_build")
+	(symbol "DM-02-V"
+		(pin_names
+			(offset 1.016)
+			hide
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW"
+			(at -0.635 5.08 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "DM-02-V"
+			(at -0.635 -5.08 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:SW-SMD_DM-02-V"
+			(at 0 -6.985 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C501304"
+			(at 0 -6.985 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 3.81 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "DM-02-V"
+			(at 0 8.89 0)
+			(effects
+				(font (size 0 0))
+				hide
+			)
+		)
+		(property "Company" "圜达"
+			(at -0.635 -8.89 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "ki_description" "拨码开关"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "DM-02-V_1_1"
+			(rectangle
+				(start -5.08 -3.81)
+				(end 5.08 3.81)
+				(stroke (width 0) (type default))
+				(fill (type background))
+			)
+			(circle
+				(center -3.81 2.54)
+				(radius 0.381)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(rectangle
+				(start -2.54 -1.905)
+				(end 2.54 -0.635)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(rectangle
+				(start -2.54 0.635)
+				(end 2.54 1.905)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 0 -0.635) (xy 0 -1.905))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 0 1.905) (xy 0 0.635))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(pin input line
+				(at -7.62 1.27 0)
+				(length 2.54)
+				(name "PIN1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -1.27 0)
+				(length 2.54)
+				(name "PIN2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at 7.62 -1.27 180)
+				(length 2.54)
+				(name "PIN3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at 7.62 1.27 180)
+				(length 2.54)
+				(name "PIN4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_BLUE"
+		(pin_numbers hide)
+		(pin_names
+			(offset 1.016)
+			hide
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "LED"
+			(at -5.08 1.27 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "LED_BLUE"
+			(at 0 -3.81 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:LED0603-RD"
+			(at -1.27 -11.43 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C84266"
+			(at -1.27 -11.43 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 5.461 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "NCD0603B1"
+			(at -1.27 -8.89 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "国星光电"
+			(at -1.27 -6.35 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "LED_BLUE_1_1"
+			(polyline
+				(pts (xy -2.54 1.524) (xy -2.54 -1.524))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -1.778 2.032) (xy -3.556 3.81))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -0.762 3.048) (xy -2.54 4.826))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts
+					(xy -3.556 3.81)
+					(xy -2.54 3.302)
+					(xy -3.048 2.794)
+					(xy -3.556 3.81)
+				)
+				(stroke (width 0.1524) (type default))
+				(fill (type outline))
+			)
+			(polyline
+				(pts
+					(xy -2.54 4.826)
+					(xy -1.524 4.318)
+					(xy -2.032 3.81)
+					(xy -2.54 4.826)
+				)
+				(stroke (width 0.1524) (type default))
+				(fill (type outline))
+			)
+			(polyline
+				(pts
+					(xy 0 -1.524)
+					(xy -2.54 0)
+					(xy 0 1.524)
+					(xy 0 -1.524)
+				)
+				(stroke (width 0.1524) (type default))
+				(fill (type outline))
+			)
+			(pin input line
+				(at -6.35 0 0)
+				(length 3.81)
+				(name "K"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at 3.81 0 180)
+				(length 3.81)
+				(name "A"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_GREEN"
+		(pin_numbers hide)
+		(pin_names
+			(offset 1.016)
+			hide
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "LED"
+			(at -5.08 1.27 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "LED_GREEN"
+			(at 0 8.89 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:LED0603-RD"
+			(at 0 -3.81 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C84264"
+			(at 0 -3.81 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 5.461 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "NCD0603C1"
+			(at -1.27 -8.89 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "国星光电"
+			(at -1.27 -6.35 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at -2.54 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "LED_GREEN_1_1"
+			(polyline
+				(pts (xy -2.54 1.524) (xy -2.54 -1.524))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -1.778 2.032) (xy -3.556 3.81))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -0.762 3.048) (xy -2.54 4.826))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts
+					(xy -3.556 3.81)
+					(xy -2.54 3.302)
+					(xy -3.048 2.794)
+					(xy -3.556 3.81)
+				)
+				(stroke (width 0.1524) (type default))
+				(fill (type outline))
+			)
+			(polyline
+				(pts
+					(xy -2.54 4.826)
+					(xy -1.524 4.318)
+					(xy -2.032 3.81)
+					(xy -2.54 4.826)
+				)
+				(stroke (width 0.1524) (type default))
+				(fill (type outline))
+			)
+			(polyline
+				(pts
+					(xy 0 -1.524)
+					(xy -2.54 0)
+					(xy 0 1.524)
+					(xy 0 -1.524)
+				)
+				(stroke (width 0.1524) (type default))
+				(fill (type outline))
+			)
+			(pin input line
+				(at -6.35 0 0)
+				(length 3.81)
+				(name "K"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at 3.81 0 180)
+				(length 3.81)
+				(name "A"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+	(symbol "LED_RED"
+		(pin_numbers hide)
+		(pin_names
+			(offset 1.016)
+			hide
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "LED"
+			(at 0 10.16 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "LED_RED"
+			(at 0 13.97 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:LED0603-RD_RED"
+			(at 0 -11.43 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C84263"
+			(at 0 -11.43 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 5.461 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "NCD0603R1"
+			(at -1.27 -8.89 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "国星光电"
+			(at -1.27 -6.35 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "LED_RED_1_1"
+			(polyline
+				(pts (xy -2.54 1.524) (xy -2.54 -1.524))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -1.778 2.032) (xy -3.556 3.81))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -0.762 3.048) (xy -2.54 4.826))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts
+					(xy -3.556 3.81)
+					(xy -2.54 3.302)
+					(xy -3.048 2.794)
+					(xy -3.556 3.81)
+				)
+				(stroke (width 0.1524) (type default))
+				(fill (type outline))
+			)
+			(polyline
+				(pts
+					(xy -2.54 4.826)
+					(xy -1.524 4.318)
+					(xy -2.032 3.81)
+					(xy -2.54 4.826)
+				)
+				(stroke (width 0.1524) (type default))
+				(fill (type outline))
+			)
+			(polyline
+				(pts
+					(xy 0 -1.524)
+					(xy -2.54 0)
+					(xy 0 1.524)
+					(xy 0 -1.524)
+				)
+				(stroke (width 0.1524) (type default))
+				(fill (type outline))
+			)
+			(pin input line
+				(at -6.35 0 0)
+				(length 3.81)
+				(name "K"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at 3.81 0 180)
+				(length 3.81)
+				(name "A"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+	(symbol "轻触开关4.5mm*4.5mm*4mm"
+		(pin_names
+			(offset 1.016)
+			hide
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "SW"
+			(at 0 3.81 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "轻触开关4.5mm*4.5mm*4mm"
+			(at 0 -5.08 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:SW-SMD_4P-L4.5-W4.5-P3.00-LS7.0"
+			(at 1.27 -12.7 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C2681488"
+			(at 1.27 -12.7 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 3.9116 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "TS4540TP"
+			(at -1.27 -7.62 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "SHOU HAN(首韩)"
+			(at 0 -10.16 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(symbol "轻触开关4.5mm*4.5mm*4mm_1_1"
+			(arc
+				(start -3.81 -2.8194)
+				(mid -3.048 -3.5781)
+				(end -2.286 -2.8194)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start -3.81 0.2286)
+				(mid -3.048 -0.5301)
+				(end -2.286 0.2286)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start -2.286 -2.794)
+				(mid -3.0605 -2.0571)
+				(end -3.81 -2.8194)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start -2.286 0.254)
+				(mid -3.0605 0.9909)
+				(end -3.81 0.2286)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -5.08 -2.54) (xy -4.064 -2.54))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -5.08 0) (xy -4.064 0))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -3.81 0.254) (xy -3.81 -2.794))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 3.81 -2.794) (xy 3.81 0.254))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 5.08 -2.54) (xy 4.064 -2.54))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 5.08 0) (xy 4.064 0))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts
+					(xy -3.81 2.032)
+					(xy -3.81 1.778)
+					(xy -3.81 1.778)
+					(xy 3.81 1.778)
+					(xy 3.81 1.778)
+					(xy 3.81 2.032)
+					(xy 3.81 2.032)
+					(xy 1.016 2.032)
+					(xy 1.016 2.032)
+					(xy 1.016 2.794)
+					(xy 1.016 2.794)
+					(xy -1.016 2.794)
+					(xy -1.016 2.794)
+					(xy -1.016 2.032)
+					(xy -1.016 2.032)
+					(xy -3.81 2.032)
+				)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 2.286 -2.8194)
+				(mid 3.048 -3.5781)
+				(end 3.81 -2.8194)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 2.286 0.2286)
+				(mid 3.048 -0.5301)
+				(end 3.81 0.2286)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 3.81 -2.794)
+				(mid 3.0355 -2.0568)
+				(end 2.286 -2.8194)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 3.81 0.254)
+				(mid 3.0355 0.9912)
+				(end 2.286 0.2286)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(pin input line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+)

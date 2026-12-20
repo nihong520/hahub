@@ -1,0 +1,484 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "hahub_build")
+	(symbol "PESD2CANFD24V-QBZ"
+		(pin_names hide)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 10.16 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "PESD2CANFD24V-QBZ"
+			(at 0 12.7 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:DFN1110-3_L1.1-W1.0-BR"
+			(at -8.89 -12.7 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+				hide
+			)
+		)
+		(property "LCSC" "C3701298"
+			(at -8.89 -12.7 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 3.175 -3.175 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "PESD2CANFD24V-QBZ"
+			(at 1.27 -7.62 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "Nexperia"
+			(at 1.27 -10.16 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_keywords" "can esd protection suppression transient"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_description" "静电放电(ESD)保护器件"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "PESD2CANFD24V-QBZ_0_0"
+			(pin passive line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+		(symbol "PESD2CANFD24V-QBZ_0_1"
+			(polyline
+				(pts (xy -2.54 2.54) (xy -2.54 0.635))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 0 -1.27) (xy 0 -2.54))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 2.54 2.54) (xy 2.54 0.635))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts
+					(xy -3.81 1.27)
+					(xy -3.175 0.635)
+					(xy -1.905 0.635)
+					(xy -1.27 0)
+				)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts
+					(xy -2.54 0.635)
+					(xy -2.54 -1.27)
+					(xy 2.54 -1.27)
+					(xy 2.54 0.635)
+				)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27)
+					(xy 1.905 0.635)
+					(xy 2.54 0.635)
+					(xy 3.175 0.635)
+					(xy 3.81 0)
+				)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+		)
+		(symbol "PESD2CANFD24V-QBZ_1_1"
+			(rectangle
+				(start -4.445 2.54)
+				(end 4.445 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts
+					(xy -2.54 0.635)
+					(xy -1.905 -0.635)
+					(xy -3.175 -0.635)
+					(xy -2.54 0.635)
+				)
+				(stroke (width 0) (type default))
+				(fill (type color) (color 132 0 0 1))
+			)
+			(polyline
+				(pts
+					(xy 2.54 0.635)
+					(xy 1.905 -0.635)
+					(xy 3.175 -0.635)
+					(xy 2.54 0.635)
+				)
+				(stroke (width 0) (type default))
+				(fill (type color) (color 132 0 0 1))
+			)
+			(polyline
+				(pts
+					(xy 2.54 0.635)
+					(xy 3.175 1.905)
+					(xy 1.905 1.905)
+					(xy 2.54 0.635)
+				)
+				(stroke (width 0) (type default))
+				(fill (type color) (color 132 0 0 1))
+			)
+			(polyline
+				(pts
+					(xy -2.54 0.635)
+					(xy -3.175 1.905)
+					(xy -1.905 1.905)
+					(xy -2.54 0.635)
+					(xy -2.54 1.27)
+				)
+				(stroke (width 0) (type default))
+				(fill (type color) (color 132 0 0 1))
+			)
+			(pin passive line
+				(at -2.54 5.08 270)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+	(symbol "PRTR5V0U2X"
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 11.43 -6.35 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "PRTR5V0U2X"
+			(at 10.16 -29.21 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:SOT-143-4_L2.9-W1.3-P1.92-LS2.4-BL"
+			(at 10.16 -31.75 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C2827688"
+			(at 10.16 -31.75 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 -3.81 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "PRTR5V0U2X"
+			(at 11.43 -34.29 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "TECH PUBLIC(台舟)"
+			(at 11.43 -36.83 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 -3.81 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_description" "静电放电(ESD)保护器件"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "PRTR5V0U2X_1_0"
+			(rectangle
+				(start 2.54 -7.62)
+				(end 12.7 -22.86)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+			(pin passive line
+				(at 5.08 -26.67 90)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -3.81 270)
+				(length 3.81)
+				(name "I/O1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 -3.81 270)
+				(length 3.81)
+				(name "I/O2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 -26.67 90)
+				(length 3.81)
+				(name "VCC"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+	(symbol "SS34A"
+		(pin_numbers hide)
+		(pin_names
+			(offset 1.016)
+			hide
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 5.08 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "SS34A"
+			(at 0 7.62 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:SMA_L4.2-W2.6-LS5.3-R-RD"
+			(at 0 -6.35 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C2978778"
+			(at 0 -6.35 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at -1.27 -9.779 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "SS34A"
+			(at -1.27 -11.43 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "YANGJIE(扬杰)"
+			(at -1.27 -8.89 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_description" "肖特基二极管，40V,3A"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "SS34A_1_1"
+			(polyline
+				(pts
+					(xy 1.27 1.524)
+					(xy -1.27 0)
+					(xy -1.27 0)
+					(xy 1.27 -1.778)
+					(xy 1.27 -1.778)
+					(xy 1.27 1.524)
+				)
+				(stroke (width 0) (type default))
+				(fill (type color) (color 132 50 65 1))
+			)
+			(polyline
+				(pts
+					(xy -2.032 1.524)
+					(xy -2.032 1.778)
+					(xy -2.032 1.778)
+					(xy -1.524 1.778)
+					(xy -1.524 1.778)
+					(xy -1.524 -2.032)
+					(xy -1.524 -2.032)
+					(xy -1.016 -2.032)
+					(xy -1.016 -2.032)
+					(xy -1.016 -1.778)
+				)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "K"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at 5.08 0 180)
+				(length 3.81)
+				(name "A"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+)

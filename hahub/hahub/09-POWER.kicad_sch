@@ -10,89 +10,6 @@
 		(comment 1 "POWER")
 	)
 	(lib_symbols
-		(symbol "00_HPM_power:+1V8"
-			(power)
-			(pin_names
-				(offset 0)
-			)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Value" "+1V8"
-				(at 0 3.556 0)
-				(effects
-					(font (size 1.27 1.27))
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_description" "Power symbol creates a global label with name \"+1V8\""
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(symbol "+1V8_0_1"
-				(polyline
-					(pts (xy -0.762 1.27) (xy 0 2.54))
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-				(polyline
-					(pts (xy 0 0) (xy 0 2.54))
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-				(polyline
-					(pts (xy 0 2.54) (xy 0.762 1.27))
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-			)
-			(symbol "+1V8_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					hide
-					(name "+1V8"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "1"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-			)
-		)
 		(symbol "00_HPM_power:+5V"
 			(power)
 			(pin_names
@@ -256,86 +173,6 @@
 				)
 			)
 		)
-		(symbol "00_HPM_power:GNDA"
-			(power)
-			(pin_names
-				(offset 0)
-			)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Value" "GNDA"
-				(at 0 -3.81 0)
-				(effects
-					(font (size 1.27 1.27))
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_keywords" "power-flag"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(symbol "GNDA_0_1"
-				(polyline
-					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-						(xy 1.27 -1.27)
-						(xy 0 -2.54)
-						(xy -1.27 -1.27)
-						(xy 0 -1.27)
-					)
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-			)
-			(symbol "GNDA_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					hide
-					(name "GNDA"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "1"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-			)
-		)
 		(symbol "00_HPM_power:VCC"
 			(power)
 			(pin_names
@@ -439,7 +276,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "01_HPM_Peripheral:LED_0603"
+			(property "Footprint" "lcsc:LED0603-RD_RED"
+				(at 0 -11.43 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C84263"
 				(at 0 -11.43 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -569,7 +413,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "02_HPM_Resistor:R_0805_2012Metric"
+			(property "Footprint" "lcsc:R0805"
+				(at 2.54 -2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C115306"
 				(at 2.54 -2.54 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -683,7 +534,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(property "Footprint" "lcsc:R0402"
+				(at 0 -2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C25741"
 				(at 0 -2.54 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -797,7 +655,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(property "Footprint" "lcsc:R0402"
+				(at 0 -2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C25744"
 				(at 0 -2.54 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -911,7 +776,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(property "Footprint" "lcsc:R0402"
+				(at 0 -2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C11702"
 				(at 0 -2.54 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1025,7 +897,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(property "Footprint" "lcsc:R0402"
+				(at 0 -2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C43473"
 				(at 0 -2.54 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1141,7 +1020,14 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+			(property "Footprint" "lcsc:C0402"
+				(at 2.54 -13.97 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C1525"
 				(at 2.54 -13.97 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1240,126 +1126,6 @@
 				)
 			)
 		)
-		(symbol "03_HPM_Capacitance:10uF,10V_0402"
-			(pin_numbers hide)
-			(pin_names
-				(offset 0.254)
-			)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at -3.81 15.24 0)
-				(effects
-					(font (size 1.27 1.27))
-					(justify left)
-				)
-			)
-			(property "Value" "10uF,10V"
-				(at -3.81 10.16 0)
-				(effects
-					(font (size 1.27 1.27))
-					(justify left)
-				)
-			)
-			(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
-				(at 1.27 -5.08 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Model" "CL05A106MP5NUNC"
-				(at 0 -7.62 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Company" " SAMSUNG(三星)"
-				(at 0 -10.16 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ASSY_OPT" ""
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_description" "0402"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(symbol "10uF,10V_0402_0_1"
-				(polyline
-					(pts (xy -2.032 -0.762) (xy 2.032 -0.762))
-					(stroke (width 0.508) (type default))
-					(fill (type none))
-				)
-				(polyline
-					(pts (xy -2.032 0.762) (xy 2.032 0.762))
-					(stroke (width 0.508) (type default))
-					(fill (type none))
-				)
-			)
-			(symbol "10uF,10V_0402_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name "~"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "1"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name "~"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "2"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-			)
-		)
 		(symbol "03_HPM_Capacitance:22pF,50V_0402"
 			(pin_numbers hide)
 			(pin_names
@@ -1381,7 +1147,14 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+			(property "Footprint" "lcsc:C0402"
+				(at 3.81 -7.62 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C70464"
 				(at 3.81 -7.62 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1494,7 +1267,14 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "03_HPM_Capacitance:C_0805_2012Metric"
+			(property "Footprint" "lcsc:C0805"
+				(at 0 -12.7 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C98190"
 				(at 0 -12.7 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1508,7 +1288,7 @@
 					hide
 				)
 			)
-			(property "Model" " CL21A226MOQNNNE"
+			(property "Model" "CL21A226MOQNNNE"
 				(at -1.27 -15.24 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1593,126 +1373,6 @@
 				)
 			)
 		)
-		(symbol "03_HPM_Capacitance:4.7uF,10V_0402"
-			(pin_numbers hide)
-			(pin_names
-				(offset 0.254)
-			)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(effects
-					(font (size 1.27 1.27))
-					(justify left)
-				)
-			)
-			(property "Value" "4.7uF,10V"
-				(at 0.635 -2.54 0)
-				(effects
-					(font (size 1.27 1.27))
-					(justify left)
-				)
-			)
-			(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
-				(at 1.27 -5.08 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Model" " CL05A475MP5NRNC"
-				(at 0 -7.62 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Company" " SAMSUNG(三星)"
-				(at 0 -10.16 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ASSY_OPT" ""
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_description" "0402"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(symbol "4.7uF,10V_0402_0_1"
-				(polyline
-					(pts (xy -2.032 -0.762) (xy 2.032 -0.762))
-					(stroke (width 0.508) (type default))
-					(fill (type none))
-				)
-				(polyline
-					(pts (xy -2.032 0.762) (xy 2.032 0.762))
-					(stroke (width 0.508) (type default))
-					(fill (type none))
-				)
-			)
-			(symbol "4.7uF,10V_0402_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name "~"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "1"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name "~"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "2"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-			)
-		)
 		(symbol "07_HPM_Inductance:4.7uH_1.6A"
 			(pin_numbers hide)
 			(pin_names
@@ -1733,7 +1393,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "07_HPM_Inductance:L_1210_3225Metric"
+			(property "Footprint" "lcsc:IND-SMD_L3.2-W2.5_L3225"
+				(at 0 -7.62 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C703083"
 				(at 0 -7.62 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1883,7 +1550,14 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "02_HPM_Resistor:R_0805_2012Metric"
+			(property "Footprint" "lcsc:L0805"
+				(at 2.54 -5.715 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C370079"
 				(at 2.54 -5.715 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1986,420 +1660,6 @@
 				)
 			)
 		)
-		(symbol "07_HPM_Inductance:磁珠-100Ω@100MHz_2A_0603"
-			(pin_numbers hide)
-			(pin_names
-				(offset 0)
-			)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "FB"
-				(at -2.54 1.27 0)
-				(effects
-					(font (size 1.27 1.27))
-					(justify left)
-				)
-			)
-			(property "Value" "100Ω@100MHz_2A"
-				(at -6.35 -3.81 0)
-				(effects
-					(font (size 1.27 1.27))
-					(justify left)
-				)
-			)
-			(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
-				(at 2.54 -5.715 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Datasheet" "~"
-				(at 2.54 0 90)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Model" "PZ1608D101-2R0TF"
-				(at 3.81 -7.62 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Company" " Sunlord(顺络)"
-				(at 1.27 -10.16 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ASSY_OPT" ""
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_description" "PZ1608D101-2R0TF"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(symbol "磁珠-100Ω@100MHz_2A_0603_0_1"
-				(polyline
-					(pts (xy 1.27 0) (xy 1.7526 0))
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-				(polyline
-					(pts (xy 3.429 0) (xy 3.8354 0))
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-				(polyline
-					(pts
-						(xy 2.8194 1.8288)
-						(xy 4.0386 1.1176)
-						(xy 2.3368 -1.8288)
-						(xy 1.1176 -1.1176)
-						(xy 2.8194 1.8288)
-					)
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-			)
-			(symbol "磁珠-100Ω@100MHz_2A_0603_1_1"
-				(pin passive line
-					(at 5.08 0 180)
-					(length 1.27)
-					(name "~"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "1"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 1.27)
-					(name "~"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "2"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-			)
-		)
-		(symbol "08_HPM_Power_IC:LP5907MFX-1.8/NOPB"
-			(pin_names
-				(offset 1.016)
-			)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -6.35 6.35 0)
-				(effects
-					(font (size 1.27 1.27))
-				)
-			)
-			(property "Value" "LP5907MFX-1.8/NOPB"
-				(at 0 -6.35 0)
-				(effects
-					(font (size 1.27 1.27))
-				)
-			)
-			(property "Footprint" "06_HPM_SOT:SOT-23-5"
-				(at -0.635 -7.62 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 2.54 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Model" "LP5907MFX-1.8/NOPB"
-				(at 0 -13.97 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Company" "TI"
-				(at 0 -19.05 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ASSY_OPT" ""
-				(at 0 -16.51 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_description" "稳压1.8V,LDO"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(symbol "LP5907MFX-1.8/NOPB_1_1"
-				(rectangle
-					(start -7.62 -5.08)
-					(end 7.62 5.08)
-					(stroke (width 0) (type default))
-					(fill (type background))
-				)
-				(circle
-					(center -6.35 3.81)
-					(radius 0.381)
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-				(pin input line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "1"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "2"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "3"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "N/C"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "4"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "5"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-			)
-		)
-		(symbol "08_HPM_Power_IC:LP5907MFX-3.3/NOPB"
-			(pin_names
-				(offset 1.016)
-			)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -6.35 6.35 0)
-				(effects
-					(font (size 1.27 1.27))
-				)
-			)
-			(property "Value" "LP5907MFX-3.3{slash}NOPB"
-				(at -0.635 -10.795 0)
-				(effects
-					(font (size 1.27 1.27))
-				)
-			)
-			(property "Footprint" "06_HPM_SOT:SOT-23-5"
-				(at -0.635 -7.62 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 2.54 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Model" "LP5907MFX-3.3/NOPB"
-				(at 0 -13.97 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Company" "TI"
-				(at 0 -19.05 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ASSY_OPT" ""
-				(at 0 -16.51 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_description" "稳压3.3V,LDO"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(symbol "LP5907MFX-3.3/NOPB_1_1"
-				(rectangle
-					(start -7.62 -5.08)
-					(end 7.62 5.08)
-					(stroke (width 0) (type default))
-					(fill (type background))
-				)
-				(circle
-					(center -6.35 3.81)
-					(radius 0.381)
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-				(pin input line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "1"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "2"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "3"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "N/C"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "4"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "5"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-			)
-		)
 		(symbol "08_HPM_Power_IC:SM8082AAAC"
 			(in_bom yes)
 			(on_board yes)
@@ -2415,7 +1675,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "06_HPM_SOT:SOT-23-5"
+			(property "Footprint" "lcsc:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
+				(at 15.875 -22.86 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C479068"
 				(at 15.875 -22.86 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -2627,89 +1894,6 @@
 				)
 			)
 		)
-		(symbol "power:+3.3VA"
-			(power)
-			(pin_names
-				(offset 0)
-			)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Value" "+3.3VA"
-				(at 0 3.556 0)
-				(effects
-					(font (size 1.27 1.27))
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "ki_description" "Power symbol creates a global label with name \"+3.3VA\""
-				(at 0 0 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(symbol "+3.3VA_0_1"
-				(polyline
-					(pts (xy -0.762 1.27) (xy 0 2.54))
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-				(polyline
-					(pts (xy 0 0) (xy 0 2.54))
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-				(polyline
-					(pts (xy 0 2.54) (xy 0.762 1.27))
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-			)
-			(symbol "+3.3VA_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					hide
-					(name "+3.3VA"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "1"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-			)
-		)
 	)
 	(junction
 		(at 280.67 71.12)
@@ -2722,12 +1906,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid 23c447ee-2039-460d-9fef-ec27f668002b)
-	)
-	(junction
-		(at 298.45 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid 29965c21-e06c-4b10-b004-a341dc6e5105)
 	)
 	(junction
 		(at 118.11 67.31)
@@ -2748,28 +1926,10 @@
 		(uuid 4ee2a9a1-1065-4ce5-95be-c9921ecf2dd8)
 	)
 	(junction
-		(at 309.88 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid 53a7f8b7-901d-441c-abf9-82d420c25403)
-	)
-	(junction
-		(at 180.34 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid 580df9ed-5abb-4741-b3f3-617fac3de1b1)
-	)
-	(junction
 		(at 232.41 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid 706782a9-38c5-47d1-a39c-42c64cffe4b8)
-	)
-	(junction
-		(at 170.18 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid 76d4dbb2-5258-428a-92ce-729c63af3ba4)
 	)
 	(junction
 		(at 222.25 62.23)
@@ -2784,46 +1944,16 @@
 		(uuid 7b4da53e-675d-4075-95a3-c7df4a62dcd4)
 	)
 	(junction
-		(at 180.34 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid 8c1a3db3-7f39-46f7-b4e8-0fb92ff744a5)
-	)
-	(junction
-		(at 309.88 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid 9e22242c-c419-49b5-ab46-e0fa6dc2ece8)
-	)
-	(junction
 		(at 269.24 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid a9d86c90-f33f-479b-bda7-bf3ddeb8c604)
 	)
 	(junction
-		(at 125.73 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid b30edc92-524b-42cd-b188-29064422a88e)
-	)
-	(junction
 		(at 257.81 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid b7e9aa5e-85aa-420c-a151-2fdb8572c514)
-	)
-	(junction
-		(at 247.65 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid c4fb7426-8b9f-4935-8113-751d88e48e75)
-	)
-	(junction
-		(at 332.74 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid c84b2f45-3c1f-45ab-801e-c352ca4f0308)
 	)
 	(junction
 		(at 129.54 59.69)
@@ -2838,12 +1968,6 @@
 		(uuid dbc79ad2-bd22-44a5-b888-2198e58ab72e)
 	)
 	(junction
-		(at 247.65 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid ddaab706-9291-4e97-af9c-9c2e76d20759)
-	)
-	(junction
 		(at 246.38 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2854,12 +1978,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid e216a7a0-952e-44f2-8ee9-7ca9728d0169)
-	)
-	(junction
-		(at 125.73 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid e4ef37f2-5de0-4c22-bf71-d41b032d74b3)
 	)
 	(junction
 		(at 105.41 59.69)
@@ -2873,29 +1991,10 @@
 		(color 0 0 0 0)
 		(uuid f464c952-e247-4855-86f8-65c5a22e1d3e)
 	)
-	(no_connect
-		(at 162.56 137.16)
-		(uuid cea8c3f4-53a0-48c2-82b8-44343c64571f)
-	)
-	(wire
-		(pts (xy 247.65 133.35) (xy 270.51 133.35))
-		(stroke (width 0.15) (type default))
-		(uuid 0101b293-3d16-44be-851c-30148edd32f8)
-	)
-	(wire
-		(pts (xy 266.7 151.13) (xy 266.7 146.05))
-		(stroke (width 0) (type default))
-		(uuid 027eff6a-3bcd-4fc7-ad77-435524e2f753)
-	)
 	(wire
 		(pts (xy 118.11 67.31) (xy 129.54 67.31))
 		(stroke (width 0) (type default))
 		(uuid 084808eb-4ba9-42b8-a42d-4fc0bfab34b2)
-	)
-	(wire
-		(pts (xy 236.22 144.78) (xy 247.65 144.78))
-		(stroke (width 0) (type default))
-		(uuid 0a52a133-4bf7-408f-ae9b-283ad8cbf9f7)
 	)
 	(wire
 		(pts (xy 269.24 62.23) (xy 269.24 63.5))
@@ -2911,11 +2010,6 @@
 		(pts (xy 222.25 62.23) (xy 232.41 62.23))
 		(stroke (width 0) (type default))
 		(uuid 0c0489f6-3d75-41f8-b510-2aa5b78811ab)
-	)
-	(wire
-		(pts (xy 247.65 151.13) (xy 247.65 144.78))
-		(stroke (width 0.15) (type default))
-		(uuid 0f663bdb-9da5-449a-8d1c-ef8b9510b827)
 	)
 	(wire
 		(pts (xy 280.67 62.23) (xy 280.67 63.5))
@@ -2943,39 +2037,14 @@
 		(uuid 1c152208-3cde-4750-a57f-4b5fa881f0cf)
 	)
 	(wire
-		(pts (xy 247.65 132.08) (xy 247.65 133.35))
-		(stroke (width 0.15) (type default))
-		(uuid 1c47aac7-e025-46a3-8453-2589fcf59b6a)
-	)
-	(wire
 		(pts (xy 118.11 67.31) (xy 105.41 67.31))
 		(stroke (width 0) (type default))
 		(uuid 1faad447-3177-4a2a-a593-3c6629bdf21d)
 	)
 	(wire
-		(pts (xy 298.45 133.35) (xy 298.45 135.89))
-		(stroke (width 0.15) (type default))
-		(uuid 209d1a4f-a24b-4227-a2fb-a218bab9365d)
-	)
-	(wire
-		(pts (xy 135.89 134.62) (xy 135.89 139.7))
-		(stroke (width 0) (type default))
-		(uuid 23cea474-37d5-4292-9cfb-d9c2bd081942)
-	)
-	(wire
 		(pts (xy 246.38 71.12) (xy 257.81 71.12))
 		(stroke (width 0) (type default))
 		(uuid 27f9e685-cc8d-4750-aadb-bf0f49bce3a0)
-	)
-	(wire
-		(pts (xy 120.65 132.08) (xy 125.73 132.08))
-		(stroke (width 0) (type default))
-		(uuid 28a80f73-f3b7-401b-96b5-4835e89e21e7)
-	)
-	(wire
-		(pts (xy 142.24 134.62) (xy 135.89 134.62))
-		(stroke (width 0) (type default))
-		(uuid 2bdf7e0a-44c8-4f3c-b629-b6ecb0e8d987)
 	)
 	(wire
 		(pts (xy 129.54 67.31) (xy 143.51 67.31))
@@ -2986,11 +2055,6 @@
 		(pts (xy 222.25 74.93) (xy 222.25 78.74))
 		(stroke (width 0) (type default))
 		(uuid 2d406976-3c2f-4d0f-8e19-365a6204c674)
-	)
-	(wire
-		(pts (xy 298.45 143.51) (xy 298.45 146.05))
-		(stroke (width 0.15) (type default))
-		(uuid 2e5840f1-2845-43b6-93da-cb499f311f77)
 	)
 	(wire
 		(pts (xy 136.525 74.93) (xy 143.51 74.93))
@@ -3018,51 +2082,6 @@
 		(uuid 3e8a471c-6ebf-40c2-b2ab-e4fd1d01f806)
 	)
 	(wire
-		(pts (xy 260.35 135.89) (xy 260.35 144.78))
-		(stroke (width 0.15) (type default))
-		(uuid 44370e7b-477f-4f99-8cb3-5649e2d57579)
-	)
-	(wire
-		(pts (xy 290.83 133.35) (xy 298.45 133.35))
-		(stroke (width 0.15) (type default))
-		(uuid 4a62bc5c-9c66-469d-b932-3140e1381d93)
-	)
-	(wire
-		(pts (xy 270.51 135.89) (xy 260.35 135.89))
-		(stroke (width 0.15) (type default))
-		(uuid 4b89e493-6f66-4764-9d1c-76fc64ee59f4)
-	)
-	(wire
-		(pts (xy 247.65 133.35) (xy 247.65 134.62))
-		(stroke (width 0.15) (type default))
-		(uuid 51ebf4b2-232d-47cb-be7c-691a05109b89)
-	)
-	(wire
-		(pts (xy 236.22 133.35) (xy 247.65 133.35))
-		(stroke (width 0) (type default))
-		(uuid 54b80949-39ce-40a0-910f-5b58fe067d86)
-	)
-	(wire
-		(pts (xy 236.22 142.24) (xy 236.22 144.78))
-		(stroke (width 0) (type default))
-		(uuid 5f1010e5-8acd-4547-8719-66759948403e)
-	)
-	(wire
-		(pts (xy 170.18 132.08) (xy 180.34 132.08))
-		(stroke (width 0) (type default))
-		(uuid 607f39ca-e9e7-443b-b2b8-2437c7fafd61)
-	)
-	(wire
-		(pts (xy 309.88 135.89) (xy 309.88 133.35))
-		(stroke (width 0.15) (type default))
-		(uuid 60a15034-04bc-43b5-aa21-32e47ddf9488)
-	)
-	(wire
-		(pts (xy 298.45 146.05) (xy 309.88 146.05))
-		(stroke (width 0.15) (type default))
-		(uuid 64cb0806-2ce1-47aa-bf1d-c96750965c12)
-	)
-	(wire
 		(pts (xy 118.11 59.69) (xy 129.54 59.69))
 		(stroke (width 0) (type default))
 		(uuid 694fda11-40d7-420b-9366-83b8b47ff585)
@@ -3073,24 +2092,9 @@
 		(uuid 6f0ffffe-e0bf-4284-85e6-6d55c25507a9)
 	)
 	(wire
-		(pts (xy 125.73 139.7) (xy 135.89 139.7))
-		(stroke (width 0) (type default))
-		(uuid 70f6be0b-ba2a-4343-ae60-410d8841f964)
-	)
-	(wire
-		(pts (xy 111.76 132.08) (xy 115.57 132.08))
-		(stroke (width 0) (type default))
-		(uuid 7396057b-73fa-4897-8c72-a0bba7cbd1b9)
-	)
-	(wire
 		(pts (xy 222.25 87.63) (xy 222.25 86.36))
 		(stroke (width 0.15) (type default))
 		(uuid 76406211-240c-4a4c-9076-e740b274d69b)
-	)
-	(wire
-		(pts (xy 180.34 142.24) (xy 180.34 144.78))
-		(stroke (width 0) (type default))
-		(uuid 77e0a757-d8b0-4908-bc9b-0796aac1d84c)
 	)
 	(wire
 		(pts (xy 246.38 62.23) (xy 246.38 63.5))
@@ -3118,31 +2122,6 @@
 		(uuid 8e455d3d-acdc-4f8e-abf8-f4c0c013870a)
 	)
 	(wire
-		(pts (xy 260.35 144.78) (xy 247.65 144.78))
-		(stroke (width 0.15) (type default))
-		(uuid 8ec8a3a4-daf3-440d-8b1d-3abfe3311957)
-	)
-	(wire
-		(pts (xy 170.18 144.78) (xy 180.34 144.78))
-		(stroke (width 0) (type default))
-		(uuid 91e23622-2844-4a77-8adb-6b5f33da8243)
-	)
-	(wire
-		(pts (xy 247.65 142.24) (xy 247.65 144.78))
-		(stroke (width 0.15) (type default))
-		(uuid 92dbc728-afdc-44cd-9a1b-032c84e0565c)
-	)
-	(wire
-		(pts (xy 162.56 132.08) (xy 170.18 132.08))
-		(stroke (width 0) (type default))
-		(uuid 9afd62b6-36b5-4f98-9e16-81f80f143f66)
-	)
-	(wire
-		(pts (xy 170.18 132.08) (xy 170.18 134.62))
-		(stroke (width 0) (type default))
-		(uuid a5dffc06-aade-49a8-b47d-290cd778be09)
-	)
-	(wire
 		(pts (xy 105.41 59.69) (xy 105.41 58.42))
 		(stroke (width 0) (type default))
 		(uuid a71fb3ee-62f9-4488-9554-7a6acb02eb3b)
@@ -3151,16 +2130,6 @@
 		(pts (xy 311.15 67.31) (xy 311.15 71.12))
 		(stroke (width 0.15) (type default))
 		(uuid aa1a9ccf-e5dc-459d-ac84-f1539cf019b3)
-	)
-	(wire
-		(pts (xy 236.22 134.62) (xy 236.22 133.35))
-		(stroke (width 0) (type default))
-		(uuid ad19d698-e945-4aca-b133-d2486a951fcc)
-	)
-	(wire
-		(pts (xy 142.24 137.16) (xy 138.43 137.16))
-		(stroke (width 0) (type default))
-		(uuid b150028c-2ece-40e4-ae23-5e7d01166fb5)
 	)
 	(wire
 		(pts (xy 257.81 71.12) (xy 269.24 71.12))
@@ -3173,21 +2142,6 @@
 		(uuid b5a2a91e-5cb4-4338-83d7-cac302c1e5e5)
 	)
 	(wire
-		(pts (xy 125.73 132.08) (xy 142.24 132.08))
-		(stroke (width 0) (type default))
-		(uuid bc8d9de6-6a6f-4293-8348-a594e26e4a09)
-	)
-	(wire
-		(pts (xy 270.51 138.43) (xy 266.7 138.43))
-		(stroke (width 0.15) (type default))
-		(uuid bd7b202e-2c8a-4aad-b311-fada77059f0d)
-	)
-	(wire
-		(pts (xy 309.88 149.86) (xy 309.88 146.05))
-		(stroke (width 0.15) (type default))
-		(uuid cc9c265c-d344-4656-8f6d-2b807ace1e41)
-	)
-	(wire
 		(pts (xy 121.92 74.93) (xy 128.905 74.93))
 		(stroke (width 0) (type default))
 		(uuid d2072d61-1a82-44a0-a2af-e311ea0e712b)
@@ -3196,21 +2150,6 @@
 		(pts (xy 269.24 71.12) (xy 280.67 71.12))
 		(stroke (width 0) (type default))
 		(uuid d5d51152-e24c-4125-9779-b5fd064d1448)
-	)
-	(wire
-		(pts (xy 247.65 132.08) (xy 247.65 133.35))
-		(stroke (width 0) (type default))
-		(uuid d66e9b15-1c96-4efd-b98d-e72640227361)
-	)
-	(wire
-		(pts (xy 170.18 142.24) (xy 170.18 144.78))
-		(stroke (width 0) (type default))
-		(uuid de764156-92c5-4b4b-adeb-bf1eabae243b)
-	)
-	(wire
-		(pts (xy 180.34 134.62) (xy 180.34 132.08))
-		(stroke (width 0) (type default))
-		(uuid dfe909c0-dc8f-44f7-90b6-d84060b04c9e)
 	)
 	(wire
 		(pts (xy 269.24 62.23) (xy 280.67 62.23))
@@ -3228,16 +2167,6 @@
 		(uuid ed1535e0-59a7-4514-a6bf-026cc1981dc7)
 	)
 	(wire
-		(pts (xy 298.45 133.35) (xy 309.88 133.35))
-		(stroke (width 0.15) (type default))
-		(uuid eec2d61f-8e59-4165-9d06-daa2431b69b5)
-	)
-	(wire
-		(pts (xy 309.88 143.51) (xy 309.88 146.05))
-		(stroke (width 0.15) (type default))
-		(uuid f0e2e222-072a-41ec-8932-6fa49fd97070)
-	)
-	(wire
 		(pts (xy 257.81 62.23) (xy 257.81 63.5))
 		(stroke (width 0) (type default))
 		(uuid f3839b3a-4949-42fb-96d7-c150bd9acbea)
@@ -3246,16 +2175,6 @@
 		(pts (xy 311.15 78.74) (xy 311.15 81.28))
 		(stroke (width 0) (type default))
 		(uuid f4c14e32-a1a9-4dab-96bd-30cfe1fb0e19)
-	)
-	(wire
-		(pts (xy 309.88 132.08) (xy 309.88 133.35))
-		(stroke (width 0) (type default))
-		(uuid f77287a0-c4c3-4962-aae5-3d3c2644ed8b)
-	)
-	(wire
-		(pts (xy 124.46 139.7) (xy 125.73 139.7))
-		(stroke (width 0) (type default))
-		(uuid fa3b39a2-fc6b-41fb-8829-7c76fc20db44)
 	)
 	(text "USB-TypeC 5V INPUT"
 		(at 102.87 46.99 0)
@@ -3270,7 +2189,7 @@
 		)
 		(uuid 6fddf3ed-39d5-4872-9df7-32a29ef33f01)
 	)
-	(text "LDO 1V8 IO BANK POWER SELECTED"
+	(text "IO VCC = +3.3V (固定)"
 		(at 241.3 120.65 0)
 		(effects
 			(font
@@ -3282,19 +2201,6 @@
 			(justify left bottom)
 		)
 		(uuid 8b8a28f3-d0b8-4de4-b2cb-f985007552a5)
-	)
-	(text "ANALOG REFERENCE 3V3"
-		(at 135.89 120.65 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-				(thickness 0.6)
-				bold
-				italic
-			)
-			(justify left bottom)
-		)
-		(uuid d6389e92-f870-48b1-9cf8-b13cdfb6f30b)
 	)
 	(text "SYSTEM_3V3"
 		(at 284.48 48.26 0)
@@ -3323,53 +2229,6 @@
 		(uuid f98ad8a1-70a0-4d67-b7dc-9e57af3bbed5)
 	)
 	(symbol
-		(lib_id "00_HPM_power:GND")
-		(at 309.88 149.86 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 03a59e3b-8e93-44da-91ec-6b5de0d42b26)
-		(property "Reference" "#PWR0104"
-			(at 309.88 156.21 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Value" "GND"
-			(at 309.88 153.67 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" ""
-			(at 309.88 149.86 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 309.88 149.86 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 91bfa205-bb42-4d78-afd0-642e6741e92a)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "#PWR0104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "03_HPM_Capacitance:22uF,16V,_0805")
 		(at 257.81 67.31 0)
 		(unit 1)
@@ -3391,7 +2250,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0805_2012Metric"
+		(property "Footprint" "lcsc:C0805"
+			(at 257.81 80.01 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C98190"
 			(at 257.81 80.01 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3405,7 +2271,7 @@
 				hide
 			)
 		)
-		(property "Model" " CL21A226MOQNNNE"
+		(property "Model" "CL21A226MOQNNNE"
 			(at 256.54 82.55 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3436,150 +2302,6 @@
 			(project "hahub"
 				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
 					(reference "C61")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "03_HPM_Capacitance:4.7uF,10V_0402")
-		(at 125.73 135.89 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 0a70c3f0-7cbf-46f0-9e0e-e085d1c6efbf)
-		(property "Reference" "C55"
-			(at 128.27 135.89 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Value" "4.7uF,10V"
-			(at 125.73 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
-			(at 127 140.97 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 125.73 135.89 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" " CL05A475MP5NRNC"
-			(at 125.73 143.51 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" " SAMSUNG(三星)"
-			(at 125.73 146.05 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 125.73 135.89 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 02a4791e-f840-42a2-af16-4f35e2c0b58b)
-		)
-		(pin "2"
-			(uuid 168d6b0d-452e-49e5-9be4-71ed8f0ad941)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "C55")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "07_HPM_Inductance:磁珠-100Ω@100MHz_2A_0603")
-		(at 115.57 132.08 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 0ed73fa5-b422-4956-b3ff-bf0ad193dcfd)
-		(property "Reference" "FB?"
-			(at 116.84 128.27 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Value" "100Ω@100MHz 2A"
-			(at 110.49 124.46 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
-			(at 118.11 137.795 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 118.11 132.08 90)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "PZ1608D101-2R0TF"
-			(at 119.38 139.7 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" " Sunlord(顺络)"
-			(at 116.84 142.24 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 115.57 132.08 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 26fe5272-f459-4c25-a840-82955d5a92f3)
-		)
-		(pin "2"
-			(uuid 0d309033-96e0-4447-bd6a-74d2871b3f3e)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "FB4")
 					(unit 1)
 				)
 			)
@@ -3633,53 +2355,6 @@
 		)
 	)
 	(symbol
-		(lib_id "00_HPM_power:GND")
-		(at 247.65 151.13 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 12f38f69-a110-48dd-9fb3-6c889d64ce88)
-		(property "Reference" "#PWR099"
-			(at 247.65 157.48 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Value" "GND"
-			(at 247.65 154.94 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 151.13 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 151.13 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid c923b2c3-a2ba-4c73-816f-3aa57a042906)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "#PWR099")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "03_HPM_Capacitance:22uF,16V,_0805")
 		(at 269.24 67.31 0)
 		(unit 1)
@@ -3701,7 +2376,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0805_2012Metric"
+		(property "Footprint" "lcsc:C0805"
+			(at 269.24 80.01 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C98190"
 			(at 269.24 80.01 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3715,7 +2397,7 @@
 				hide
 			)
 		)
-		(property "Model" " CL21A226MOQNNNE"
+		(property "Model" "CL21A226MOQNNNE"
 			(at 267.97 82.55 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3773,7 +2455,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0805_2012Metric"
+		(property "Footprint" "lcsc:C0805"
+			(at 118.11 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C98190"
 			(at 118.11 76.2 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3787,7 +2476,7 @@
 				hide
 			)
 		)
-		(property "Model" " CL21A226MOQNNNE"
+		(property "Model" "CL21A226MOQNNNE"
 			(at 116.84 78.74 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3844,7 +2533,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "06_HPM_SOT:SOT-23-5"
+		(property "Footprint" "lcsc:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL"
+			(at 159.385 80.01 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C479068"
 			(at 159.385 80.01 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3898,100 +2594,6 @@
 			(project "hahub"
 				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
 					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "00_HPM_power:+5V")
-		(at 138.43 144.78 180)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 2d4904f8-3dde-42f7-be35-4c0e65d5adab)
-		(property "Reference" "#PWR?"
-			(at 138.43 140.97 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Value" "+5V"
-			(at 138.43 148.59 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" ""
-			(at 138.43 144.78 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 144.78 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 1985405d-5677-41d3-8334-51f2007b0c26)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "#PWR094")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "00_HPM_power:GNDA")
-		(at 124.46 139.7 270)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 388e6d66-2341-4070-a4bb-eef262074913)
-		(property "Reference" "#PWR?"
-			(at 118.11 139.7 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Value" "GNDA"
-			(at 120.65 139.7 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 139.7 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 139.7 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid a089d486-f6f5-40d8-ac5a-e90761afc45f)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -4064,7 +2666,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "07_HPM_Inductance:L_1210_3225Metric"
+		(property "Footprint" "lcsc:IND-SMD_L3.2-W2.5_L3225"
+			(at 190.5 69.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C703083"
 			(at 190.5 69.85 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4134,7 +2743,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 132.715 77.47 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 132.715 77.47 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4232,76 +2848,6 @@
 		)
 	)
 	(symbol
-		(lib_id "02_HPM_Resistor:10K_0402")
-		(at 266.7 142.24 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 3fd43607-68a1-46aa-bead-10edbeefd01b)
-		(property "Reference" "R75"
-			(at 262.89 143.51 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Value" "10K"
-			(at 262.89 139.7 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
-			(at 269.24 142.24 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 266.7 142.24 90)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "0402WGF1002TCE"
-			(at 274.32 142.24 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" "UNI-ROYAL(厚声)"
-			(at 271.78 142.24 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 266.7 142.24 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid be0ee716-45e0-47cf-b060-4c54bae7defd)
-		)
-		(pin "2"
-			(uuid f20f8c53-2289-4c88-b789-d6527bc2eb37)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "R75")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "00_HPM_power:GND")
 		(at 280.67 73.66 0)
 		(unit 1)
@@ -4349,53 +2895,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 247.65 132.08 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 4e922cbb-1efb-4f67-9d9d-04f92d07e22a)
-		(property "Reference" "#PWR098"
-			(at 247.65 135.89 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 247.65 128.524 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 132.08 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 132.08 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 09b1cdfc-361d-4ca9-8d13-86608269fb9a)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "#PWR098")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "02_HPM_Resistor:100K_0402")
 		(at 222.25 67.31 90)
 		(unit 1)
@@ -4417,7 +2916,14 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 224.79 67.31 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25741"
 			(at 224.79 67.31 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4468,53 +2974,6 @@
 		)
 	)
 	(symbol
-		(lib_id "00_HPM_power:GNDA")
-		(at 180.34 144.78 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 546905d4-f10d-43ab-bd74-39643c1eb9d0)
-		(property "Reference" "#PWR?"
-			(at 180.34 151.13 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Value" "GNDA"
-			(at 180.34 148.59 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" ""
-			(at 180.34 144.78 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 144.78 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid a8b40f24-e72e-4580-a16f-8cb05e0a69f8)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "#PWR096")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "02_HPM_Resistor:22.1K_0402")
 		(at 222.25 82.55 90)
 		(unit 1)
@@ -4536,7 +2995,14 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 224.79 82.55 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C43473"
 			(at 224.79 82.55 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4587,243 +3053,6 @@
 		)
 	)
 	(symbol
-		(lib_id "08_HPM_Power_IC:LP5907MFX-1.8/NOPB")
-		(at 280.67 135.89 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 7a1b1e94-2af0-4856-97fb-c246937897b1)
-		(property "Reference" "U6"
-			(at 274.32 129.54 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Value" "LP5907MFX-1.8/NOPB"
-			(at 280.67 142.24 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" "06_HPM_SOT:SOT-23-5"
-			(at 280.035 143.51 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 280.67 133.35 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "LP5907MFX-1.8/NOPB"
-			(at 280.67 149.86 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" "TI"
-			(at 280.67 154.94 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 280.67 152.4 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 316e5966-4ee2-431b-89af-2f0646371e1c)
-		)
-		(pin "2"
-			(uuid ddfafd17-5e1c-421c-b530-cbcc4180b6f9)
-		)
-		(pin "3"
-			(uuid 684e47cf-08c7-4756-ba59-d80537d66d0f)
-		)
-		(pin "4"
-			(uuid 05605ef1-8058-40d0-a36d-2e736a71279d)
-		)
-		(pin "5"
-			(uuid 2364a1e1-b29d-4718-8a27-be8580d09696)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "U6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "03_HPM_Capacitance:4.7uF,10V_0402")
-		(at 247.65 138.43 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 7ce57c07-ac2a-4d82-9974-461d0979d2c1)
-		(property "Reference" "C64"
-			(at 248.285 135.89 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Value" "4.7uF,10V"
-			(at 248.92 140.97 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
-			(at 248.92 143.51 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 247.65 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" " CL05A475MP5NRNC"
-			(at 247.65 146.05 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" " SAMSUNG(三星)"
-			(at 247.65 148.59 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "DNP" ""
-			(at 247.65 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 247.65 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 87c6e906-2cc0-4343-ad83-c2f68bbeabbd)
-		)
-		(pin "2"
-			(uuid ae7e8a2e-60e2-4ef2-acd6-6ae465a99c08)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "C64")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "03_HPM_Capacitance:10uF,10V_0402")
-		(at 309.88 139.7 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 7efb8a50-a531-4b92-8012-a71d4daf285f)
-		(property "Reference" "C69"
-			(at 310.515 137.16 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Value" "10uF,10V"
-			(at 310.515 142.24 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
-			(at 311.15 144.78 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 309.88 139.7 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "CL05A106MP5NUNC"
-			(at 309.88 147.32 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" " SAMSUNG(三星)"
-			(at 309.88 149.86 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "DNP" ""
-			(at 309.88 139.7 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 309.88 139.7 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 9e526c4f-7f98-4218-a5b1-3ab1f132350c)
-		)
-		(pin "2"
-			(uuid 3c822881-546e-487d-b2f0-f40cac3d0484)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "C69")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "01-HPM-Peripheral:LED_RED")
 		(at 311.15 85.09 90)
 		(unit 1)
@@ -4846,7 +3075,14 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "01_HPM_Peripheral:LED_0603"
+		(property "Footprint" "lcsc:LED0603-RD_RED"
+			(at 322.58 85.09 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C84263"
 			(at 322.58 85.09 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4917,7 +3153,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0805_2012Metric"
+		(property "Footprint" "lcsc:R0805"
+			(at 334.01 135.89 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C115306"
 			(at 334.01 135.89 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4962,53 +3205,6 @@
 			(project "hahub"
 				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
 					(reference "R43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 266.7 151.13 180)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 92ad35ad-d274-4f63-9e29-44e49c8792a9)
-		(property "Reference" "#PWR0100"
-			(at 266.7 147.32 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 266.7 154.686 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" ""
-			(at 266.7 151.13 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 151.13 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 1295a822-bda9-4783-9629-34f7493b2e81)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -5131,7 +3327,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 107.95 77.47 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 107.95 77.47 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5182,53 +3385,6 @@
 		)
 	)
 	(symbol
-		(lib_id "00_HPM_power:+1V8")
-		(at 325.12 133.35 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 9ac76d44-6888-4232-a5bf-2dea778250c2)
-		(property "Reference" "#PWR0107"
-			(at 328.93 133.35 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Value" "+1V8"
-			(at 321.31 133.35 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" ""
-			(at 325.12 133.35 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 325.12 133.35 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 49fc6137-1edd-40a1-98ec-ae86a0fe806d)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "#PWR0107")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "03_HPM_Capacitance:22uF,16V,_0805")
 		(at 129.54 63.5 0)
 		(unit 1)
@@ -5250,7 +3406,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0805_2012Metric"
+		(property "Footprint" "lcsc:C0805"
+			(at 129.54 76.2 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C98190"
 			(at 129.54 76.2 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5264,7 +3427,7 @@
 				hide
 			)
 		)
-		(property "Model" " CL21A226MOQNNNE"
+		(property "Model" "CL21A226MOQNNNE"
 			(at 128.27 78.74 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5295,78 +3458,6 @@
 			(project "hahub"
 				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
 					(reference "C56")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "03_HPM_Capacitance:10uF,10V_0402")
-		(at 180.34 138.43 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 9e709dfa-2c00-4e4b-a873-e3f968c170d5)
-		(property "Reference" "C59"
-			(at 182.88 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Value" "10uF,10V"
-			(at 181.61 140.97 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
-			(at 181.61 143.51 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 180.34 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "CL05A106MP5NUNC"
-			(at 180.34 146.05 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" " SAMSUNG(三星)"
-			(at 180.34 148.59 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 180.34 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid e021a2fe-a15e-49f4-8c41-1d0d4acfafc8)
-		)
-		(pin "2"
-			(uuid 98181d8c-43d5-4457-82f6-66ac69cf4c07)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "C59")
 					(unit 1)
 				)
 			)
@@ -5442,7 +3533,14 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 313.69 74.93 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 313.69 74.93 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5493,78 +3591,6 @@
 		)
 	)
 	(symbol
-		(lib_id "03_HPM_Capacitance:0.1uF,16V_0402")
-		(at 170.18 138.43 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid b04fb171-cb55-4207-9751-27d17a043a6a)
-		(property "Reference" "C?"
-			(at 172.72 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF,16V"
-			(at 170.18 140.97 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
-			(at 172.72 152.4 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 170.18 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "CL05B104KO5NNNC"
-			(at 171.45 154.94 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" "SAMSUNG(三星)"
-			(at 170.18 149.86 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 170.18 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 1266f1b8-7863-424f-9eb7-af5c4d013319)
-		)
-		(pin "2"
-			(uuid 3a8c4262-9a7f-433f-81ca-85892e15111d)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "C58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "03_HPM_Capacitance:22pF,50V_0402")
 		(at 232.41 67.31 0)
 		(unit 1)
@@ -5586,7 +3612,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 236.22 74.93 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C70464"
 			(at 236.22 74.93 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5684,76 +3717,6 @@
 		)
 	)
 	(symbol
-		(lib_id "02_HPM_Resistor:0Ω_0805")
-		(at 328.93 133.35 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced)
-		(uuid b9df8d3d-a397-456a-b297-0605a960af3e)
-		(property "Reference" "R42"
-			(at 328.93 127 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Value" "0Ω"
-			(at 328.93 129.54 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" "02_HPM_Resistor:R_0805_2012Metric"
-			(at 331.47 135.89 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 328.93 133.35 90)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "RS-05000JT"
-			(at 330.2 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" "FH(风华)"
-			(at 330.2 140.97 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" "DNP"
-			(at 328.93 133.35 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(pin "1"
-			(uuid b4a13ce0-ba41-46e4-bc3f-51f1a1eb6d75)
-		)
-		(pin "2"
-			(uuid 1d9f98b9-c1d2-4e41-9fda-29e69ad9a9ff)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "R42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "07_HPM_Inductance:磁珠-100Ω@100MHz_2A-0805")
 		(at 260.35 62.23 0)
 		(unit 1)
@@ -5774,7 +3737,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0805_2012Metric"
+		(property "Footprint" "lcsc:L0805"
+			(at 262.89 67.945 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C370079"
 			(at 262.89 67.945 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5825,53 +3795,6 @@
 		)
 	)
 	(symbol
-		(lib_id "00_HPM_power:+1V8")
-		(at 309.88 132.08 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid bdd3f89e-9d04-42cd-b43b-0e10a91b9c83)
-		(property "Reference" "#PWR0103"
-			(at 309.88 135.89 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Value" "+1V8"
-			(at 309.88 128.524 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" ""
-			(at 309.88 132.08 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 309.88 132.08 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid b5259475-cd83-4e9a-a40f-f0d4ad7befd6)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "#PWR0103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "03_HPM_Capacitance:22uF,16V,_0805")
 		(at 246.38 67.31 0)
 		(unit 1)
@@ -5893,7 +3816,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0805_2012Metric"
+		(property "Footprint" "lcsc:C0805"
+			(at 246.38 80.01 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C98190"
 			(at 246.38 80.01 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5907,7 +3837,7 @@
 				hide
 			)
 		)
-		(property "Model" " CL21A226MOQNNNE"
+		(property "Model" "CL21A226MOQNNNE"
 			(at 245.11 82.55 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5991,172 +3921,6 @@
 		)
 	)
 	(symbol
-		(lib_id "00_HPM_power:+5V")
-		(at 111.76 132.08 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid d11f07cd-dfcd-4484-89ce-bcbcbade9dc7)
-		(property "Reference" "#PWR?"
-			(at 111.76 135.89 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Value" "+5V"
-			(at 111.76 128.27 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 132.08 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 132.08 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 44aa4110-856e-421e-9502-195c54c53d21)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "#PWR090")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "02_HPM_Resistor:10K_0402")
-		(at 138.43 140.97 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid d18d38de-358a-4043-8613-2be8c8bbfa97)
-		(property "Reference" "R?"
-			(at 139.7 139.7 90)
-			(effects
-				(font (size 1.27 1.27))
-				(justify right)
-			)
-		)
-		(property "Value" "10K"
-			(at 139.7 142.24 90)
-			(effects
-				(font (size 1.27 1.27))
-				(justify right)
-			)
-		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
-			(at 140.97 140.97 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 138.43 140.97 90)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "0402WGF1002TCE"
-			(at 146.05 140.97 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" "UNI-ROYAL(厚声)"
-			(at 143.51 140.97 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 138.43 140.97 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 6f3467c7-0a23-49ca-a196-8b82300beb5d)
-		)
-		(pin "2"
-			(uuid 5e511af1-f628-472e-9e60-2c75f9063d3e)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "R72")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3VA")
-		(at 180.34 132.08 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid d5388413-efc1-432c-b4bc-724e8ba67a3f)
-		(property "Reference" "#PWR?"
-			(at 180.34 135.89 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Value" "+3.3VA"
-			(at 180.34 128.27 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" ""
-			(at 180.34 132.08 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 180.34 132.08 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 4221f1d9-0257-4b5f-af9b-af39ff704392)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "#PWR095")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "03_HPM_Capacitance:22uF,16V,_0805")
 		(at 280.67 67.31 0)
 		(unit 1)
@@ -6178,7 +3942,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0805_2012Metric"
+		(property "Footprint" "lcsc:C0805"
+			(at 280.67 80.01 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C98190"
 			(at 280.67 80.01 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -6192,7 +3963,7 @@
 				hide
 			)
 		)
-		(property "Model" " CL21A226MOQNNNE"
+		(property "Model" "CL21A226MOQNNNE"
 			(at 279.4 82.55 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -6223,237 +3994,6 @@
 			(project "hahub"
 				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
 					(reference "C65")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "08_HPM_Power_IC:LP5907MFX-3.3/NOPB")
-		(at 152.4 134.62 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced)
-		(uuid de75ad22-f5fb-4cff-a498-352aa2cc5333)
-		(property "Reference" "U?"
-			(at 152.4 124.46 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Value" "LP5907MFX-3.3/NOPB"
-			(at 152.4 127 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" "06_HPM_SOT:SOT-23-5"
-			(at 151.765 142.24 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 132.08 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "LP5907MFX-3.3/NOPB"
-			(at 152.4 148.59 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" "TI"
-			(at 152.4 153.67 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 152.4 151.13 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 70272b85-c9ba-40f2-b825-4a0545ee9764)
-		)
-		(pin "2"
-			(uuid 27437b39-ef9e-41e9-8616-3c747d9688bb)
-		)
-		(pin "3"
-			(uuid 581dce40-7eb9-431a-8dc8-7e387f73d27f)
-		)
-		(pin "4"
-			(uuid d8135353-db4b-4b60-918a-30bc06d64bc7)
-		)
-		(pin "5"
-			(uuid f1fc1702-be8f-416b-b03b-67e65399d10e)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "03_HPM_Capacitance:0.1uF,16V_0402")
-		(at 298.45 139.7 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid e39c0c23-b208-417b-8752-093042cd0431)
-		(property "Reference" "C68"
-			(at 299.085 137.16 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF,16V"
-			(at 299.085 142.24 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
-			(at 300.99 153.67 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 298.45 139.7 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "CL05B104KO5NNNC"
-			(at 299.72 156.21 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" "SAMSUNG(三星)"
-			(at 298.45 151.13 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "DNP" ""
-			(at 298.45 139.7 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 298.45 139.7 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 543a4cbf-5c30-41fc-bb2c-6b77b0b71a3e)
-		)
-		(pin "2"
-			(uuid d15521d2-442b-4d66-9bfd-9af4e9dbcdde)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "C68")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "03_HPM_Capacitance:0.1uF,16V_0402")
-		(at 236.22 138.43 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid e7559d4c-4b8e-4265-8b0f-dbab2d022e12)
-		(property "Reference" "C62"
-			(at 236.855 135.89 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF,16V"
-			(at 236.22 140.97 0)
-			(effects
-				(font (size 1.27 1.27))
-				(justify left)
-			)
-		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
-			(at 238.76 152.4 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 236.22 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "CL05B104KO5NNNC"
-			(at 237.49 154.94 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" "SAMSUNG(三星)"
-			(at 236.22 149.86 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 236.22 138.43 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 101180a0-08dd-4646-b715-0401733c5a38)
-		)
-		(pin "2"
-			(uuid a6f7f838-1cc8-4656-9c99-36d85ad46a91)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/26258b01-d699-48f1-bf49-060b9aea75c9"
-					(reference "C62")
 					(unit 1)
 				)
 			)

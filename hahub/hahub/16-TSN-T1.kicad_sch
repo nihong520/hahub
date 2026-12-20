@@ -1,7 +1,7 @@
 (kicad_sch
 	(version 20230121)
 	(generator eeschema)
-	(uuid 58533412-49c9-4513-a350-c2989c48f8c1)
+	(uuid ddae3478-2379-4bfd-9f96-084a440411f3)
 	(paper "A3")
 	(title_block
 		(title "HAHUB")
@@ -114,7 +114,14 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+			(property "Footprint" "lcsc:C0402"
+				(at 2.54 -13.97 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C1525"
 				(at 2.54 -13.97 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -314,7 +321,14 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(property "Footprint" "lcsc:L0603"
+				(at 2.54 -5.715 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C370058"
 				(at 2.54 -5.715 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -438,7 +452,14 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+			(property "Footprint" "lcsc:C0402"
+				(at 3.81 -7.62 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C14445"
 				(at 3.81 -7.62 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -452,7 +473,7 @@
 					hide
 				)
 			)
-			(property "Model" " CL05A105KP5NNNC"
+			(property "Model" "CL05A105KP5NNNC"
 				(at 2.54 -10.16 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -636,7 +657,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+			(property "Footprint" "lcsc:C0603"
+				(at 0 -11.43 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C19702"
 				(at 0 -11.43 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -650,7 +678,7 @@
 					hide
 				)
 			)
-			(property "Model" " CL10A106KP8NNNC"
+			(property "Model" "CL10A106KP8NNNC"
 				(at 0 -8.89 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1323,7 +1351,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(property "Footprint" "lcsc:R0402"
+				(at 0 -2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C25900"
 				(at 0 -2.54 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1337,7 +1372,7 @@
 					hide
 				)
 			)
-			(property "Model" " 0402WGF4701TCE"
+			(property "Model" "0402WGF4701TCE"
 				(at 0 -7.62 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1437,7 +1472,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(property "Footprint" "lcsc:R0402"
+				(at 0 -2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C25744"
 				(at 0 -2.54 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1547,7 +1589,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "09_HPM_Oscillator:3225"
+			(property "Footprint" "lcsc:CRYSTAL-SMD_4P-L3.2-W2.5-BL"
+				(at 18.415 -17.145 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C9006"
 				(at 18.415 -17.145 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1709,7 +1758,14 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+			(property "Footprint" "lcsc:C0402"
+				(at 3.81 -7.62 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C1549"
 				(at 3.81 -7.62 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -1816,7 +1872,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "07_HPM_Inductance:ACT1210L"
+			(property "Footprint" "lcsc:FILTER-SMD_4P-L3.2-W2.5-BL_ACT1210"
+				(at 10.16 -12.065 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C131444"
 				(at 10.16 -12.065 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -2004,7 +2067,14 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+			(property "Footprint" "lcsc:C0402"
+				(at 3.81 -7.62 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C110251"
 				(at 3.81 -7.62 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -2122,7 +2192,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(property "Footprint" "lcsc:R0402"
+				(at 0 -2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C11702"
 				(at 0 -2.54 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -2235,7 +2312,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.81_1x02_P3.81mm_Horizontal"
+			(property "Footprint" "lcsc:CONN-TH_2P-P3.81_KF2EDGR-3.81-2P"
+				(at 0 0 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C441182"
 				(at 0 0 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -2356,7 +2440,14 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+			(property "Footprint" "lcsc:C0402"
+				(at 3.81 -7.62 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C84705"
 				(at 3.81 -7.62 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -2474,7 +2565,14 @@
 					(font (size 1.27 1.27))
 				)
 			)
-			(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+			(property "Footprint" "lcsc:R0402"
+				(at 0 -2.54 0)
+				(effects
+					(font (size 1.27 1.27))
+					hide
+				)
+			)
+			(property "LCSC" "C25741"
 				(at 0 -2.54 0)
 				(effects
 					(font (size 1.27 1.27))
@@ -2581,15 +2679,15 @@
 			)
 			(justify left bottom)
 		)
-		(uuid 8c1c77b3-ca5a-4a36-a07a-f1c771f965d7)
+		(uuid cd2a62a9-2393-4ec5-82af-040d4a9ae47a)
 	)
-	(text "TSN 100BASE-T1 PHY: NXP TJA1103AHN, RGMII 接 HPM6E00 TSW 端口 (与 TSN-P1 的 YT8531 引脚一一对应)"
+	(text "TSN 100BASE-T1 PHY: NXP TJA1103AHN, RGMII 接 HPM6E8YIGN1 TSW 端口 P1 (PB00-PB11) / P3 (PF02-PF13)"
 		(at 25.4 27.94 0)
 		(effects
 			(font (size 1.5 1.5))
 			(justify left bottom)
 		)
-		(uuid c5acba21-1cc8-49db-9d54-ff27c8c42402)
+		(uuid e2e7cf7b-c64e-41f3-ad31-661e45f59034)
 	)
 	(text "VDDIO (pin22/27/35): VCC 经磁珠, 同 MCU IO 电平 (默认3.3V)"
 		(at 25.4 39.37 0)
@@ -2597,7 +2695,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 2ff6b6fd-347f-428c-a1b1-4d5fab95f9a9)
+		(uuid 79f92853-e25a-44f8-9034-2143a567ef17)
 	)
 	(symbol
 		(lib_id "00_HPM_power:VCC")
@@ -2606,7 +2704,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 724b4b2b-09b8-48e3-aced-086723cdb552)
+		(uuid ca758a12-1a13-5f76-9767-4df887d450f3)
 		(property "Reference" "#PWR501"
 			(at 27.94 49.53 0)
 			(effects
@@ -2635,11 +2733,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 44955df3-aad3-44c7-8ced-13fe91411a86)
+			(uuid 98d29992-405f-476d-8ac7-d9fd71f43582)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR501")
 					(unit 1)
 				)
@@ -2653,18 +2751,18 @@
 	(wire
 		(pts (xy 27.94 45.72) (xy 33.02 45.72))
 		(stroke (width 0) (type default))
-		(uuid 637ed8c6-503f-4c6c-a9a8-cb087b618573)
+		(uuid 5b71670b-cfdc-40ba-a12e-ecc31f094227)
 	)
 	(wire
 		(pts (xy 33.02 45.72) (xy 38.1 45.72))
 		(stroke (width 0) (type default))
-		(uuid 1ad1fca1-15d7-40c4-9187-634b40d64069)
+		(uuid 14e7ce7b-4db5-47d4-85f5-013bac8bc8d0)
 	)
 	(junction
 		(at 33.02 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid e144255d-654f-4af5-bcbc-84c888d37d42)
+		(uuid fe564882-94d0-4479-9143-0b2121d55a13)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:0.1uF,16V_0402")
@@ -2673,7 +2771,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 44e4b5c8-856a-48ff-a073-77d0f23c87ee)
+		(uuid 7d9d8ab3-bab8-52b0-bdf3-fd08e30b6c4d)
 		(property "Reference" "C301"
 			(at 34.925 48.26 0)
 			(effects
@@ -2688,7 +2786,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 35.56 63.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 35.56 63.5 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -2724,14 +2829,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 4ae6ad2c-daa5-4e2a-9cf3-1fb23c42e5b6)
+			(uuid 277da57a-507d-4d17-b26e-ff28a8b023ac)
 		)
 		(pin "2"
-			(uuid d1b1b856-3cac-4998-bc56-b6033cdbcd1f)
+			(uuid cf4106e5-5a0c-4ea1-b3e9-2613dc018368)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C301")
 					(unit 1)
 				)
@@ -2749,7 +2854,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 859c824d-b133-4f67-986f-1b972ced37d8)
+		(uuid 867f2c8f-ec0b-53d1-bb17-bff0ba7dd14d)
 		(property "Reference" "#PWR502"
 			(at 33.02 59.69 0)
 			(effects
@@ -2778,11 +2883,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 11ed619e-3481-4467-8b79-d922efe8061a)
+			(uuid 52987f0e-923d-43d0-b6a1-1e6400daba7c)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR502")
 					(unit 1)
 				)
@@ -2800,7 +2905,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 2af32562-121f-433d-9eed-609790a2ddfd)
+		(uuid 4460b044-d5c8-5706-9c02-e5d56a160eb1)
 		(property "Reference" "FB14"
 			(at 40.64 41.275 0)
 			(effects
@@ -2813,7 +2918,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+		(property "Footprint" "lcsc:L0603"
+			(at 40.64 51.435 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C370058"
 			(at 40.64 51.435 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -2849,14 +2961,14 @@
 			)
 		)
 		(pin "1"
-			(uuid d95113a5-9789-4725-be4e-b8c1ff252606)
+			(uuid 476d7b44-e11f-467e-a89a-a1809263e77d)
 		)
 		(pin "2"
-			(uuid 1f12d94a-6cd7-4975-82c0-a22d7fc640b4)
+			(uuid d5a755f7-b444-49ec-9926-2baaf515be1c)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "FB14")
 					(unit 1)
 				)
@@ -2870,29 +2982,29 @@
 	(wire
 		(pts (xy 43.18 45.72) (xy 53.34 45.72))
 		(stroke (width 0) (type default))
-		(uuid a2d629aa-e38a-47b4-816a-18c74e90185a)
+		(uuid ca6be84f-b0f4-4cfd-82b7-13dedc4ad3b6)
 	)
 	(wire
 		(pts (xy 53.34 45.72) (xy 63.5 45.72))
 		(stroke (width 0) (type default))
-		(uuid d7a6f1cb-9a29-46fd-afda-dc98bbc104d8)
+		(uuid 9352e0ca-53a4-41d2-bed4-85da0de6a5c6)
 	)
 	(wire
 		(pts (xy 63.5 45.72) (xy 73.66 45.72))
 		(stroke (width 0) (type default))
-		(uuid ab3c4a71-1560-4e91-894d-34403baa65d3)
+		(uuid 08ef3aac-e53a-4061-b685-311224cf9fa5)
 	)
 	(junction
 		(at 53.34 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid a3c1ceeb-9f52-4477-b055-2ab958e6012b)
+		(uuid 0e9e2c90-6e70-42bc-ae2d-c28adfb14f85)
 	)
 	(junction
 		(at 63.5 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid e62f394f-9a05-4bd0-8a01-53838952f0ff)
+		(uuid bd2fb56d-49fc-4b9f-83a4-f7dba03ec18c)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:1uF,10V_0402")
@@ -2901,7 +3013,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 91fca54f-3268-447c-a8e8-ef16169c5b57)
+		(uuid a2f71037-a06f-50b5-ac95-9b824163fc59)
 		(property "Reference" "C302"
 			(at 55.245 48.26 0)
 			(effects
@@ -2916,7 +3028,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 57.15 57.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C14445"
 			(at 57.15 57.15 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -2930,7 +3049,7 @@
 				hide
 			)
 		)
-		(property "Model" " CL05A105KP5NNNC"
+		(property "Model" "CL05A105KP5NNNC"
 			(at 55.88 59.69 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -2952,14 +3071,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 3ffabe48-f138-4a91-948d-e601dcf2807f)
+			(uuid 8c747986-6e84-4cfe-82a6-89cb13b6a49a)
 		)
 		(pin "2"
-			(uuid 864a4b22-281a-473c-b203-1f029bf999ce)
+			(uuid 936f9d9c-3998-4a9e-87ae-65b4cf6d7925)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C302")
 					(unit 1)
 				)
@@ -2977,7 +3096,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 8dc208b4-4082-47f6-9c63-396c4f2700df)
+		(uuid d77993af-daab-552b-a6cf-841a72ba2bac)
 		(property "Reference" "#PWR503"
 			(at 53.34 59.69 0)
 			(effects
@@ -3006,11 +3125,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 104fe9fc-3278-4cec-a973-5d148d2771c0)
+			(uuid f960e39c-d707-4f90-9c64-4f3451b701f4)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR503")
 					(unit 1)
 				)
@@ -3028,7 +3147,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid e54aacf7-7613-4022-9ef4-98778fa9dbcb)
+		(uuid de88819f-37fe-532d-a94b-9e33ae6ce50c)
 		(property "Reference" "C303"
 			(at 65.405 48.26 0)
 			(effects
@@ -3043,7 +3162,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 66.04 63.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 66.04 63.5 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3079,14 +3205,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 55b11107-dab2-495c-8355-c50293268967)
+			(uuid eb527a0d-e3f6-4909-9ed8-1f0da598e5e4)
 		)
 		(pin "2"
-			(uuid 2c72425f-0a96-4fed-9760-5f8ce15ca6fc)
+			(uuid 985a3bf1-a2e5-4a0a-bb91-6e0b581c75d6)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C303")
 					(unit 1)
 				)
@@ -3104,7 +3230,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 4f3df7c5-cbfb-415e-8b52-f3c70e29e32f)
+		(uuid 1122df45-e509-55ca-ad77-8f35d7939c90)
 		(property "Reference" "#PWR504"
 			(at 63.5 59.69 0)
 			(effects
@@ -3133,11 +3259,11 @@
 			)
 		)
 		(pin "1"
-			(uuid fc356b76-b584-4835-8f6b-942d2fc84e32)
+			(uuid d206b404-44f0-43c6-9ae7-39bf00d97981)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR504")
 					(unit 1)
 				)
@@ -3155,7 +3281,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 04b7c549-4416-41f8-a268-3ff8ee8a48a3)
+		(uuid c94f3db1-5db6-5f97-9846-3d94e51abdfa)
 		(property "Reference" "C304"
 			(at 75.565 48.26 0)
 			(effects
@@ -3170,7 +3296,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 76.2 63.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 76.2 63.5 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3206,14 +3339,14 @@
 			)
 		)
 		(pin "1"
-			(uuid ee922852-51e2-424b-80a9-7145c2a365b6)
+			(uuid ca380752-8a00-4691-93f6-c31d173d3069)
 		)
 		(pin "2"
-			(uuid 69c17c12-b1de-405a-b2fd-862cff78d7e0)
+			(uuid 5aa078d1-707b-4ae1-83e9-b9f0b560f163)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C304")
 					(unit 1)
 				)
@@ -3231,7 +3364,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 998ea383-52fe-43a4-9667-aa20586a5a75)
+		(uuid 90d6f134-b40a-56c5-beb1-3debfa26bdcf)
 		(property "Reference" "#PWR505"
 			(at 73.66 59.69 0)
 			(effects
@@ -3260,11 +3393,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 016d3ec3-80d8-4523-ace1-2e3c0d9f85d8)
+			(uuid a3bb6a1d-9150-4d46-999c-16640464d956)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR505")
 					(unit 1)
 				)
@@ -3281,7 +3414,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 6c5d10e0-cb8c-444d-812b-32d274ee6b4c)
+		(uuid d31cf768-8252-41f2-ba92-1af559ec4352)
 	)
 	(text "VREGD_IN (pin4): +3.3V 经磁珠, 内部 LDO 产生 VDD_CORE 1.1V"
 		(at 25.4 62.23 0)
@@ -3289,7 +3422,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 0b04fe81-9c78-499d-9fd9-03c9ffb10d92)
+		(uuid 66863012-2956-41fb-a4c4-8b791da56922)
 	)
 	(symbol
 		(lib_id "power:+3.3V")
@@ -3298,7 +3431,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid d1164b4c-5016-477d-b8ba-d4a25f290762)
+		(uuid e76866bb-28dc-5ccf-8a58-3fd51c0becb9)
 		(property "Reference" "#PWR506"
 			(at 27.94 72.39 0)
 			(effects
@@ -3327,11 +3460,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 717a6520-071c-4b25-94bf-4f7630edcd8d)
+			(uuid 00669569-14e5-425e-998e-7062d4fce300)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR506")
 					(unit 1)
 				)
@@ -3345,18 +3478,18 @@
 	(wire
 		(pts (xy 27.94 68.58) (xy 33.02 68.58))
 		(stroke (width 0) (type default))
-		(uuid 0e5132a5-8d32-463c-ad47-8594b48a4195)
+		(uuid 44da884e-fc70-499c-8287-aee014b17293)
 	)
 	(wire
 		(pts (xy 33.02 68.58) (xy 38.1 68.58))
 		(stroke (width 0) (type default))
-		(uuid 3638a871-3fe8-4d3f-b604-61c26cbc9492)
+		(uuid eb327928-1e7e-4795-bc61-3cd0b527af89)
 	)
 	(junction
 		(at 33.02 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid fcfdab98-edb4-4446-92f4-d30107444c70)
+		(uuid 8176d7a2-5337-469f-9654-2b722dac8b52)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:0.1uF,16V_0402")
@@ -3365,7 +3498,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid db3bee2b-44f5-41f5-9d18-2389dbe50c99)
+		(uuid a4ef8bca-4306-55f9-baf1-47ed0c572b65)
 		(property "Reference" "C305"
 			(at 34.925 71.12 0)
 			(effects
@@ -3380,7 +3513,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 35.56 86.36 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 35.56 86.36 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3416,14 +3556,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 19550a2f-0df1-42f4-b90f-80a1319b31a3)
+			(uuid ed84e277-6f71-41a5-b573-4a21e7999040)
 		)
 		(pin "2"
-			(uuid cade3818-6a00-47f3-a7bc-bae66d89fbfc)
+			(uuid bb2335e8-1d65-4092-bc35-4093c3cfca47)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C305")
 					(unit 1)
 				)
@@ -3441,7 +3581,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid b806432d-7a63-4b52-8baf-671714168f89)
+		(uuid 04fdfcbf-ff5b-540f-bd5a-3eccc4e32f24)
 		(property "Reference" "#PWR507"
 			(at 33.02 82.55 0)
 			(effects
@@ -3470,11 +3610,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 54c64837-29be-45be-abb8-d5b54eea2ebc)
+			(uuid 151875f6-6755-4038-9a7a-fb313981411c)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR507")
 					(unit 1)
 				)
@@ -3492,7 +3632,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid bccf9542-50e2-4107-8744-04459dd9ea42)
+		(uuid 4f96b591-1b79-55f9-95d1-8bb0ee315dcc)
 		(property "Reference" "FB15"
 			(at 40.64 64.135 0)
 			(effects
@@ -3505,7 +3645,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+		(property "Footprint" "lcsc:L0603"
+			(at 40.64 74.295 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C370058"
 			(at 40.64 74.295 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3541,14 +3688,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 900c9427-57c4-417a-95ee-4ac6ac452740)
+			(uuid 24f6890b-5f7b-49ba-9837-62b84b933888)
 		)
 		(pin "2"
-			(uuid 6b3b6106-9ef6-478d-9fe1-e3dddc1dbf2d)
+			(uuid 2882318d-a5bd-4842-9b50-467b008f2a84)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "FB15")
 					(unit 1)
 				)
@@ -3562,18 +3709,18 @@
 	(wire
 		(pts (xy 43.18 68.58) (xy 53.34 68.58))
 		(stroke (width 0) (type default))
-		(uuid f9b759a3-4c6e-47ca-bcc4-c6d05698af87)
+		(uuid 1e26052e-a7b1-47e6-8a46-0a5262369191)
 	)
 	(wire
 		(pts (xy 53.34 68.58) (xy 63.5 68.58))
 		(stroke (width 0) (type default))
-		(uuid 1eacb0e3-6238-4295-a5bd-090f72f0f08f)
+		(uuid bf8b25bd-abea-454c-992a-3cb385fc0397)
 	)
 	(junction
 		(at 53.34 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid a21449bf-4ab2-4a08-913a-7e93b66a3f87)
+		(uuid 03ba6f6f-9f53-4777-89ed-8b7d0cd25f3f)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:1uF,10V_0402")
@@ -3582,7 +3729,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 1e1f9923-0eca-4ecf-85b5-16174aad6a4c)
+		(uuid 10aa6d13-39d8-5ab4-a5b7-611011bb6ecb)
 		(property "Reference" "C306"
 			(at 55.245 71.12 0)
 			(effects
@@ -3597,7 +3744,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 57.15 80.01 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C14445"
 			(at 57.15 80.01 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3611,7 +3765,7 @@
 				hide
 			)
 		)
-		(property "Model" " CL05A105KP5NNNC"
+		(property "Model" "CL05A105KP5NNNC"
 			(at 55.88 82.55 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3633,14 +3787,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 16e03de2-2159-40e1-a274-53f7b5feaff3)
+			(uuid df87a191-e683-4ccc-845a-33de7c630450)
 		)
 		(pin "2"
-			(uuid 14e8d8e4-6289-4d36-838d-7b23b52ec8a2)
+			(uuid 29eb791d-5527-441c-ac47-b21a1606074a)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C306")
 					(unit 1)
 				)
@@ -3658,7 +3812,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid f8be338d-d1a4-4b53-9925-0dfd4de7746b)
+		(uuid 9a66687d-4ae6-5ccd-87b4-29fed568a899)
 		(property "Reference" "#PWR508"
 			(at 53.34 82.55 0)
 			(effects
@@ -3687,11 +3841,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 8c08f9de-5d9f-46e8-9484-a9f7f4d9ada6)
+			(uuid 06d01f4b-dfd1-4671-aa79-c85bc517ff97)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR508")
 					(unit 1)
 				)
@@ -3709,7 +3863,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 47130a51-c7fc-466e-a9af-a74b3967323e)
+		(uuid 8e44c1d9-3400-5f76-a775-6be6b740ff84)
 		(property "Reference" "C307"
 			(at 65.405 71.12 0)
 			(effects
@@ -3724,7 +3878,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 66.04 86.36 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 66.04 86.36 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3760,14 +3921,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 5b5c24d5-5ea2-424a-9717-a7a52f69251a)
+			(uuid 6a0caf87-a9eb-4891-b827-0796110e4a9c)
 		)
 		(pin "2"
-			(uuid 747e2119-fc2f-4d8f-8644-5683d8bce942)
+			(uuid 7137836d-adc8-4472-8761-a9aa2c5507f4)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C307")
 					(unit 1)
 				)
@@ -3785,7 +3946,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 0c0bb29e-9461-4627-88eb-967399c5819e)
+		(uuid 906a8008-ca61-5b73-80c8-9389db357221)
 		(property "Reference" "#PWR509"
 			(at 63.5 82.55 0)
 			(effects
@@ -3814,11 +3975,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 9478d172-c4bb-45eb-bde1-21e8f3d8fccf)
+			(uuid edadeb77-ef42-4ecf-9ffb-726275891ff0)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR509")
 					(unit 1)
 				)
@@ -3835,7 +3996,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 718a0245-f6ac-4965-b80f-826f3e145458)
+		(uuid ccadfbef-8ce8-4265-a53d-a23532e8b9f7)
 	)
 	(text "VREGA_IN (pin7) + VDDA_AO (pin9): +3.3V 经磁珠, 内部 LDO 产生 VDDA_TRX 2.5V"
 		(at 25.4 85.09 0)
@@ -3843,7 +4004,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 12657306-0bd0-4903-a602-b703d48dc81a)
+		(uuid 951bae62-b8ec-4c5f-a377-d0d6cad63565)
 	)
 	(symbol
 		(lib_id "power:+3.3V")
@@ -3852,7 +4013,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 7348eb1b-f9aa-499e-aee4-9c248661e421)
+		(uuid 20503269-3d8d-5046-9459-5f4708b0e085)
 		(property "Reference" "#PWR510"
 			(at 27.94 95.25 0)
 			(effects
@@ -3881,11 +4042,11 @@
 			)
 		)
 		(pin "1"
-			(uuid c00b80e3-a83d-4336-8c2c-44a851e79e8a)
+			(uuid 9692b6e9-14bf-46c7-a32a-a422b17e4396)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR510")
 					(unit 1)
 				)
@@ -3899,18 +4060,18 @@
 	(wire
 		(pts (xy 27.94 91.44) (xy 33.02 91.44))
 		(stroke (width 0) (type default))
-		(uuid 883634f2-bf2a-4988-9a1a-9100d8bb8d81)
+		(uuid 12f3c5f6-5f0d-4ea7-88e3-b4da180b2447)
 	)
 	(wire
 		(pts (xy 33.02 91.44) (xy 38.1 91.44))
 		(stroke (width 0) (type default))
-		(uuid a7167f3d-7365-47a2-9a5c-50b3c83b880c)
+		(uuid 6ac690dc-1bf0-44c3-b63a-52811b468552)
 	)
 	(junction
 		(at 33.02 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid f720e647-1116-4ae2-a40e-83c904c94f19)
+		(uuid 47bd0741-6761-4edc-8cf7-8c53790c3366)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:0.1uF,16V_0402")
@@ -3919,7 +4080,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 010467e1-9137-4471-bc6a-7d9ba04dfe20)
+		(uuid 148b1bc1-d91a-5c52-bbc5-a4cc48056f52)
 		(property "Reference" "C308"
 			(at 34.925 93.98 0)
 			(effects
@@ -3934,7 +4095,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 35.56 109.22 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 35.56 109.22 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -3970,14 +4138,14 @@
 			)
 		)
 		(pin "1"
-			(uuid d5e891bc-4490-49a8-adb7-babfe6f1b4f4)
+			(uuid 5b48d42b-5d8c-4206-9816-0f6d2cf216a5)
 		)
 		(pin "2"
-			(uuid 6b48ba7c-060a-47da-a36a-4355e245afcd)
+			(uuid de91e241-70b1-443a-8af2-0971e0e9331b)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C308")
 					(unit 1)
 				)
@@ -3995,7 +4163,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid b36e3b3f-4bb7-43f6-b666-2bcf4d5118c2)
+		(uuid d8620e2b-8da6-5f9d-ab0d-aef909dd7294)
 		(property "Reference" "#PWR511"
 			(at 33.02 105.41 0)
 			(effects
@@ -4024,11 +4192,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 13ac7eaf-8589-4ec5-90a5-44fd102f7f43)
+			(uuid 89c212bb-b57a-45f6-981f-75fb969cb2a7)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR511")
 					(unit 1)
 				)
@@ -4046,7 +4214,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 35e909ec-7a2a-4dd7-80aa-70e3484d124c)
+		(uuid 4a08a740-e2e6-5f44-aecf-0ccad589ff52)
 		(property "Reference" "FB16"
 			(at 40.64 86.995 0)
 			(effects
@@ -4059,7 +4227,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+		(property "Footprint" "lcsc:L0603"
+			(at 40.64 97.155 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C370058"
 			(at 40.64 97.155 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4095,14 +4270,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 3fe7398f-5670-4ccf-80b0-dc69fb47db42)
+			(uuid f37fb3ff-036c-45c6-94fc-7cdfc8c86360)
 		)
 		(pin "2"
-			(uuid 9a5e168b-712b-4511-b075-5014991f53b9)
+			(uuid 8cf86ec8-0cd9-4d68-ac4b-2e749b42fc90)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "FB16")
 					(unit 1)
 				)
@@ -4116,29 +4291,29 @@
 	(wire
 		(pts (xy 43.18 91.44) (xy 53.34 91.44))
 		(stroke (width 0) (type default))
-		(uuid 45ad92be-eef2-4a96-a2cf-c93a820d7388)
+		(uuid e7238a74-f6fb-46d5-b4e9-2c1781f85105)
 	)
 	(wire
 		(pts (xy 53.34 91.44) (xy 63.5 91.44))
 		(stroke (width 0) (type default))
-		(uuid d69dda2d-51fc-4080-a3e3-a1e1dca64f6b)
+		(uuid 3647b959-e9cc-4da5-a610-6be523861232)
 	)
 	(wire
 		(pts (xy 63.5 91.44) (xy 73.66 91.44))
 		(stroke (width 0) (type default))
-		(uuid 1e3aeecc-6f6f-448f-9561-6029d783f1dd)
+		(uuid 97437ea9-a464-4d50-878f-987156ca025d)
 	)
 	(junction
 		(at 53.34 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 914d8fd0-4043-4467-9686-b64ca78e70ec)
+		(uuid 8423f729-4df7-4693-8b58-44ff3f7f9e2e)
 	)
 	(junction
 		(at 63.5 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 72d619bf-0826-4066-9562-aafac83ebceb)
+		(uuid 77dd9ed8-afe9-4b10-80fc-8159cafeb7ea)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:1uF,10V_0402")
@@ -4147,7 +4322,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid fa7db66f-69fc-4ad9-9af4-670a3e6b400d)
+		(uuid fe37e037-6e50-5cc2-acfb-cf0c03c23732)
 		(property "Reference" "C309"
 			(at 55.245 93.98 0)
 			(effects
@@ -4162,7 +4337,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 57.15 102.87 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C14445"
 			(at 57.15 102.87 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4176,7 +4358,7 @@
 				hide
 			)
 		)
-		(property "Model" " CL05A105KP5NNNC"
+		(property "Model" "CL05A105KP5NNNC"
 			(at 55.88 105.41 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4198,14 +4380,14 @@
 			)
 		)
 		(pin "1"
-			(uuid d2ad1775-65f7-49d5-a376-7f87a8b1442d)
+			(uuid 2975a909-d051-4385-8198-2efc15615608)
 		)
 		(pin "2"
-			(uuid 0dcb936b-5e63-4f8e-995a-82d71c1b1fc3)
+			(uuid cb0d6abe-0f17-4446-b179-438d6cdbbb3f)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C309")
 					(unit 1)
 				)
@@ -4223,7 +4405,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 82295a8e-cce3-48cb-84a7-f655573a6d32)
+		(uuid da881f67-47fa-5cd1-9ec4-c0823e47af4f)
 		(property "Reference" "#PWR512"
 			(at 53.34 105.41 0)
 			(effects
@@ -4252,11 +4434,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 9be0d9c8-23e7-4a89-92ee-9a99d5dbf828)
+			(uuid de0cadf1-48d5-4932-a55e-a58d5267a50e)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR512")
 					(unit 1)
 				)
@@ -4274,7 +4456,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 04be4c25-baba-4308-9947-4aba5ed61d1d)
+		(uuid 848fb0cc-d72e-5999-85c9-1b4df5198d37)
 		(property "Reference" "C310"
 			(at 65.405 93.98 0)
 			(effects
@@ -4289,7 +4471,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 66.04 109.22 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 66.04 109.22 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4325,14 +4514,14 @@
 			)
 		)
 		(pin "1"
-			(uuid e431f4c0-3325-47ce-9e5f-982470176cfc)
+			(uuid 226dc9eb-3ee4-400b-895c-efb9155dc3c9)
 		)
 		(pin "2"
-			(uuid 717901ea-195d-4c77-a7c4-a38febf3a531)
+			(uuid 6ea4a284-0986-4022-86e2-6b21685dbb60)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C310")
 					(unit 1)
 				)
@@ -4350,7 +4539,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid de237dc6-13c0-44ea-8dd0-308ba5f1f9b3)
+		(uuid 77f2cccf-29c1-56e2-8814-0799f83574a6)
 		(property "Reference" "#PWR513"
 			(at 63.5 105.41 0)
 			(effects
@@ -4379,11 +4568,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 260382c6-4bad-43e1-b261-fe5908c3ce5c)
+			(uuid 9abb4108-feb9-4cb6-98bc-7fada5343c45)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR513")
 					(unit 1)
 				)
@@ -4401,7 +4590,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 2b3aa7fc-2f4b-4766-a2d2-6fba93f59234)
+		(uuid fc6ab417-ed62-5ed5-b9e0-4d52f8e7731d)
 		(property "Reference" "C311"
 			(at 75.565 93.98 0)
 			(effects
@@ -4416,7 +4605,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 76.2 109.22 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 76.2 109.22 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4452,14 +4648,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 05f1b0eb-45f3-4656-8426-aa1fb09db46e)
+			(uuid a548bc72-5689-49f1-bb28-83117a740653)
 		)
 		(pin "2"
-			(uuid 89fcdce1-5632-4f47-b9a1-a0188918f80c)
+			(uuid 6118d14d-6c42-40ec-a1a1-8ebfeeff9ed1)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C311")
 					(unit 1)
 				)
@@ -4477,7 +4673,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 5ddb5344-2644-4261-88ec-7dab825c7f70)
+		(uuid 06e08188-d380-5b27-b9b0-10fc034a30a7)
 		(property "Reference" "#PWR514"
 			(at 73.66 105.41 0)
 			(effects
@@ -4506,11 +4702,11 @@
 			)
 		)
 		(pin "1"
-			(uuid ae8a92e9-acfd-439e-9897-9d2b99a47d52)
+			(uuid 7cc004f0-b0f4-4198-98e9-778d8a51cbea)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR514")
 					(unit 1)
 				)
@@ -4527,7 +4723,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 49258296-c6cd-47a3-866b-9f7dad0c6554)
+		(uuid 2f79e4e8-d9a9-4dab-8d5a-c6382b7bd227)
 	)
 	(text "VDD_CORE (pin3) 1.1V, 内部LDO输出"
 		(at 96.52 39.37 0)
@@ -4535,23 +4731,23 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 7547db87-1e69-4a5a-b6d9-091159314099)
+		(uuid 276d38d1-573c-4c9c-8c3c-6fdd32e1e5b5)
 	)
 	(wire
 		(pts (xy 96.52 45.72) (xy 106.68 45.72))
 		(stroke (width 0) (type default))
-		(uuid 18680af5-ebd3-43a5-9585-e92e7c1d2c89)
+		(uuid 52d53533-459d-4a7a-bceb-1617fe4bdecc)
 	)
 	(wire
 		(pts (xy 106.68 45.72) (xy 116.84 45.72))
 		(stroke (width 0) (type default))
-		(uuid d182fb44-34b5-4860-b7d4-bc54ea64d1c3)
+		(uuid e1946c23-7622-45dd-b874-781fa54eed0a)
 	)
 	(junction
 		(at 106.68 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid c769a559-d758-4929-9325-22afb93f481b)
+		(uuid b3dd43a9-75a9-42d9-8b77-d648eb071fd7)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:10uF,10V_0603")
@@ -4560,7 +4756,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 15e47124-b4c2-47ed-b70a-06e2727030f2)
+		(uuid 8ce0a9fc-6ff2-5ef6-82db-6edcaf5a4d05)
 		(property "Reference" "C312"
 			(at 108.585 48.26 0)
 			(effects
@@ -4575,7 +4771,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0603_1608Metric"
+		(property "Footprint" "lcsc:C0603"
+			(at 106.68 60.96 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C19702"
 			(at 106.68 60.96 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4589,7 +4792,7 @@
 				hide
 			)
 		)
-		(property "Model" " CL10A106KP8NNNC"
+		(property "Model" "CL10A106KP8NNNC"
 			(at 106.68 58.42 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4611,14 +4814,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 4c3dd531-89dc-4fe6-8de9-860f426ae397)
+			(uuid 306a7a83-5b52-48a5-abf1-9bf63e02b9b6)
 		)
 		(pin "2"
-			(uuid 39321023-40be-4fcb-ae4c-9e9a61694602)
+			(uuid 72dfa39a-adfc-4f52-975a-f9384ec90f03)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C312")
 					(unit 1)
 				)
@@ -4636,7 +4839,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 170f2ef0-b118-4753-a901-91f2dc86c52b)
+		(uuid 4f2433b6-1b04-5256-b1ed-dd45aa7d4aab)
 		(property "Reference" "#PWR515"
 			(at 106.68 59.69 0)
 			(effects
@@ -4665,11 +4868,11 @@
 			)
 		)
 		(pin "1"
-			(uuid e7160d17-27af-43de-931d-d19b24ab93ea)
+			(uuid 73a03a61-43da-41f2-a67a-277a16fbe5ef)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR515")
 					(unit 1)
 				)
@@ -4687,7 +4890,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 272ad0cd-cce8-4e22-922e-93f72a750c9f)
+		(uuid d06cf48b-bfd7-5b12-8f8d-99205801ae35)
 		(property "Reference" "C313"
 			(at 118.745 48.26 0)
 			(effects
@@ -4702,7 +4905,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 119.38 63.5 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 119.38 63.5 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4738,14 +4948,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 341e4d97-f33f-4092-ad11-38b99fda08e7)
+			(uuid 27782d30-8839-4d69-b41b-9440b21c50bd)
 		)
 		(pin "2"
-			(uuid bf0b764a-4d4a-436d-954c-c1c53794359c)
+			(uuid 55aefd50-f5ba-4532-96cc-f4f596fc2666)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C313")
 					(unit 1)
 				)
@@ -4763,7 +4973,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid c2578fbd-dd68-474c-9648-25dbc261e6af)
+		(uuid 53a8de2b-aeea-51d8-9289-7553ae064b00)
 		(property "Reference" "#PWR516"
 			(at 116.84 59.69 0)
 			(effects
@@ -4792,11 +5002,11 @@
 			)
 		)
 		(pin "1"
-			(uuid b81c8397-2c3d-4886-8aad-913fa8d6fc70)
+			(uuid 7f08bced-15ed-42c1-a416-b5c95e08de50)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR516")
 					(unit 1)
 				)
@@ -4813,7 +5023,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 6602fd78-b0a6-41f0-b2b2-5035efb2f2b2)
+		(uuid f7391756-3e23-4166-b7ef-f87181e068fe)
 	)
 	(text "VREGA_OUT (pin8) -> VDDA_TRX (pin13/16) 2.5V"
 		(at 96.52 62.23 0)
@@ -4821,34 +5031,34 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 20fec2ad-6b26-4b83-abdd-78a9825e52c5)
+		(uuid 7effc3af-9f10-415a-9c80-834dff872589)
 	)
 	(wire
 		(pts (xy 96.52 68.58) (xy 106.68 68.58))
 		(stroke (width 0) (type default))
-		(uuid c59a15ab-cdc4-4bd1-b586-3368aa9b40e3)
+		(uuid 17540dd5-1df0-4c5a-b5ce-2ae829467cbc)
 	)
 	(wire
 		(pts (xy 106.68 68.58) (xy 116.84 68.58))
 		(stroke (width 0) (type default))
-		(uuid 53a1d2cc-e85f-45fb-8679-91eb5aad66ec)
+		(uuid 053f39eb-3e1c-4505-8b63-63a39b07fc5c)
 	)
 	(wire
 		(pts (xy 116.84 68.58) (xy 127 68.58))
 		(stroke (width 0) (type default))
-		(uuid c699be7e-8f2d-4927-9327-42108ce97db3)
+		(uuid eae690e5-9346-48f0-a9c1-893451495178)
 	)
 	(junction
 		(at 106.68 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 6b7715b7-ffc6-4ede-b239-9c15ab4a969b)
+		(uuid 32b01fe5-17a5-459a-8668-bd267be34d70)
 	)
 	(junction
 		(at 116.84 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 71b370b8-cf40-4c26-acfe-ad91120d858c)
+		(uuid 2485cf6e-dd4b-47a3-b0f9-a4d4ef973673)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:1uF,10V_0402")
@@ -4857,7 +5067,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid e39c3d3e-7036-4f74-846b-a270ef285501)
+		(uuid a5e75ea5-b962-5bf8-a180-f510e80c9648)
 		(property "Reference" "C314"
 			(at 108.585 71.12 0)
 			(effects
@@ -4872,7 +5082,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 110.49 80.01 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C14445"
 			(at 110.49 80.01 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4886,7 +5103,7 @@
 				hide
 			)
 		)
-		(property "Model" " CL05A105KP5NNNC"
+		(property "Model" "CL05A105KP5NNNC"
 			(at 109.22 82.55 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -4908,14 +5125,14 @@
 			)
 		)
 		(pin "1"
-			(uuid eb9166ea-c69f-4e76-8e09-94936177a895)
+			(uuid da04c6de-127d-41f1-8c6a-8253490d055c)
 		)
 		(pin "2"
-			(uuid 164d9013-5013-4d00-a52b-5a34bc1934cd)
+			(uuid f2bea48e-f2b7-4c63-92df-0144ab445028)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C314")
 					(unit 1)
 				)
@@ -4933,7 +5150,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 01d43998-5d49-4e6e-877a-1e87cd97484d)
+		(uuid d2d21695-6a31-5ff0-9e84-6fca17da8911)
 		(property "Reference" "#PWR517"
 			(at 106.68 82.55 0)
 			(effects
@@ -4962,11 +5179,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 6f9ed3e8-f0c5-49f8-99fa-a81d21fcd4da)
+			(uuid 9d35bd7d-d638-437b-9ead-296c3b88fba2)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR517")
 					(unit 1)
 				)
@@ -4984,7 +5201,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 9acb6d82-277a-434e-b172-bf55aff871dc)
+		(uuid a7d45a57-7a30-539a-a7c6-d0e021d0929c)
 		(property "Reference" "C315"
 			(at 118.745 71.12 0)
 			(effects
@@ -4999,7 +5216,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 119.38 86.36 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 119.38 86.36 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5035,14 +5259,14 @@
 			)
 		)
 		(pin "1"
-			(uuid b8a83a80-ac19-4ccd-bbc0-facdf2b10d28)
+			(uuid addffc9c-fba7-4ba4-929e-adf55a0f6684)
 		)
 		(pin "2"
-			(uuid a4cbc014-226e-4573-be31-d2cb58a2e1df)
+			(uuid 75b79147-7cad-4fbe-8098-d97cd678119b)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C315")
 					(unit 1)
 				)
@@ -5060,7 +5284,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 9d19fbfd-c602-487b-aa49-bc638a99452d)
+		(uuid e3d780fc-92cb-56d2-a7bd-73750e6220b0)
 		(property "Reference" "#PWR518"
 			(at 116.84 82.55 0)
 			(effects
@@ -5089,11 +5313,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 8dc8dd86-b8db-44b6-bb78-c95ebedff3dc)
+			(uuid 1262e1f8-841d-4dcc-bb69-770ed4b81ab9)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR518")
 					(unit 1)
 				)
@@ -5111,7 +5335,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 69fede1b-1127-4e40-9bed-c388230d24fd)
+		(uuid e1eaf9cf-5d45-57b6-a14e-e690700292ec)
 		(property "Reference" "C316"
 			(at 128.905 71.12 0)
 			(effects
@@ -5126,7 +5350,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 129.54 86.36 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 129.54 86.36 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5162,14 +5393,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 70cab317-eecb-4798-9e2a-48eb07f76a5d)
+			(uuid a104936f-6732-4195-8b63-d28894fb2d21)
 		)
 		(pin "2"
-			(uuid 3b670311-2239-4636-9501-d70a8d04e567)
+			(uuid 44f6d9ec-6df8-4abe-b19e-82ea823cea85)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C316")
 					(unit 1)
 				)
@@ -5187,7 +5418,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 926fd964-8c5a-4230-9543-1f7d669a59bf)
+		(uuid 9e2bed76-f73b-52d3-b045-5e9624640aa0)
 		(property "Reference" "#PWR519"
 			(at 127 82.55 0)
 			(effects
@@ -5216,11 +5447,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 25316240-226e-4138-b1b2-bed60358f274)
+			(uuid 021d49e3-2674-4e3b-8781-b38beee0d29e)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR519")
 					(unit 1)
 				)
@@ -5237,7 +5468,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid aca9faa2-cfdd-4331-a778-1fdde2fdd0a9)
+		(uuid f3d75e69-71f7-4ada-b0a9-0fbff09c5ee8)
 	)
 	(symbol
 		(lib_id "hahub:TJA1103AHN_0Z")
@@ -5246,7 +5477,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 6a90cb73-1f6d-474a-9f0c-794c9bef3d43)
+		(uuid cf76f9f9-ec42-5396-b792-d14d5cdb1644)
 		(property "Reference" "U33"
 			(at 125.73 110.49 0)
 			(effects
@@ -5262,6 +5493,13 @@
 			)
 		)
 		(property "Footprint" "hahub:HVQFN-36_L6.0-W6.0-P0.50-BL-EP"
+			(at 162.56 165.1 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C5364875"
 			(at 162.56 165.1 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5297,119 +5535,119 @@
 			)
 		)
 		(pin "1"
-			(uuid 8671ca1f-ae31-4993-80ab-a4e752515a8e)
+			(uuid d115a19a-e8e2-42be-8338-0bf2d0c37f9b)
 		)
 		(pin "2"
-			(uuid f35221e0-7ca9-48f0-a79f-25106fd98e7e)
+			(uuid c26c14a7-9d99-4cd8-925d-3c3d39bd1ddf)
 		)
 		(pin "3"
-			(uuid 76192263-5241-4b87-badb-9530052e4d9d)
+			(uuid c7339d58-cb3b-4ac7-93d3-e708d3c1ff23)
 		)
 		(pin "4"
-			(uuid c6599096-e88d-4534-a65b-1bf2befbbdab)
+			(uuid 865deb70-4233-4b47-94a0-c23b7b3b38d3)
 		)
 		(pin "5"
-			(uuid c3e2ba84-9255-45b0-952d-8e670a903d27)
+			(uuid baa2051e-6c29-49fc-a86f-3452dfedf735)
 		)
 		(pin "6"
-			(uuid c74c8841-249c-4561-8b37-6561f7035b4c)
+			(uuid 5de73450-9cbd-460b-95fb-d61c02b8d1b4)
 		)
 		(pin "7"
-			(uuid 53ac1324-7fa7-409b-9870-83ddc77fa107)
+			(uuid 5ddbffb2-335c-4abb-8544-ac18cd68d97c)
 		)
 		(pin "8"
-			(uuid a8fbbc84-51fe-49cb-a61e-63d3f754e6b8)
+			(uuid 5c3abc62-f274-435f-b355-0b478d58c8a5)
 		)
 		(pin "9"
-			(uuid a2fe167f-c780-4381-b725-5af0c1f95b88)
+			(uuid dcff1816-821d-4644-8e8c-521090420b34)
 		)
 		(pin "10"
-			(uuid c96e16ec-7ec6-40c5-9791-10ec0f4c32b1)
+			(uuid 98b68c46-ab4d-47ed-8f7a-5914a7edf456)
 		)
 		(pin "11"
-			(uuid 2e09089c-6438-44f0-9c2f-da164a990761)
+			(uuid 7dfeba3d-f7ce-4a1a-864c-61e361b70ffc)
 		)
 		(pin "12"
-			(uuid 5c225b04-1997-4b26-8f18-137d05a7d0c2)
+			(uuid 21985c45-06e0-4908-bfae-dd2cf330a026)
 		)
 		(pin "13"
-			(uuid 09c2958d-f2bb-4830-ac17-ef9ea69aa380)
+			(uuid cb1db9ab-3bd5-49c5-8fe7-28ca4aaef4e9)
 		)
 		(pin "14"
-			(uuid 0862bfdb-5e6b-4d8d-952b-cf6eb75314cb)
+			(uuid 74916779-d842-4576-ad2e-dabb33e3ec73)
 		)
 		(pin "15"
-			(uuid b91b7f59-6231-44af-b729-cdae18831555)
+			(uuid 5d3f793c-c65e-4e12-b0f7-31379f1d21f5)
 		)
 		(pin "16"
-			(uuid d56edbe7-d320-4dba-bdf7-79c5ca21a8ba)
+			(uuid 8b3f7894-ea7d-4570-942a-c8de561df55c)
 		)
 		(pin "17"
-			(uuid 9fe8df70-1505-4ff0-b37c-a560cdea608c)
+			(uuid 0c8251c5-5c8a-4eea-b4d0-0778e8aecf2d)
 		)
 		(pin "18"
-			(uuid c81fe16f-ba88-4608-9c9a-13f11a57a32a)
+			(uuid b3f0bd46-50e1-4bd5-be63-1e106a6d6625)
 		)
 		(pin "19"
-			(uuid d71fa5e2-2ac2-4f23-8770-4406186beb46)
+			(uuid 9a34dc37-46c1-471f-aa21-71db76e1b4f0)
 		)
 		(pin "20"
-			(uuid a7f2567c-8cf9-44ba-b11f-6354a39e4f89)
+			(uuid c404b315-3a92-492e-8ebc-a91d9f45dd3c)
 		)
 		(pin "21"
-			(uuid 312c69f3-c36c-4c1b-bfe5-848d080d1c54)
+			(uuid 746dccd5-45ab-4dc8-98ec-950542b30d1d)
 		)
 		(pin "22"
-			(uuid 2bfe3d90-f34f-48c6-b797-b4336c1a6838)
+			(uuid 913e60f6-a7c5-4459-aec5-5234fee86c39)
 		)
 		(pin "23"
-			(uuid 4962e5d4-d2ff-4a63-9a1a-0c844b8f082e)
+			(uuid 24d23adf-dd0b-4bbb-b437-99cd69ac85e4)
 		)
 		(pin "24"
-			(uuid 41d63571-1fcc-4904-a849-a311cae45e5c)
+			(uuid e4fdfa1a-c107-4444-9dd7-b0b8442c817b)
 		)
 		(pin "25"
-			(uuid 0adcbb96-8b01-4cb8-98f0-dae852dc3043)
+			(uuid f7279341-58ff-43ca-bb7a-7adc682d8a1f)
 		)
 		(pin "26"
-			(uuid 6eabb8d7-5796-4834-b1df-9cd44c21250d)
+			(uuid 4429c9d6-b4c3-43ee-9ad1-c1cf912e75d8)
 		)
 		(pin "27"
-			(uuid ce3503c9-8950-442d-847e-1ee049fb4d8b)
+			(uuid adf53c75-aef8-458d-bc5d-42131e6a4fe4)
 		)
 		(pin "28"
-			(uuid 6dfa3ada-312e-4d70-8ee3-ee3aa5467be3)
+			(uuid 1fa9e452-2750-4262-badc-1a6f9a6a642b)
 		)
 		(pin "29"
-			(uuid 54e2cdbf-accf-4ca2-8b1d-dd0a9ecb28ac)
+			(uuid dce0a422-6adb-46e1-ad7f-5136a4ac7988)
 		)
 		(pin "30"
-			(uuid c221d338-84d8-4d95-8ecf-5e23b3d8faa1)
+			(uuid f49025a0-e2ef-419c-934e-8cdaf67073db)
 		)
 		(pin "31"
-			(uuid b378926d-605d-42bf-84dd-e99bc0ecaf9b)
+			(uuid e0ea0fa9-eede-40bb-bbe4-aa834e783a1b)
 		)
 		(pin "32"
-			(uuid 6408fbc1-0fef-4d7f-ad22-1706483efbcc)
+			(uuid 3525335c-f6d1-47eb-be45-94a114816322)
 		)
 		(pin "33"
-			(uuid 0ba9e6a7-4cf1-4b63-9e33-a4da59befa89)
+			(uuid f7ec0ac0-9ad4-43a5-adbd-908b22044dd2)
 		)
 		(pin "34"
-			(uuid d3435547-b4c9-4c76-be60-a253dc881e50)
+			(uuid 2adef033-69de-4439-88db-9ab345225b8c)
 		)
 		(pin "35"
-			(uuid 1a22daf8-72a7-42e9-b850-6ee8c69d2e03)
+			(uuid 7f5044bd-df74-4b56-95fb-04d5efa930f3)
 		)
 		(pin "36"
-			(uuid 25cf30ad-6277-4a3b-bb9a-f24c94eaa51f)
+			(uuid 4457c68b-4ccf-4cdf-9aef-499f59cb5db8)
 		)
 		(pin "37"
-			(uuid 61a0ff28-b365-42fa-9dc1-9b26c61e7973)
+			(uuid e4e73f57-c332-423b-912a-66d55db059ae)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "U33")
 					(unit 1)
 				)
@@ -5423,7 +5661,7 @@
 	(wire
 		(pts (xy 123.19 114.3) (xy 110.49 114.3))
 		(stroke (width 0) (type default))
-		(uuid d9b53a1f-36f1-4493-bac2-0d37bba8817d)
+		(uuid 4a377d20-a088-4cc8-82de-3198ede61852)
 	)
 	(hierarchical_label "T1_MDC"
 		(shape input)
@@ -5432,12 +5670,12 @@
 			(font (size 1.27 1.27))
 			(justify right)
 		)
-		(uuid e5e4b5d3-15aa-44e6-b504-32a64c5f2f3f)
+		(uuid e3140413-7d57-492d-b7c2-9c6ddb700488)
 	)
 	(wire
 		(pts (xy 201.93 114.3) (xy 214.63 114.3))
 		(stroke (width 0) (type default))
-		(uuid 7bb9da42-5ee9-4a6c-81ab-4119ffb66409)
+		(uuid f988a12b-38f0-4f05-92c9-3c8b94ba142c)
 	)
 	(hierarchical_label "T1_MDIO"
 		(shape bidirectional)
@@ -5446,12 +5684,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid 0cac7976-c9f9-4733-a7e6-704272ec2381)
+		(uuid 7f2cdfa0-91b2-4dc6-ab34-7b8d638c5cec)
 	)
 	(wire
 		(pts (xy 123.19 116.84) (xy 110.49 116.84))
 		(stroke (width 0) (type default))
-		(uuid f030564c-9854-4367-8d47-8407a83893bf)
+		(uuid 80c60960-8e3c-4816-b03b-11511ff445ac)
 	)
 	(hierarchical_label "T1_INT_N"
 		(shape output)
@@ -5460,12 +5698,12 @@
 			(font (size 1.27 1.27))
 			(justify right)
 		)
-		(uuid bd442ad3-1630-4556-ab77-f3b2a2e5cf27)
+		(uuid 9f0b1198-e9a3-4280-a477-c7edaa0bded9)
 	)
 	(wire
 		(pts (xy 123.19 137.16) (xy 110.49 137.16))
 		(stroke (width 0) (type default))
-		(uuid a79ca333-dbf0-4c83-aabd-2ac440d3442f)
+		(uuid 60a1ca76-3a2a-496a-a3e3-ff0748cf1d7f)
 	)
 	(hierarchical_label "T1_RST_N"
 		(shape input)
@@ -5474,12 +5712,12 @@
 			(font (size 1.27 1.27))
 			(justify right)
 		)
-		(uuid a102e1ea-22ce-4d3e-93b7-ca2ab13f3b6c)
+		(uuid 3f5f449f-1b22-4853-b77b-333cda126673)
 	)
 	(wire
 		(pts (xy 201.93 132.08) (xy 214.63 132.08))
 		(stroke (width 0) (type default))
-		(uuid c79d3c38-98f8-409f-899e-37d0f92b34ec)
+		(uuid ba1a81d3-e700-42db-a53d-1686c7e0123f)
 	)
 	(hierarchical_label "T1_TXC"
 		(shape input)
@@ -5488,12 +5726,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid cc2db863-b10c-4f06-96cb-3303eb784f18)
+		(uuid 7d1fc0ce-6e7b-41a7-8b80-183242913f95)
 	)
 	(wire
 		(pts (xy 201.93 129.54) (xy 214.63 129.54))
 		(stroke (width 0) (type default))
-		(uuid 329ea2ef-90f5-428a-81c5-8d89f2453b47)
+		(uuid 1dc8cdd3-51c4-4580-b9fc-822857a66634)
 	)
 	(hierarchical_label "T1_TX_CTL"
 		(shape input)
@@ -5502,12 +5740,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid be0ff393-8561-43a2-be54-fd6cffc43ea8)
+		(uuid 26a3ff33-428f-4d66-ab9c-040d5f0b14e7)
 	)
 	(wire
 		(pts (xy 201.93 127) (xy 214.63 127))
 		(stroke (width 0) (type default))
-		(uuid c4d1e416-0e84-4efd-8abf-050778cc37c5)
+		(uuid a0dc9ad7-7f30-4d0b-96ef-7e5fdc3b6010)
 	)
 	(hierarchical_label "T1_TXD0"
 		(shape input)
@@ -5516,12 +5754,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid ab2cbea5-96e3-45fd-b50c-10b0de448ab7)
+		(uuid 7a1225bd-47cc-49f5-b587-c55f59e4b30f)
 	)
 	(wire
 		(pts (xy 201.93 124.46) (xy 214.63 124.46))
 		(stroke (width 0) (type default))
-		(uuid b81c8710-009b-484b-a348-c7af62c4c8c7)
+		(uuid 04ae3bb6-8c34-4a32-8ed3-1b1b48b790e2)
 	)
 	(hierarchical_label "T1_TXD1"
 		(shape input)
@@ -5530,12 +5768,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid 48df1fa4-b960-4735-8c50-5657ee3e7424)
+		(uuid 145b37d5-1614-4696-8da2-07295ecdb28f)
 	)
 	(wire
 		(pts (xy 201.93 121.92) (xy 214.63 121.92))
 		(stroke (width 0) (type default))
-		(uuid d28c58fb-f181-42f9-9b7d-f33c04615491)
+		(uuid e6205834-b796-4d2e-9a4a-6c10d7bdcd29)
 	)
 	(hierarchical_label "T1_TXD2"
 		(shape input)
@@ -5544,12 +5782,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid ad2d8ed2-3c1a-4219-ae54-cc9a61cb00ac)
+		(uuid b56dd6f7-79c8-4984-ba25-5b787aae8ea3)
 	)
 	(wire
 		(pts (xy 201.93 119.38) (xy 214.63 119.38))
 		(stroke (width 0) (type default))
-		(uuid 54c4a536-4c79-4cbf-8a4c-8a2dbb94311b)
+		(uuid 1b0a7279-f8e5-428a-84d2-02739d3796b6)
 	)
 	(hierarchical_label "T1_TXD3"
 		(shape input)
@@ -5558,12 +5796,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid 0e6fd18d-6822-4b7d-a047-567197410ef6)
+		(uuid b6f51175-e6c4-4c83-8e9d-851baf419f7e)
 	)
 	(wire
 		(pts (xy 201.93 139.7) (xy 214.63 139.7))
 		(stroke (width 0) (type default))
-		(uuid d3b01879-cb14-4444-a709-21e6d54f57fd)
+		(uuid 2270305b-4187-4942-97cc-4b5962ee4396)
 	)
 	(hierarchical_label "T1_RXC"
 		(shape output)
@@ -5572,12 +5810,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid fddda109-ba4e-4070-9868-92a25e7bf34d)
+		(uuid 1fb2b49e-7b0c-42d6-ad9e-b754f03f1dc9)
 	)
 	(wire
 		(pts (xy 201.93 142.24) (xy 214.63 142.24))
 		(stroke (width 0) (type default))
-		(uuid 9096b642-2507-462d-9089-d28c950633bc)
+		(uuid 05cb3387-e4bc-429c-a0d1-04b011232d6b)
 	)
 	(hierarchical_label "T1_RX_CTL"
 		(shape output)
@@ -5586,12 +5824,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid 22a34ab9-51dc-4934-879a-b0d6bd5ddd19)
+		(uuid b8a85e18-d1f5-47fe-a65c-30310fc4e2f2)
 	)
 	(wire
 		(pts (xy 201.93 144.78) (xy 214.63 144.78))
 		(stroke (width 0) (type default))
-		(uuid ff9e8d94-c6eb-490a-b03e-1c5436c13521)
+		(uuid 2c65475e-ddb8-4d3c-840a-f8e339acda97)
 	)
 	(hierarchical_label "T1_RXD0"
 		(shape output)
@@ -5600,12 +5838,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid 299792fd-bf92-4ad1-a75a-c503523d8738)
+		(uuid 5bcb0428-0288-4536-b2e0-af570fce5d8b)
 	)
 	(wire
 		(pts (xy 201.93 147.32) (xy 214.63 147.32))
 		(stroke (width 0) (type default))
-		(uuid 60be8cd5-a43e-471a-941f-80477c952db0)
+		(uuid e4175501-52bb-4fc3-a60a-4667629a1d77)
 	)
 	(hierarchical_label "T1_RXD1"
 		(shape output)
@@ -5614,12 +5852,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid 29380182-d1f6-447d-9388-57871b595d2a)
+		(uuid f6bc24ac-fc5b-4b66-80ee-ed062770d8a5)
 	)
 	(wire
 		(pts (xy 201.93 152.4) (xy 214.63 152.4))
 		(stroke (width 0) (type default))
-		(uuid b23a79ca-4fe9-4f09-9e29-ba5d08023bcc)
+		(uuid 3fc9e121-f46d-4d83-b7b1-3891ccf88994)
 	)
 	(hierarchical_label "T1_RXD2"
 		(shape output)
@@ -5628,12 +5866,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid d169a2b9-d466-4eee-9705-28debac7c15e)
+		(uuid e49a653f-29e2-4576-a08a-c5ab2e7c4246)
 	)
 	(wire
 		(pts (xy 201.93 154.94) (xy 214.63 154.94))
 		(stroke (width 0) (type default))
-		(uuid 8d7c2098-ca95-4bfe-bc08-256e99988265)
+		(uuid 0c7cb1cb-0925-4861-9796-f85e3e1b55e8)
 	)
 	(hierarchical_label "T1_RXD3"
 		(shape output)
@@ -5642,12 +5880,12 @@
 			(font (size 1.27 1.27))
 			(justify left)
 		)
-		(uuid 97ee259f-f9c6-402d-97ba-fc1e92b13ee5)
+		(uuid e2a32f24-e80e-4ebf-9810-4277819c3978)
 	)
 	(wire
 		(pts (xy 201.93 157.48) (xy 214.63 157.48))
 		(stroke (width 0) (type default))
-		(uuid 4a241e59-f055-468e-98e5-792805e0b867)
+		(uuid 1bd6c66d-0d84-4998-90df-bf34b5c336e1)
 	)
 	(label "T1_CFG1"
 		(at 214.63 157.48 0)
@@ -5655,12 +5893,12 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid a32d33c2-319d-437d-acea-30dcfb4d1491)
+		(uuid 7bc9b112-b5ab-4a3b-85c3-7f0378838cdf)
 	)
 	(wire
 		(pts (xy 123.19 154.94) (xy 110.49 154.94))
 		(stroke (width 0) (type default))
-		(uuid 1cd469e3-acda-4601-9d75-208fc7e92994)
+		(uuid 509a3ad8-83ad-4dc9-bf7c-ab610f71f8e5)
 	)
 	(label "T1_CFG0"
 		(at 110.49 154.94 180)
@@ -5668,20 +5906,20 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 4e2f1986-812b-4acf-859d-4ba0d93d9faa)
+		(uuid 3e50e6d2-5dc4-45cf-ac76-c9d35265ffde)
 	)
 	(no_connect
 		(at 201.93 134.62)
-		(uuid 408d6bcc-acf1-4f03-a6c1-c18c09205609)
+		(uuid 0538c59a-c298-4070-9d69-a58ab00b55c2)
 	)
 	(no_connect
 		(at 123.19 157.48)
-		(uuid 9aa251fa-df3b-4570-8094-3bdd79d93ae8)
+		(uuid 7927106e-16dd-403a-9340-29ec3ffe1bac)
 	)
 	(wire
 		(pts (xy 201.93 149.86) (xy 209.55 149.86))
 		(stroke (width 0) (type default))
-		(uuid 503d9ee0-3a89-4aed-8e21-69ccd31bffd7)
+		(uuid c52e8898-be82-4b9c-8522-fb18bca5475c)
 	)
 	(label "T1_VDDIO"
 		(at 209.55 149.86 0)
@@ -5689,12 +5927,12 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid db19530f-7dbf-49cf-85bc-f6ea5c763d42)
+		(uuid c695d23e-779e-4a6e-8443-515fafe8be02)
 	)
 	(wire
 		(pts (xy 201.93 137.16) (xy 209.55 137.16))
 		(stroke (width 0) (type default))
-		(uuid 6f2f7d2b-c162-4a72-9794-534071e9cf70)
+		(uuid 6c985143-5e76-4fbe-8941-feac877e5b22)
 	)
 	(label "T1_VDDIO"
 		(at 209.55 137.16 0)
@@ -5702,12 +5940,12 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 0cb39bcc-ad64-4fb3-ac65-bb9520a0d1cc)
+		(uuid d4866f89-2b55-41d4-bf21-154f5f6823f2)
 	)
 	(wire
 		(pts (xy 201.93 116.84) (xy 209.55 116.84))
 		(stroke (width 0) (type default))
-		(uuid 18b9778e-2795-4513-bd90-59e984d98f81)
+		(uuid f717c528-fd4f-4339-828c-cb078c47f296)
 	)
 	(label "T1_VDDIO"
 		(at 209.55 116.84 0)
@@ -5715,12 +5953,12 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 5a75c91d-819d-45e6-ac0d-3ebb7c90aac0)
+		(uuid e89ccfbb-892b-496c-937e-4c8f3afd2e86)
 	)
 	(wire
 		(pts (xy 123.19 121.92) (xy 115.57 121.92))
 		(stroke (width 0) (type default))
-		(uuid 5e97c3de-9cda-4e3d-8f02-4b151a74697b)
+		(uuid 5837256e-a9ba-4009-a9fb-e3efc65341eb)
 	)
 	(label "T1_VREGD"
 		(at 115.57 121.92 180)
@@ -5728,12 +5966,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 7ab4a2ea-85f7-4e09-aa6a-0d49e1846182)
+		(uuid ae4ef88d-ff0d-47af-9d8d-e8914e03cb24)
 	)
 	(wire
 		(pts (xy 123.19 119.38) (xy 115.57 119.38))
 		(stroke (width 0) (type default))
-		(uuid a7bdc40d-ceb0-4178-bcda-781634fa56be)
+		(uuid b6da9ce5-6696-41d4-9b9d-825a791be1fc)
 	)
 	(label "T1_VDD_CORE"
 		(at 115.57 119.38 180)
@@ -5741,12 +5979,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 96fd8aef-341a-463a-a078-4107313e0a02)
+		(uuid 65510ec7-b3c1-4430-9661-812e661873e2)
 	)
 	(wire
 		(pts (xy 123.19 129.54) (xy 115.57 129.54))
 		(stroke (width 0) (type default))
-		(uuid c0fe391a-5c52-41d8-b4bc-ff9943c22865)
+		(uuid 0042f2bc-7a9f-4114-a787-47ad24c2c296)
 	)
 	(label "T1_VREGA"
 		(at 115.57 129.54 180)
@@ -5754,12 +5992,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 1447f750-b4d0-46f2-8da7-b5948b11ae37)
+		(uuid d13ef689-eb00-4556-ad40-f73cd98f6da1)
 	)
 	(wire
 		(pts (xy 123.19 134.62) (xy 115.57 134.62))
 		(stroke (width 0) (type default))
-		(uuid 86514b54-0150-4eea-9a46-5f9ea4b884ea)
+		(uuid cd5ffc80-c2fe-4846-ba07-5e29bc0ee8ed)
 	)
 	(label "T1_VREGA"
 		(at 115.57 134.62 180)
@@ -5767,12 +6005,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 208400e8-84ac-4e22-bcb2-b7681281768a)
+		(uuid 015f4213-1bda-4dd6-87c6-c57659fa1bbf)
 	)
 	(wire
 		(pts (xy 123.19 132.08) (xy 115.57 132.08))
 		(stroke (width 0) (type default))
-		(uuid 8a806b47-3b90-4a36-8573-0b7ddff26790)
+		(uuid 8b420320-0483-4de6-bb0b-6eed36c77a59)
 	)
 	(label "T1_VDDA_TRX"
 		(at 115.57 132.08 180)
@@ -5780,12 +6018,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid edc007f6-6efd-4f02-b25a-5e74fe62294b)
+		(uuid 86d4af33-84cd-4006-9f3e-5b34b43b280d)
 	)
 	(wire
 		(pts (xy 123.19 144.78) (xy 115.57 144.78))
 		(stroke (width 0) (type default))
-		(uuid 6ad68671-646c-4432-8bb1-bc146b23c57a)
+		(uuid 569ae5c9-eb59-49f3-8424-f1aac05210bc)
 	)
 	(label "T1_VDDA_TRX"
 		(at 115.57 144.78 180)
@@ -5793,12 +6031,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 357a8a15-3887-4b2c-82fd-6730e9f454a7)
+		(uuid d1240284-efd0-4e4a-8410-81beacb1e9a4)
 	)
 	(wire
 		(pts (xy 123.19 152.4) (xy 115.57 152.4))
 		(stroke (width 0) (type default))
-		(uuid 8533cf9f-3218-4d37-948a-648f10f461af)
+		(uuid a541e06f-6990-4f93-ad66-1a0bcc76df8e)
 	)
 	(label "T1_VDDA_TRX"
 		(at 115.57 152.4 180)
@@ -5806,12 +6044,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 56812ff6-b813-4442-a4d0-017f95af421a)
+		(uuid 06d70e21-e8d0-4a46-a3b0-2fee5860fc76)
 	)
 	(wire
 		(pts (xy 123.19 127) (xy 115.57 127))
 		(stroke (width 0) (type default))
-		(uuid e8b03ef4-aa0a-4dce-a6c6-a6f1a171a48f)
+		(uuid 5be6c496-42c0-4f3c-9c55-66dfda1a822b)
 	)
 	(label "T1_XI"
 		(at 115.57 127 180)
@@ -5819,12 +6057,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 061bb750-6293-4486-a9bb-7c7378614d73)
+		(uuid 7ebf1723-d6f2-4f3c-a183-497730a21f04)
 	)
 	(wire
 		(pts (xy 123.19 124.46) (xy 115.57 124.46))
 		(stroke (width 0) (type default))
-		(uuid 85eb79e4-7bbb-4507-8d5c-fced4a8345fe)
+		(uuid 4c99f375-2931-4046-85b5-fa0a19454655)
 	)
 	(label "T1_XO"
 		(at 115.57 124.46 180)
@@ -5832,12 +6070,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 906aa8a2-227d-49fb-b16b-cb349e51f202)
+		(uuid 08ed9a72-f2c4-438d-ae26-e8774079c536)
 	)
 	(wire
 		(pts (xy 123.19 147.32) (xy 115.57 147.32))
 		(stroke (width 0) (type default))
-		(uuid 1d2742ac-7691-4ec3-91ac-a60fa90be6a6)
+		(uuid 5d925d17-a6de-47a0-aea6-0a99626c8fda)
 	)
 	(label "T1_TRX_P"
 		(at 115.57 147.32 180)
@@ -5845,12 +6083,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid c30f82a4-dbfe-400e-8ec3-fa42f1ff1c37)
+		(uuid 663d21e8-a976-46d0-a964-a84b936a9f50)
 	)
 	(wire
 		(pts (xy 123.19 149.86) (xy 115.57 149.86))
 		(stroke (width 0) (type default))
-		(uuid eeaf07c5-f48b-4935-a5e7-732090b42cf8)
+		(uuid 74d34ab7-23dc-4f03-9f74-4b8bafbb6e63)
 	)
 	(label "T1_TRX_M"
 		(at 115.57 149.86 180)
@@ -5858,12 +6096,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 5d01fb51-3d36-4c41-8079-cc22c3d037c6)
+		(uuid aa49405c-e04e-43f5-a7d3-8921e39d8816)
 	)
 	(wire
 		(pts (xy 123.19 139.7) (xy 115.57 139.7))
 		(stroke (width 0) (type default))
-		(uuid 401bebdb-5085-4e1a-bda6-86cb6ebd81ee)
+		(uuid 103dbfbb-d298-4c65-bc86-83f35ae4fbff)
 	)
 	(label "T1_WAKE"
 		(at 115.57 139.7 180)
@@ -5871,16 +6109,16 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 6398b1fe-94b1-45a2-a042-243f06388db5)
+		(uuid 17ea7f34-3090-4e62-8d58-358e38ec283f)
 	)
 	(no_connect
 		(at 123.19 142.24)
-		(uuid a2c0feb9-429d-4c71-bd7b-a0f60eccf431)
+		(uuid 0652c926-3295-4c1d-85c4-cadc14337f91)
 	)
 	(wire
 		(pts (xy 162.56 109.22) (xy 162.56 106.68))
 		(stroke (width 0) (type default))
-		(uuid 13c87ff9-4dba-41db-b3bf-96a2da0fec77)
+		(uuid cfb004a7-c87a-4949-8b0f-e3d16faf0ee6)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5889,7 +6127,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 3c42b0ba-08e6-412e-8474-c158d30cc3e0)
+		(uuid 9d53f9d5-34ec-5741-be4e-7a5e32d54bab)
 		(property "Reference" "#PWR520"
 			(at 162.56 100.33 0)
 			(effects
@@ -5918,11 +6156,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 5d86890a-d588-4be3-9f23-d992b02bec2b)
+			(uuid 1aac7c3a-d9a8-4c00-9f80-559e94e320d3)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR520")
 					(unit 1)
 				)
@@ -5939,7 +6177,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid f50e81d9-09bf-4e15-82d7-b173e24798c9)
+		(uuid c5333f4c-6c96-41b6-bedd-309dc51c93ab)
 	)
 	(symbol
 		(lib_id "02_HPM_Resistor:4.7K_0402")
@@ -5948,7 +6186,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 477af8ae-cfde-48c2-a2b5-d0d489401e1f)
+		(uuid a6a55219-927b-5a21-9023-42a1d329274c)
 		(property "Reference" "R301"
 			(at 32.385 128.27 90)
 			(effects
@@ -5963,7 +6201,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 27.94 129.54 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25900"
 			(at 27.94 129.54 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5977,7 +6222,7 @@
 				hide
 			)
 		)
-		(property "Model" " 0402WGF4701TCE"
+		(property "Model" "0402WGF4701TCE"
 			(at 22.86 129.54 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -5999,14 +6244,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 3fc41e28-f6bc-47ec-ad89-2622ad471194)
+			(uuid 03aadf03-236f-47aa-9ee9-b2d764de5c9a)
 		)
 		(pin "2"
-			(uuid ada3d99b-7e0c-4b7a-afea-9db037f6acfa)
+			(uuid 6982bf87-dc25-4702-a507-ee38d3c28c23)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R301")
 					(unit 1)
 				)
@@ -6020,7 +6265,7 @@
 	(wire
 		(pts (xy 30.48 125.73) (xy 30.48 123.19))
 		(stroke (width 0) (type default))
-		(uuid fcc186e6-8812-4aaa-8210-153682318cc2)
+		(uuid da1c0911-1808-4762-b666-3533157baa2e)
 	)
 	(label "T1_VDDIO"
 		(at 30.48 123.19 90)
@@ -6028,12 +6273,12 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 65d449f1-d974-441d-825b-32a4535db31c)
+		(uuid 7497e7af-fcef-4cd1-9cfa-38da84f40c58)
 	)
 	(wire
 		(pts (xy 30.48 133.35) (xy 30.48 135.89))
 		(stroke (width 0) (type default))
-		(uuid ff845c64-0ff5-4204-9dad-8ea75790b943)
+		(uuid 32331b14-cba7-415e-8dd0-771b92db40af)
 	)
 	(label "T1_MDIO"
 		(at 30.48 135.89 270)
@@ -6041,7 +6286,7 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid a3b3583c-9fa2-4957-8299-d4a46b574041)
+		(uuid 33e49e6e-8e52-46e4-b7d9-d6da1e1d7f49)
 	)
 	(symbol
 		(lib_id "02_HPM_Resistor:10K_0402")
@@ -6050,7 +6295,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 32c39341-9c14-48b1-a11b-c232e1f84d66)
+		(uuid 9b0b097e-223c-590e-8618-d069dc77ec88)
 		(property "Reference" "R302"
 			(at 42.545 128.27 90)
 			(effects
@@ -6065,7 +6310,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 38.1 129.54 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 38.1 129.54 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -6101,14 +6353,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 321bb237-dc09-46af-aa83-a003a9cd9483)
+			(uuid 9cb75940-16d6-4822-9003-0a206cb9cd2a)
 		)
 		(pin "2"
-			(uuid bd00a8e5-cde3-4504-aa22-e2aeeed9b620)
+			(uuid 1df53b5a-c0e7-4278-a644-459d61040c09)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R302")
 					(unit 1)
 				)
@@ -6122,7 +6374,7 @@
 	(wire
 		(pts (xy 40.64 125.73) (xy 40.64 123.19))
 		(stroke (width 0) (type default))
-		(uuid f6637f57-a394-4194-a607-dd9140761f65)
+		(uuid 9201dabc-d15f-4c4f-9559-5aa14bae9d33)
 	)
 	(label "T1_VDDIO"
 		(at 40.64 123.19 90)
@@ -6130,12 +6382,12 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid ed7f49ca-c23c-497f-9f44-47fa6c4bfd41)
+		(uuid 65d63421-8a27-47eb-87f1-8491b6d39757)
 	)
 	(wire
 		(pts (xy 40.64 133.35) (xy 40.64 135.89))
 		(stroke (width 0) (type default))
-		(uuid e9c244f1-654a-4586-b5da-e7b7fcebca92)
+		(uuid 92a4fa02-377a-4ad6-8d3d-6adaceb5ea0a)
 	)
 	(label "T1_INT_N"
 		(at 40.64 135.89 270)
@@ -6143,7 +6395,7 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 3ab03ae8-a117-4017-af33-621f281771c3)
+		(uuid ba6e9680-578d-42c4-a293-35fcd9800c81)
 	)
 	(symbol
 		(lib_id "02_HPM_Resistor:10K_0402")
@@ -6152,7 +6404,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid e99850cf-ab04-40f1-85ac-ecb2cf62b117)
+		(uuid 7e803838-db57-5767-b532-11e34202991d)
 		(property "Reference" "R303"
 			(at 52.705 128.27 90)
 			(effects
@@ -6167,7 +6419,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 48.26 129.54 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 48.26 129.54 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -6203,14 +6462,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 2f93ca1a-7f77-481b-bfa7-75a2597358e0)
+			(uuid af14eeaa-3842-4f1e-9147-b322d334f832)
 		)
 		(pin "2"
-			(uuid bd3463bc-0535-4f89-bef8-c01704a1a86f)
+			(uuid f4131beb-b074-4758-b9fd-e618ca769a68)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R303")
 					(unit 1)
 				)
@@ -6224,7 +6483,7 @@
 	(wire
 		(pts (xy 50.8 125.73) (xy 50.8 123.19))
 		(stroke (width 0) (type default))
-		(uuid eee55b79-ebc4-4787-afa3-d3e42368d51a)
+		(uuid 1d748f40-95e6-447a-8064-c3c5e907fde6)
 	)
 	(label "T1_VREGA"
 		(at 50.8 123.19 90)
@@ -6232,12 +6491,12 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 8929ca65-80ae-467a-8572-d5f34a5998ec)
+		(uuid e17ad6dd-7cd4-435e-bab3-a02368691864)
 	)
 	(wire
 		(pts (xy 50.8 133.35) (xy 50.8 135.89))
 		(stroke (width 0) (type default))
-		(uuid 974d3fb2-1fd7-4755-afd2-8e51b0df31fd)
+		(uuid 5cd1deaa-ecd6-4ea1-abf8-da949ffe5008)
 	)
 	(label "T1_RST_N"
 		(at 50.8 135.89 270)
@@ -6245,7 +6504,7 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 9bc09423-c18e-4fb6-a035-6d6f8c8c0cb1)
+		(uuid 4a4e640f-f1d7-45eb-a2dd-8d40f5de5b52)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:0.1uF,16V_0402")
@@ -6254,7 +6513,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 20d49630-3cae-4834-83b2-ccf8df6abf78)
+		(uuid e94e8a3c-dd1c-5146-99c0-35dcdc569594)
 		(property "Reference" "C317"
 			(at 62.865 128.27 0)
 			(effects
@@ -6269,7 +6528,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 63.5 143.51 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 63.5 143.51 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -6305,14 +6571,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 9e8b3fb6-7d1e-407b-b313-776e2db47f21)
+			(uuid f920c40d-7471-4368-b606-4a16c06d0553)
 		)
 		(pin "2"
-			(uuid eb9abbb5-1334-4932-9a0e-e30e06c3d94f)
+			(uuid 2deb32c2-b8d8-4a08-96d3-e39db22b332e)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C317")
 					(unit 1)
 				)
@@ -6326,7 +6592,7 @@
 	(wire
 		(pts (xy 60.96 125.73) (xy 60.96 123.19))
 		(stroke (width 0) (type default))
-		(uuid 9b2c4370-b936-4004-add0-517fe3703baf)
+		(uuid c3cb2740-7c15-474e-837e-70e64d95e2d5)
 	)
 	(label "T1_RST_N"
 		(at 60.96 123.19 90)
@@ -6334,7 +6600,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 59d6c51c-7dcc-440c-ac69-1ba47ca1a91f)
+		(uuid f7ebbb7a-52db-47fc-9b9e-a3d2a5cd665f)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6343,7 +6609,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 4c4d8105-c911-4779-b555-ffda2abbe5e7)
+		(uuid 37feb92a-974d-500c-9324-8a19ed4022f7)
 		(property "Reference" "#PWR521"
 			(at 60.96 139.7 0)
 			(effects
@@ -6372,11 +6638,11 @@
 			)
 		)
 		(pin "1"
-			(uuid f7d4ef9f-50e1-4caa-9a98-6254f3f572dc)
+			(uuid b18c2519-4f2f-4b57-be55-d09fbaa0252d)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR521")
 					(unit 1)
 				)
@@ -6394,7 +6660,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 17164aca-4956-47bf-afa9-8c7bf78452b7)
+		(uuid 1d341100-b97a-55ec-93e7-82d4e39f90e1)
 		(property "Reference" "R304"
 			(at 73.025 128.27 90)
 			(effects
@@ -6409,7 +6675,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 68.58 129.54 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 68.58 129.54 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -6445,14 +6718,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 29fb0704-998c-4eaa-8989-bdf7cbea049a)
+			(uuid b1180b5c-6078-448d-a9ae-24675f626a26)
 		)
 		(pin "2"
-			(uuid 62bcd04b-4c71-4037-9de7-1c918e319288)
+			(uuid 3f1d72af-6b50-40c3-a3d9-c2cf19682e8a)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R304")
 					(unit 1)
 				)
@@ -6466,7 +6739,7 @@
 	(wire
 		(pts (xy 71.12 125.73) (xy 71.12 123.19))
 		(stroke (width 0) (type default))
-		(uuid 48ad1fbb-a1e3-40fa-976d-09b9eefbd778)
+		(uuid 43cb9f12-01bd-42d4-ac3b-94deea464ccf)
 	)
 	(label "T1_WAKE"
 		(at 71.12 123.19 90)
@@ -6474,7 +6747,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 6feb54ee-0f46-4929-b738-f39efb30b895)
+		(uuid 0b671471-33e0-4d07-8e07-249522a0311e)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6483,7 +6756,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid ba25a222-be74-446f-bfae-e1b5fdccaf29)
+		(uuid 5c5c75bc-683b-5bd0-92d3-9952ce724663)
 		(property "Reference" "#PWR522"
 			(at 71.12 139.7 0)
 			(effects
@@ -6512,11 +6785,11 @@
 			)
 		)
 		(pin "1"
-			(uuid db08434e-1eae-4ad2-a338-aa2d2fcbefce)
+			(uuid 0622fb70-b5e7-4998-ab84-c0d7658aac12)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR522")
 					(unit 1)
 				)
@@ -6533,7 +6806,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid e8fb1833-3343-4a1f-a3d0-d23739f22230)
+		(uuid 4ba077d1-5909-4bcf-a21d-32a881f13be0)
 	)
 	(text "Strapping: 每个 CONFIG 脚预留上/下拉, 按需贴片 (DNP=不贴)"
 		(at 25.4 167.64 0)
@@ -6541,78 +6814,78 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid af07a102-c405-4495-925b-ff8f2249041d)
+		(uuid 1218145c-90be-45fe-9070-4beb53941dd0)
 	)
 	(wire
 		(pts (xy 25.4 180.34) (xy 33.02 180.34))
 		(stroke (width 0) (type default))
-		(uuid 06c2633d-9901-4425-920d-3f7a3142c62b)
+		(uuid 327565b7-e724-49ed-9a2e-bd6c833becd1)
 	)
 	(wire
 		(pts (xy 33.02 180.34) (xy 50.8 180.34))
 		(stroke (width 0) (type default))
-		(uuid 5b04cc71-a70d-4923-aa1b-8a72a865977c)
+		(uuid 77da09e3-9873-4959-a1d3-398fe51f20ff)
 	)
 	(wire
 		(pts (xy 50.8 180.34) (xy 68.58 180.34))
 		(stroke (width 0) (type default))
-		(uuid c542439b-5353-45f8-a9a7-b58bf3921e14)
+		(uuid 7133c344-20f6-4cda-97c7-2c53dc43ae71)
 	)
 	(wire
 		(pts (xy 68.58 180.34) (xy 86.36 180.34))
 		(stroke (width 0) (type default))
-		(uuid 0c5d6908-ac45-47c7-81ec-479c073c31e0)
+		(uuid 666f3a92-5201-4b6d-a227-49abccce11e1)
 	)
 	(wire
 		(pts (xy 86.36 180.34) (xy 104.14 180.34))
 		(stroke (width 0) (type default))
-		(uuid e606b780-ef0c-40cb-88cc-b08d91ec9a9f)
+		(uuid 6d3ab548-9ba6-4e69-807d-052924b5e3c1)
 	)
 	(wire
 		(pts (xy 104.14 180.34) (xy 121.92 180.34))
 		(stroke (width 0) (type default))
-		(uuid 7ed3a565-dbc7-42a9-a2ef-f5b3b8440a57)
+		(uuid b0414a54-5345-4693-8cf9-ee8abf88f8a7)
 	)
 	(wire
 		(pts (xy 121.92 180.34) (xy 139.7 180.34))
 		(stroke (width 0) (type default))
-		(uuid 4e6a05bf-e9d8-47a0-a6bb-9554c97723e6)
+		(uuid d3cc892c-23bc-4b8d-92da-681f667c7f25)
 	)
 	(junction
 		(at 33.02 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 9043d90c-319e-4b9f-bbeb-cba5cf0e28a6)
+		(uuid 9ff9e880-4d7e-4fce-94ae-a599a7ed463f)
 	)
 	(junction
 		(at 50.8 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid fe6fdb64-b0ac-461c-a142-baa6ad1335ad)
+		(uuid 239c4452-2f83-4018-b228-5742e03193e0)
 	)
 	(junction
 		(at 68.58 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid be8c3ad1-e42d-4479-a630-79d05d77eca0)
+		(uuid be6edcc7-82d9-47ea-8f2e-9f3c68d5ec3d)
 	)
 	(junction
 		(at 86.36 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid e69b14bc-cdc0-45d9-be29-1b284113f6be)
+		(uuid ce4f6d33-1079-4feb-bafb-305e9b8a5845)
 	)
 	(junction
 		(at 104.14 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid bca13e6d-746e-43f5-a30b-41844520e659)
+		(uuid 3362ab38-b3d4-443d-a34a-aab6020616e2)
 	)
 	(junction
 		(at 121.92 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 670a2b62-63e4-415d-9798-8c4e3b7952b7)
+		(uuid ed1b27ba-aff1-4014-9775-6919406c323b)
 	)
 	(label "T1_VDDIO"
 		(at 25.4 180.34 180)
@@ -6620,7 +6893,7 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 0106cf06-336e-4614-a2ce-1176989307e1)
+		(uuid daa7725d-da63-40dd-8f49-38467169a9f5)
 	)
 	(text "CONFIG0=H"
 		(at 29.21 175.26 0)
@@ -6628,7 +6901,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 55e89f4b-b310-4703-9648-a08c4961418b)
+		(uuid 55455a7b-95c9-4d50-94b4-29117b9a7b57)
 	)
 	(symbol
 		(lib_id "02_HPM_Resistor:10K_0402")
@@ -6637,7 +6910,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 5221dc13-97ea-4397-b030-b122706bd806)
+		(uuid 1308d6bc-2a01-5dab-ae2e-a8c422924261)
 		(property "Reference" "R305"
 			(at 34.925 182.88 90)
 			(effects
@@ -6652,7 +6925,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 30.48 184.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 30.48 184.15 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -6688,14 +6968,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 429f34c0-4397-476f-be82-ade3ba8a7ad7)
+			(uuid acb263a1-79e1-4a17-b6ab-08f45656f2e1)
 		)
 		(pin "2"
-			(uuid 6423b299-88f2-4d7a-bc25-c4a2cad71158)
+			(uuid 73eca26c-8744-47dd-a8a4-3b50d076d2ca)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R305")
 					(unit 1)
 				)
@@ -6713,7 +6993,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid aeac9e77-5f5b-4a83-8260-3a1c27c67f48)
+		(uuid 830d556a-5e95-53ba-a83a-1832d14f740b)
 		(property "Reference" "R306"
 			(at 34.925 195.58 90)
 			(effects
@@ -6728,7 +7008,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 30.48 196.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 30.48 196.85 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -6764,14 +7051,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 45498221-bea4-4a83-acd8-41049f38cbc2)
+			(uuid 715048e0-b0f5-4a31-97d2-3d57d3a12cb3)
 		)
 		(pin "2"
-			(uuid 6879e835-8670-4ef1-b4ee-a932718642a2)
+			(uuid cd8c9bbb-440f-4a82-adc7-805185fffacd)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R306")
 					(unit 1)
 				)
@@ -6785,23 +7072,23 @@
 	(wire
 		(pts (xy 33.02 187.96) (xy 33.02 190.5))
 		(stroke (width 0) (type default))
-		(uuid 1743b35b-7888-43ab-bb29-58a80409a6aa)
+		(uuid bd3bbda6-93d3-4784-bced-8fbe2b2b4f41)
 	)
 	(wire
 		(pts (xy 33.02 190.5) (xy 33.02 193.04))
 		(stroke (width 0) (type default))
-		(uuid 365a9334-e31e-46d7-952b-b85e55344b50)
+		(uuid ef328322-6e22-4bb9-913a-8ffd837bb78c)
 	)
 	(wire
 		(pts (xy 33.02 190.5) (xy 38.1 190.5))
 		(stroke (width 0) (type default))
-		(uuid 4d0d0394-6a20-424b-a93d-81fb6e093e5f)
+		(uuid 57dd6140-4ecd-486b-a46c-c7821ea08767)
 	)
 	(junction
 		(at 33.02 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 3ee8555e-e2d5-49dc-af76-ec7bafd41b8f)
+		(uuid a0375041-92b0-4dea-b7c2-ea54e8f82fbe)
 	)
 	(label "T1_CFG0"
 		(at 38.1 190.5 0)
@@ -6809,7 +7096,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid f59561c3-9570-4df1-b785-a2ee99715982)
+		(uuid 6db4639f-384c-4a43-b49f-9ad98c1d758b)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6818,7 +7105,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid ef5a2e0a-38e9-4982-9025-53217d92f7df)
+		(uuid 258e3614-c138-5fc2-909a-85f40c28d823)
 		(property "Reference" "#PWR523"
 			(at 33.02 207.01 0)
 			(effects
@@ -6847,11 +7134,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 81cec08e-b774-4b21-9524-7bb329edec44)
+			(uuid e4d0c1e0-d770-4345-a701-c8346ae1ccee)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR523")
 					(unit 1)
 				)
@@ -6868,7 +7155,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 9971b499-5da8-4da9-8bbf-42bfde6692e3)
+		(uuid d3c286b2-678e-4fae-9517-070280f69fed)
 	)
 	(symbol
 		(lib_id "02_HPM_Resistor:10K_0402")
@@ -6877,7 +7164,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid c8912bda-1b81-48c3-931c-274774b83561)
+		(uuid 86a9516c-490a-54ed-a81c-99c9938ff344)
 		(property "Reference" "R307"
 			(at 52.705 182.88 90)
 			(effects
@@ -6892,7 +7179,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 48.26 184.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 48.26 184.15 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -6928,14 +7222,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 8a675ed0-cbe3-42ac-af6b-80a89df9c6ab)
+			(uuid 58407b2f-de63-4066-a687-86a5428f2c91)
 		)
 		(pin "2"
-			(uuid 4fc98df2-a82b-4a6e-a42f-108dde22e0ef)
+			(uuid 34492ac9-5ffb-48d0-ac6e-634a6949e240)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R307")
 					(unit 1)
 				)
@@ -6953,7 +7247,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid a24be008-b328-410c-abbb-52d5a2fab73b)
+		(uuid 9b4754da-4169-5439-98c5-aeb72683ce27)
 		(property "Reference" "R308"
 			(at 52.705 195.58 90)
 			(effects
@@ -6968,7 +7262,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 48.26 196.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 48.26 196.85 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -7004,14 +7305,14 @@
 			)
 		)
 		(pin "1"
-			(uuid c19368b9-eed8-4c60-8096-fd659008379a)
+			(uuid d03b43b1-c82f-46bb-8ede-12fc7d2a43ea)
 		)
 		(pin "2"
-			(uuid 2f6fa3f8-e22a-41ae-91bc-28631aa49887)
+			(uuid dd148b72-cecc-49f5-bdc6-42926875329f)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R308")
 					(unit 1)
 				)
@@ -7025,23 +7326,23 @@
 	(wire
 		(pts (xy 50.8 187.96) (xy 50.8 190.5))
 		(stroke (width 0) (type default))
-		(uuid 2c29c93a-77f6-4e83-b8e1-9f8161c9fe4a)
+		(uuid 9b343ae8-dc91-4b20-a10b-abdeeee8476a)
 	)
 	(wire
 		(pts (xy 50.8 190.5) (xy 50.8 193.04))
 		(stroke (width 0) (type default))
-		(uuid 97275272-dcab-4b59-a3e7-1e0292d72549)
+		(uuid e761f1d1-1476-4416-883f-c655b696689a)
 	)
 	(wire
 		(pts (xy 50.8 190.5) (xy 55.88 190.5))
 		(stroke (width 0) (type default))
-		(uuid e93753fb-16ad-4817-8de8-d4f512dfcd90)
+		(uuid d1c4c8b9-fdda-454b-87cf-666d0830f568)
 	)
 	(junction
 		(at 50.8 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid c8621abb-6efc-4afb-8c15-caa1d7ecc188)
+		(uuid 775e2e09-730a-4fa9-8695-f4b02cc26347)
 	)
 	(label "T1_CFG1"
 		(at 55.88 190.5 0)
@@ -7049,7 +7350,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 7972841f-d623-4f8e-ac71-8e5da96d5a7b)
+		(uuid 04710e8e-7476-4085-b75a-84a75651eac8)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7058,7 +7359,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 8ef555b1-dd3d-4977-8cfe-6ead43b708d6)
+		(uuid 402c7eca-ce7b-50ff-a2bd-9147b81b08c8)
 		(property "Reference" "#PWR524"
 			(at 50.8 207.01 0)
 			(effects
@@ -7087,11 +7388,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 0e307860-f3ac-4039-97c7-6a413216193e)
+			(uuid dc4c2808-7b21-4fb2-9fb4-7232ef9061b4)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR524")
 					(unit 1)
 				)
@@ -7108,7 +7409,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 30e5b843-466c-4607-9b41-9a5672d01edc)
+		(uuid 41196da5-1459-4c0f-932d-11abcaaacbad)
 	)
 	(symbol
 		(lib_id "02_HPM_Resistor:10K_0402")
@@ -7117,7 +7418,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid 4f825325-3fd9-43a9-92b6-ac9cfd167af4)
+		(uuid 7af67a4d-7a87-5014-8598-abcc9feb9df7)
 		(property "Reference" "R309"
 			(at 70.485 182.88 90)
 			(effects
@@ -7132,7 +7433,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 66.04 184.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 66.04 184.15 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -7168,14 +7476,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 70feb561-2a65-41ee-bcbb-7238d5c9e7d5)
+			(uuid 9d6d871b-6940-46ab-8493-06c11410e7a1)
 		)
 		(pin "2"
-			(uuid a745e95d-73d1-48cd-be12-f5aacfc3b6ba)
+			(uuid 880ce2b7-0180-4879-88e8-7b685625bb91)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R309")
 					(unit 1)
 				)
@@ -7193,7 +7501,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid b11d47bf-e7c6-4938-bb73-edd8a1c46263)
+		(uuid edb0a79e-7c5f-5b76-83b8-0144231987f3)
 		(property "Reference" "R310"
 			(at 70.485 195.58 90)
 			(effects
@@ -7208,7 +7516,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 66.04 196.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 66.04 196.85 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -7244,14 +7559,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 14ca1e14-7c1a-48d7-9451-872cca37e121)
+			(uuid e5650ded-e2df-4239-9137-32ea31d0558f)
 		)
 		(pin "2"
-			(uuid 70848d57-b512-482d-8484-d5d1abf0961a)
+			(uuid bc436c21-8269-4872-bf42-561b0c5e1539)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R310")
 					(unit 1)
 				)
@@ -7265,23 +7580,23 @@
 	(wire
 		(pts (xy 68.58 187.96) (xy 68.58 190.5))
 		(stroke (width 0) (type default))
-		(uuid 21b70558-4e3a-4bd1-a422-b77899189d4f)
+		(uuid 569c87ea-50aa-4db3-a88f-e5b837acf537)
 	)
 	(wire
 		(pts (xy 68.58 190.5) (xy 68.58 193.04))
 		(stroke (width 0) (type default))
-		(uuid e90d43c8-1190-4ef6-8841-c0844243b162)
+		(uuid 615160e7-4c9a-4049-acaf-4bb64507f144)
 	)
 	(wire
 		(pts (xy 68.58 190.5) (xy 73.66 190.5))
 		(stroke (width 0) (type default))
-		(uuid 468a2024-f4c2-483c-bb51-51fe73337d5c)
+		(uuid 89482069-8868-470b-b130-3e6eb7aed6ad)
 	)
 	(junction
 		(at 68.58 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 0cd25611-ac56-491f-b3a4-61d4b34959b9)
+		(uuid f41571ba-69e7-4de3-a981-35e7e19ef306)
 	)
 	(label "T1_RXD3"
 		(at 73.66 190.5 0)
@@ -7289,7 +7604,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 8c5b2861-5543-4841-ae68-da18cdabd518)
+		(uuid 7fa1f3ed-9979-49be-9f41-6742302bf9c2)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7298,7 +7613,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 242b978e-cbe9-4fe3-a663-9409e9a74fc7)
+		(uuid b03f61ab-69ef-5a1e-84a1-2e298233ab1b)
 		(property "Reference" "#PWR525"
 			(at 68.58 207.01 0)
 			(effects
@@ -7327,11 +7642,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 61287fcb-a477-4287-8c69-f0b395c95697)
+			(uuid dfbff717-39cf-4b0b-9e88-045959d98503)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR525")
 					(unit 1)
 				)
@@ -7348,7 +7663,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid a5a7ca1e-0d86-4405-9092-e93a748ff329)
+		(uuid 51de27a2-4474-434f-9112-c757daf4f030)
 	)
 	(symbol
 		(lib_id "02_HPM_Resistor:10K_0402")
@@ -7357,7 +7672,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid da055871-3bd9-4014-81e5-16c7ed217821)
+		(uuid b88b8bdb-093e-5f90-b486-e556afed841a)
 		(property "Reference" "R311"
 			(at 88.265 182.88 90)
 			(effects
@@ -7372,7 +7687,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 83.82 184.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 83.82 184.15 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -7408,14 +7730,14 @@
 			)
 		)
 		(pin "1"
-			(uuid ffec0cee-6a95-4d44-95ff-6ac24d8a7f25)
+			(uuid c535e73d-e14c-4ce9-84a4-d6c68e0cb48f)
 		)
 		(pin "2"
-			(uuid 90888853-805f-40e4-b2cb-56dd5c5bfe57)
+			(uuid 51f1c9f8-a408-4bdd-8da7-8b203478de8a)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R311")
 					(unit 1)
 				)
@@ -7433,7 +7755,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid 480e6fd9-6733-4da1-8d1e-8803cd4475cc)
+		(uuid 2d7a579f-f201-5e5e-981a-aa2466790170)
 		(property "Reference" "R312"
 			(at 88.265 195.58 90)
 			(effects
@@ -7448,7 +7770,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 83.82 196.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 83.82 196.85 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -7484,14 +7813,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 595fb058-ba44-4f9c-bdc9-1463be553f67)
+			(uuid 6da77cd6-5c47-4e37-9518-7f8ffb5973dd)
 		)
 		(pin "2"
-			(uuid 11c17915-f4b2-4074-b519-a6e845eb6c3c)
+			(uuid 201f81aa-6b7e-4fb3-9fc3-582d7f086465)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R312")
 					(unit 1)
 				)
@@ -7505,23 +7834,23 @@
 	(wire
 		(pts (xy 86.36 187.96) (xy 86.36 190.5))
 		(stroke (width 0) (type default))
-		(uuid cf5ede66-5fc8-405e-8e8e-313b449d0698)
+		(uuid 922ca946-5068-47fb-98a2-be33de09adf9)
 	)
 	(wire
 		(pts (xy 86.36 190.5) (xy 86.36 193.04))
 		(stroke (width 0) (type default))
-		(uuid 460af6bb-f38f-464a-a207-8772fb69039b)
+		(uuid 171101f3-2caf-478c-9057-955a38a4c0ff)
 	)
 	(wire
 		(pts (xy 86.36 190.5) (xy 91.44 190.5))
 		(stroke (width 0) (type default))
-		(uuid 22940e76-06bb-4363-ba08-31543e9cd604)
+		(uuid e19cb3e8-6f74-425e-8ff1-488545bfc8ae)
 	)
 	(junction
 		(at 86.36 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 2cc55825-b0a9-4389-8214-2f2993e0a591)
+		(uuid ad1093fc-6a4e-43eb-a85e-b064df4c6dc1)
 	)
 	(label "T1_RXD2"
 		(at 91.44 190.5 0)
@@ -7529,7 +7858,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid f55d1af6-fe8e-4efb-8cc4-0364420b098d)
+		(uuid 40555c51-7a40-46dd-aec5-fd12380a9354)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7538,7 +7867,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 16821334-93e0-4f3c-9df2-5a062e876ea7)
+		(uuid 7a9efdf8-f24e-5d95-b0d0-55a620c826b3)
 		(property "Reference" "#PWR526"
 			(at 86.36 207.01 0)
 			(effects
@@ -7567,11 +7896,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 211a2135-194e-4ebf-92ef-652a172d5321)
+			(uuid f26d36e8-8b60-486c-a130-1e4dc6b517e4)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR526")
 					(unit 1)
 				)
@@ -7588,7 +7917,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid b5fe16fa-2c9e-43c0-8a86-a44017b13d84)
+		(uuid 3d98c32b-fd63-4f72-9db4-47b0a5608da1)
 	)
 	(symbol
 		(lib_id "02_HPM_Resistor:10K_0402")
@@ -7597,7 +7926,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid af5e4dbe-a64e-4be6-8482-cc9ec00b83b5)
+		(uuid 8481e57d-259d-5fc8-8806-80f5632685d6)
 		(property "Reference" "R313"
 			(at 106.045 182.88 90)
 			(effects
@@ -7612,7 +7941,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 101.6 184.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 101.6 184.15 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -7648,14 +7984,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 182e33be-eba9-4979-8d73-0c7a3a0fbd97)
+			(uuid 8d10a084-58cb-45b3-ad5a-d9330e246ac8)
 		)
 		(pin "2"
-			(uuid 6976041e-6275-405d-bdfc-2ddf9abd939f)
+			(uuid 1d7c61ae-9cd9-4f82-a784-dd108df2c5a9)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R313")
 					(unit 1)
 				)
@@ -7673,7 +8009,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 90e76fc3-b987-4041-89a3-b155de69fb87)
+		(uuid b582926e-e9ff-5fd1-82b3-263a45823e48)
 		(property "Reference" "R314"
 			(at 106.045 195.58 90)
 			(effects
@@ -7688,7 +8024,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 101.6 196.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 101.6 196.85 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -7724,14 +8067,14 @@
 			)
 		)
 		(pin "1"
-			(uuid b4a8d2ec-e063-4952-8654-8c0c73daedc3)
+			(uuid 27c7056d-179e-455e-87a6-d8ab275f903c)
 		)
 		(pin "2"
-			(uuid 682cdad3-223f-473e-985d-bc99f9f9d7f7)
+			(uuid a62addeb-4bc2-4221-b7a3-9659b903f6f7)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R314")
 					(unit 1)
 				)
@@ -7745,23 +8088,23 @@
 	(wire
 		(pts (xy 104.14 187.96) (xy 104.14 190.5))
 		(stroke (width 0) (type default))
-		(uuid 91b6713a-6e4b-45cd-a85c-73656df714e9)
+		(uuid 64a81d5c-e7f8-40fe-83dd-7d1da921e7b0)
 	)
 	(wire
 		(pts (xy 104.14 190.5) (xy 104.14 193.04))
 		(stroke (width 0) (type default))
-		(uuid 37e6507f-0be8-4fd8-9242-fe493de5b1d0)
+		(uuid 935af814-b648-4ee3-bdeb-dc9c090fe655)
 	)
 	(wire
 		(pts (xy 104.14 190.5) (xy 109.22 190.5))
 		(stroke (width 0) (type default))
-		(uuid e04a87f6-a8f5-4de7-8145-30662cc6460b)
+		(uuid 68037563-f63d-4473-91ef-69f95c854b19)
 	)
 	(junction
 		(at 104.14 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 4ea2e19f-a1e9-45fa-9a14-690992619361)
+		(uuid df73b6b3-89f6-46fd-bbd9-ca067590db91)
 	)
 	(label "T1_RXD1"
 		(at 109.22 190.5 0)
@@ -7769,7 +8112,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 05030506-b3a2-49f2-9a61-01f7743cb0c7)
+		(uuid dc2a8f1c-fcc8-4af1-92ff-b0b440852cd8)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7778,7 +8121,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 0ddb91e5-29dc-45c8-ac5b-e882f257efc3)
+		(uuid 7e42cd70-adc9-5959-94bc-b97915864cb7)
 		(property "Reference" "#PWR527"
 			(at 104.14 207.01 0)
 			(effects
@@ -7807,11 +8150,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 55b8de5a-3ad2-4059-9aff-dfb2df995150)
+			(uuid 3c210e2d-3f16-4a75-b94a-05f68bc3e51e)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR527")
 					(unit 1)
 				)
@@ -7828,7 +8171,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 58af73cd-ca19-47e3-bcfe-8a01a78e420e)
+		(uuid bad0e981-3b1d-4dfc-946b-396016e069c2)
 	)
 	(symbol
 		(lib_id "02_HPM_Resistor:10K_0402")
@@ -7837,7 +8180,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid 883419ac-f684-4f1f-8d72-ddee90f112ef)
+		(uuid 1801f4c3-6be0-553e-8f4b-1ef6cd44aa9c)
 		(property "Reference" "R315"
 			(at 123.825 182.88 90)
 			(effects
@@ -7852,7 +8195,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 119.38 184.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 119.38 184.15 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -7888,14 +8238,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 69bf8fd9-8981-44e9-811e-06899179f3d0)
+			(uuid 478c2128-2380-498f-948c-6785beb0bfd3)
 		)
 		(pin "2"
-			(uuid 82fb2303-c090-4b18-be0b-9d72e22455ca)
+			(uuid 9ccc413d-77df-47d5-8ac6-f0841ce71eaa)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R315")
 					(unit 1)
 				)
@@ -7913,7 +8263,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid 6ae50889-9583-4240-956d-e6b08f57e7ca)
+		(uuid ceea786a-f5df-5a74-a836-adbbcebf3f11)
 		(property "Reference" "R316"
 			(at 123.825 195.58 90)
 			(effects
@@ -7928,7 +8278,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 119.38 196.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 119.38 196.85 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -7964,14 +8321,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 8bafd53f-61f4-43a9-bf13-305d84bf6166)
+			(uuid c0d8f169-66a0-4541-8259-b08f7ef98540)
 		)
 		(pin "2"
-			(uuid 7e025948-6cda-4bf6-be65-43c736b40d71)
+			(uuid caa652ec-b30a-470d-9b03-799140c0346b)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R316")
 					(unit 1)
 				)
@@ -7985,23 +8342,23 @@
 	(wire
 		(pts (xy 121.92 187.96) (xy 121.92 190.5))
 		(stroke (width 0) (type default))
-		(uuid 64d4e8d3-670e-401a-9a6a-83c48431f768)
+		(uuid a1a60659-b0f1-4e71-bde8-5d21646a1e37)
 	)
 	(wire
 		(pts (xy 121.92 190.5) (xy 121.92 193.04))
 		(stroke (width 0) (type default))
-		(uuid 748834c8-c94e-4124-9c6b-7e15ecb4b35d)
+		(uuid e22d2b4a-bfab-43bc-b886-7c6056782e37)
 	)
 	(wire
 		(pts (xy 121.92 190.5) (xy 127 190.5))
 		(stroke (width 0) (type default))
-		(uuid 69bcdab6-36ef-452a-a3e9-3f041ebadad8)
+		(uuid f8cd9cb0-59ab-4c7e-b4d1-a259ca52e8b2)
 	)
 	(junction
 		(at 121.92 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid f9b09e34-0d06-4cd9-ae56-28479b7a2a23)
+		(uuid 06d5982d-0183-4c12-a5bb-a75005431792)
 	)
 	(label "T1_RXD0"
 		(at 127 190.5 0)
@@ -8009,7 +8366,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 9f8a3757-5a3f-4252-805a-62525a4266b9)
+		(uuid 5c684648-8144-42dd-ac21-12ba55803468)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8018,7 +8375,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid c426d72d-dbb6-4a37-adf0-b3e52d0521aa)
+		(uuid d2383d65-a10d-571a-b271-1a81d1a27936)
 		(property "Reference" "#PWR528"
 			(at 121.92 207.01 0)
 			(effects
@@ -8047,11 +8404,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 7fbea474-e123-49f5-8246-7278cec36fd1)
+			(uuid 4538440d-a11d-461c-80d3-1a6267c8f57a)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR528")
 					(unit 1)
 				)
@@ -8068,7 +8425,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 0ec7505d-ab8a-4a46-bbc2-cada7a925f15)
+		(uuid b8a76a43-a4f0-4a2a-a169-2667cd121024)
 	)
 	(symbol
 		(lib_id "02_HPM_Resistor:10K_0402")
@@ -8077,7 +8434,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid cf79173a-9987-436a-bb69-b22252d2cd79)
+		(uuid 5c0beac8-3031-55c8-a20b-ce866c659c36)
 		(property "Reference" "R317"
 			(at 141.605 182.88 90)
 			(effects
@@ -8092,7 +8449,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 137.16 184.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 137.16 184.15 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -8128,14 +8492,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 71ca32fa-720a-485e-8d4a-aba2c98fe70e)
+			(uuid 8cc10e1e-127e-4cbd-84c6-5d268398b30e)
 		)
 		(pin "2"
-			(uuid 23993080-5bf7-41bf-94af-4dc82e7417da)
+			(uuid 1b463101-7c74-4e0d-b754-ddf300d156ce)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R317")
 					(unit 1)
 				)
@@ -8153,7 +8517,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp yes)
-		(uuid 765e3663-5e79-496f-a409-5c1e6ddca288)
+		(uuid 3e3ae78a-8a58-5278-a371-bf52b0dbd952)
 		(property "Reference" "R318"
 			(at 141.605 195.58 90)
 			(effects
@@ -8168,7 +8532,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 137.16 196.85 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 137.16 196.85 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -8204,14 +8575,14 @@
 			)
 		)
 		(pin "1"
-			(uuid c9156a01-bff6-447d-a999-24e8eb51b3f5)
+			(uuid b6042c7a-cf73-46d7-9882-bedf4e0de026)
 		)
 		(pin "2"
-			(uuid 96c40738-bdd7-4a4f-8e17-8fe2661a0e7e)
+			(uuid d6260b67-5823-4ac2-ad93-a35a3a016d80)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R318")
 					(unit 1)
 				)
@@ -8225,23 +8596,23 @@
 	(wire
 		(pts (xy 139.7 187.96) (xy 139.7 190.5))
 		(stroke (width 0) (type default))
-		(uuid 247cde4d-8364-4c45-a74d-20f2a8e3cdf5)
+		(uuid 4b1e5faa-c4c4-4dab-8e68-3a769e2da39e)
 	)
 	(wire
 		(pts (xy 139.7 190.5) (xy 139.7 193.04))
 		(stroke (width 0) (type default))
-		(uuid 5df80655-7787-4472-9911-0269b0787696)
+		(uuid 1a254807-5cf4-4cb0-8995-5a87e88ab6b4)
 	)
 	(wire
 		(pts (xy 139.7 190.5) (xy 144.78 190.5))
 		(stroke (width 0) (type default))
-		(uuid 14cedde7-638f-4468-a641-94bdb1b4af58)
+		(uuid 178a3962-1aca-461d-8eef-ac7ae32ea521)
 	)
 	(junction
 		(at 139.7 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 191c7b04-4e00-4639-a625-ebb20de483a6)
+		(uuid 12efdc74-b919-482c-ac5c-29fec27f2196)
 	)
 	(label "T1_RX_CTL"
 		(at 144.78 190.5 0)
@@ -8249,7 +8620,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid a633e628-ef22-4b74-8b38-98dbaf412f57)
+		(uuid d70a4ff0-9501-4201-aa2b-27cf0d584622)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8258,7 +8629,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid f6450dd4-99f8-482f-b1d1-69e3d8626994)
+		(uuid b8a96a2a-d107-58bd-b63c-419e8fa62501)
 		(property "Reference" "#PWR529"
 			(at 139.7 207.01 0)
 			(effects
@@ -8287,11 +8658,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 71213a54-a64b-4cac-bf98-a1ab27bfbc3e)
+			(uuid 8ed7938c-b866-4cf8-b432-ffabaaa6c522)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR529")
 					(unit 1)
 				)
@@ -8302,13 +8673,13 @@
 			)
 		)
 	)
-	(text "Strapping 配置 (三电平: O=悬空, H=10K上拉到VDDIO, L=10K下拉; RST_N 释放后 3ms 内锁存):\n  CONFIG0/1/2 = H/L/L  ->  PHYAD = 5\n  CONFIG3/4   = O/L    ->  RGMII-ID (TXC 和 RXC 均开内部延时, 可经 MDIO 改)\n  CONFIG5/6   = O/O    ->  LEADER(主), 自主模式(上电自动建链), 极性校正使能\n  如需 FOLLOWER(从)+自主模式: CONFIG5/6 = O/L (贴 CONFIG6 下拉)\nP2/P3 共用本页电路, PHY 地址相同; SMI 各自独立 (P2: PE3/PE4, P3: PF0/PF1), 不冲突.\n采样期间 MCU 的 RGMII RX 引脚须为高阻输入."
+	(text "Strapping 配置 (三电平: O=悬空, H=10K上拉到VDDIO, L=10K下拉; RST_N 释放后 3ms 内锁存):\n  CONFIG0/1/2 = H/L/L  ->  PHYAD = 5\n  CONFIG3/4   = O/L    ->  RGMII-ID (TXC 和 RXC 均开内部延时, 可经 MDIO 改)\n  CONFIG5/6   = O/O    ->  LEADER(主), 自主模式(上电自动建链), 极性校正使能\n  如需 FOLLOWER(从)+自主模式: CONFIG5/6 = O/L (贴 CONFIG6 下拉)\nP1/P3 共用本页电路, PHY 地址相同; SMI 各自独立 (P1: PE0/PE1, P3: PF0/PF1), 不冲突.\n采样期间 MCU 的 RGMII RX 引脚须为高阻输入."
 		(at 160.02 205.74 0)
 		(effects
 			(font (size 1.5 1.5))
 			(justify left bottom)
 		)
-		(uuid 2ea829a7-8b5c-4830-b9e4-a9eb911b66b3)
+		(uuid 647874d6-9b73-4808-9cbe-7c0264adfe19)
 	)
 	(text "25MHz 晶振 (同参考设计 X322525MOB4SI, CL=12pF)"
 		(at 243.84 160.02 0)
@@ -8316,7 +8687,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 7c1cf3af-1bee-4709-8c8e-7da30752457e)
+		(uuid 52332320-3c29-40a1-b0da-1419685ceff7)
 	)
 	(symbol
 		(lib_id "11_HPM_Oscillator:25MHz_±10ppm_12pF")
@@ -8325,7 +8696,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid c7b79371-e076-4ae3-8160-a14e8e8845bc)
+		(uuid f332585d-aa7d-5965-862c-4717338845d5)
 		(property "Reference" "X6"
 			(at 260.35 163.83 0)
 			(effects
@@ -8338,7 +8709,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "09_HPM_Oscillator:3225"
+		(property "Footprint" "lcsc:CRYSTAL-SMD_4P-L3.2-W2.5-BL"
+			(at 272.415 182.245 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C9006"
 			(at 272.415 182.245 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -8374,20 +8752,20 @@
 			)
 		)
 		(pin "1"
-			(uuid e88ca6e6-8963-48e7-afdc-fa6ad15f906f)
+			(uuid 8ce54b97-0b53-4659-8fb3-b4c308e0e77b)
 		)
 		(pin "2"
-			(uuid 60c5d146-cfc8-4050-a926-e9a273473364)
+			(uuid ea8659b2-68a0-4c57-93e7-dfdc3c2db2fa)
 		)
 		(pin "3"
-			(uuid 08c24cf4-f2e5-4848-985d-da781ee370d1)
+			(uuid f736a339-ebc9-4aac-9346-a1a4e1a397fa)
 		)
 		(pin "4"
-			(uuid 4ed28001-9916-4ea7-811b-fe5beb1a8224)
+			(uuid cb91cb02-79c8-42d1-8e5d-ed65461f59e4)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "X6")
 					(unit 1)
 				)
@@ -8401,7 +8779,7 @@
 	(wire
 		(pts (xy 254 167.64) (xy 243.84 167.64))
 		(stroke (width 0) (type default))
-		(uuid a6821a6e-27db-486b-9f98-b8e04e0b5921)
+		(uuid d0b26b78-5b2e-4899-ab29-6bd945d51d80)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:18pF,50V_0402")
@@ -8410,7 +8788,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid d1b99a65-dc9b-4b06-b340-08d807af085b)
+		(uuid 9999c78e-732f-5d7e-9193-002ab8abfc44)
 		(property "Reference" "C318"
 			(at 245.745 170.18 0)
 			(effects
@@ -8425,7 +8803,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 247.65 179.07 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1549"
 			(at 247.65 179.07 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -8461,14 +8846,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 73ba6c9e-c6ed-4827-85f4-5a3f99f44075)
+			(uuid eaead661-4e33-4ba5-959c-b4f5cf32cb25)
 		)
 		(pin "2"
-			(uuid bde44906-e32d-4bcd-84f1-e0f34761b7be)
+			(uuid 4309137e-cc68-4946-9f26-184a05677abb)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C318")
 					(unit 1)
 				)
@@ -8486,7 +8871,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 951df2f1-54f6-4578-9b64-a641496eadca)
+		(uuid 04f6a454-fe1e-59de-9e64-afcb3f5e72a4)
 		(property "Reference" "#PWR530"
 			(at 243.84 181.61 0)
 			(effects
@@ -8515,11 +8900,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 67bac418-6b6f-4304-9173-c5e9420d9017)
+			(uuid 307074fc-8913-4112-8e59-a70bbeb2f3a6)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR530")
 					(unit 1)
 				)
@@ -8536,12 +8921,12 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 630adde0-59ac-42ac-84b6-5ee60e0b9a6f)
+		(uuid 41a44d8d-109d-4c74-a091-cc77c78d2c53)
 	)
 	(wire
 		(pts (xy 279.4 172.72) (xy 294.64 172.72))
 		(stroke (width 0) (type default))
-		(uuid 31064d82-be90-4d93-ae00-fc4c26ae2bc7)
+		(uuid caeb2309-80a3-4c0a-b0ed-ed0129067bb9)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:18pF,50V_0402")
@@ -8550,7 +8935,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 4171eb3f-2e29-4cc5-b5eb-62f6d58d0d69)
+		(uuid 1b89ff33-de83-59c1-bb14-cfefdffa3581)
 		(property "Reference" "C319"
 			(at 296.545 175.26 0)
 			(effects
@@ -8565,7 +8950,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 298.45 184.15 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C1549"
 			(at 298.45 184.15 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -8601,14 +8993,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 5a9f677d-de90-4e2f-b2a0-146dec57446f)
+			(uuid 5a92f146-f0b8-4603-97b1-0369a2683cfd)
 		)
 		(pin "2"
-			(uuid eddb0734-82af-4c5f-86e4-672e511106a8)
+			(uuid 32bd9df7-5797-46e6-bf41-79ea50e52a60)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C319")
 					(unit 1)
 				)
@@ -8626,7 +9018,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid b367cafa-e2d3-4cdf-898c-aa30d8d5993f)
+		(uuid 73ae60ce-11f5-55e9-a92f-ca0473337b51)
 		(property "Reference" "#PWR531"
 			(at 294.64 186.69 0)
 			(effects
@@ -8655,11 +9047,11 @@
 			)
 		)
 		(pin "1"
-			(uuid b073d35b-4e28-431e-99c2-2af66a33e0dd)
+			(uuid 2266d419-63aa-4d83-9a75-6b72cad22f52)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR531")
 					(unit 1)
 				)
@@ -8676,12 +9068,12 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 19356c80-9aa7-4a49-94a4-6e4b864ce798)
+		(uuid 988fb730-f61c-491a-a365-1f9cec22c350)
 	)
 	(wire
 		(pts (xy 279.4 167.64) (xy 281.94 167.64))
 		(stroke (width 0) (type default))
-		(uuid a2408ffb-bc1e-4ea8-bdf7-08afe09d6b04)
+		(uuid 8c321009-2e06-4c09-971d-2976dad74efe)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8690,7 +9082,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid ff579a7d-cca8-4cb1-b49f-0ef03f91496d)
+		(uuid 0a58436f-dec6-5f43-a82d-4f065518c1b3)
 		(property "Reference" "#PWR532"
 			(at 281.94 173.99 0)
 			(effects
@@ -8719,11 +9111,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 314c822d-168b-4518-9b81-e755cc059416)
+			(uuid fc140263-fdd5-4978-90b0-cc9aadc04e2f)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR532")
 					(unit 1)
 				)
@@ -8737,7 +9129,7 @@
 	(wire
 		(pts (xy 254 172.72) (xy 251.46 172.72))
 		(stroke (width 0) (type default))
-		(uuid a365e283-bd5d-4b29-b749-156fcdcb2e2a)
+		(uuid baa32e0a-3e88-4d6e-8bcb-835d3957d464)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8746,7 +9138,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 4f580e27-a6a1-47dd-bc78-a753e3a643d9)
+		(uuid e55dea4f-ed1d-59d9-8bb3-1076f735e02f)
 		(property "Reference" "#PWR533"
 			(at 251.46 179.07 0)
 			(effects
@@ -8775,11 +9167,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 13ede1dd-0fed-4534-95ff-3e789251a90e)
+			(uuid b44ca4b2-48b8-4255-a43c-eefc683ea66c)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR533")
 					(unit 1)
 				)
@@ -8796,7 +9188,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 96a1a251-b59c-4d8b-8c7c-43c167339485)
+		(uuid e5160bff-36b2-403f-ab80-5429ea13750b)
 	)
 	(symbol
 		(lib_id "07_HPM_Inductance:ACT1210L-201-2P-TL00")
@@ -8805,7 +9197,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 082a2e96-b08b-4fc9-9fb9-54346c309ddd)
+		(uuid 73b3fd21-3c5d-57fc-b8ba-a0032b0511fb)
 		(property "Reference" "L16"
 			(at 265.43 107.95 0)
 			(effects
@@ -8818,7 +9210,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "07_HPM_Inductance:ACT1210L"
+		(property "Footprint" "lcsc:FILTER-SMD_4P-L3.2-W2.5-BL_ACT1210"
+			(at 266.7 118.745 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C131444"
 			(at 266.7 118.745 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -8854,20 +9253,20 @@
 			)
 		)
 		(pin "1"
-			(uuid 2e6e0c94-7887-4a11-97f9-0239b9bd120f)
+			(uuid e4d32534-248a-450c-8c95-3fe0dba26d18)
 		)
 		(pin "2"
-			(uuid 4de512a1-af69-48d5-89b4-47a6de85c690)
+			(uuid 0edcfaca-e4cf-46c5-a1f8-e58e07b18eb7)
 		)
 		(pin "3"
-			(uuid 264b15d0-d427-4a2c-b68f-b76b96328870)
+			(uuid 50919551-cc19-45a5-93fa-d0cc8e0bb618)
 		)
 		(pin "4"
-			(uuid 39f4987d-1b3b-4ff9-a0d8-1d12e6358eaa)
+			(uuid 92cc092e-a06e-429d-b74c-2f0435b2ac9a)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "L16")
 					(unit 1)
 				)
@@ -8881,7 +9280,7 @@
 	(wire
 		(pts (xy 257.81 109.22) (xy 252.73 109.22))
 		(stroke (width 0) (type default))
-		(uuid 6d002ee9-7d7a-43f4-86b3-25fdb6afa779)
+		(uuid 924c6aef-b956-48e2-b30b-8727bc73e316)
 	)
 	(label "T1_TRX_P"
 		(at 252.73 109.22 180)
@@ -8889,12 +9288,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 1fbf3283-43dc-4be7-a9a0-eb71df13607c)
+		(uuid 3f62fd36-bb76-4916-9663-22d49686202c)
 	)
 	(wire
 		(pts (xy 257.81 114.3) (xy 252.73 114.3))
 		(stroke (width 0) (type default))
-		(uuid ff96030e-6b15-4cf2-b3d4-7dd33b531d0c)
+		(uuid 00c2fca4-bea3-4f9c-8f15-0644bd654d88)
 	)
 	(label "T1_TRX_M"
 		(at 252.73 114.3 180)
@@ -8902,7 +9301,7 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 5c7e50ca-6bc3-444c-ad35-343c0ca950bd)
+		(uuid bea75b75-6c07-438b-b562-eceb313be010)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:0.1uF,50V_0402")
@@ -8911,7 +9310,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid cb5cfcc2-a65c-441d-9b25-8579c21fdc06)
+		(uuid 7fe7a2b0-f1ba-5c95-908b-46d34c636be9)
 		(property "Reference" "C320"
 			(at 283.21 105.41 90)
 			(effects
@@ -8924,7 +9323,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 290.83 105.41 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C110251"
 			(at 290.83 105.41 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -8960,14 +9366,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 8918412c-40cd-41b4-81d9-a0367b4a1557)
+			(uuid 5a0df59f-bbd6-482f-8838-6ea6118beda5)
 		)
 		(pin "2"
-			(uuid 62c39272-2cf8-4f55-8528-e5c254ee877b)
+			(uuid 3311ba53-676b-413d-a63d-a11d16adc15c)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C320")
 					(unit 1)
 				)
@@ -8985,7 +9391,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 63dd6ea3-1fdd-4670-8a89-90bb3396ef24)
+		(uuid 892b1672-3229-5d44-9cc8-a69ed8ba2b03)
 		(property "Reference" "C321"
 			(at 283.21 118.11 90)
 			(effects
@@ -8998,7 +9404,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 290.83 118.11 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C110251"
 			(at 290.83 118.11 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -9034,14 +9447,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 232a6164-cdd5-4bda-922d-3a094f7b1fd7)
+			(uuid ed9006d1-ac4c-4c3c-b62e-bc5ddc12e202)
 		)
 		(pin "2"
-			(uuid 06da3941-773b-415a-94b5-155ea24d860c)
+			(uuid d66c4a94-72e5-404c-989f-1bf79d03cfae)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C321")
 					(unit 1)
 				)
@@ -9055,22 +9468,22 @@
 	(wire
 		(pts (xy 273.05 109.22) (xy 279.4 109.22))
 		(stroke (width 0) (type default))
-		(uuid cf335e1b-2750-4560-8b8b-b29167780e2f)
+		(uuid a33e1781-957e-45a9-a26d-c4725f44a957)
 	)
 	(wire
 		(pts (xy 273.05 114.3) (xy 275.59 114.3))
 		(stroke (width 0) (type default))
-		(uuid 38d54022-7acb-4c1a-b96a-2ad38d3262ab)
+		(uuid e54fe1f8-5353-4c51-85a0-d85be988a2e0)
 	)
 	(wire
 		(pts (xy 275.59 114.3) (xy 275.59 121.92))
 		(stroke (width 0) (type default))
-		(uuid b65014cd-1188-417f-82c2-2556eb2f1780)
+		(uuid 4f09f4d5-62d9-4ac5-9f53-2b35943d1032)
 	)
 	(wire
 		(pts (xy 275.59 121.92) (xy 279.4 121.92))
 		(stroke (width 0) (type default))
-		(uuid 488d3684-61d1-494d-90ff-476b41fb2f9d)
+		(uuid 0f49e905-046d-4c85-9f5f-90143df38a7a)
 	)
 	(symbol
 		(lib_id "02_HPM_Resistor:1K_0402")
@@ -9079,7 +9492,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 6b3b5238-a399-416b-b068-9eb9a92273f3)
+		(uuid 4db8112b-3d3c-5d55-96a1-9348ff84bfb3)
 		(property "Reference" "R319"
 			(at 299.085 104.14 90)
 			(effects
@@ -9094,7 +9507,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 294.64 105.41 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 294.64 105.41 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -9130,14 +9550,14 @@
 			)
 		)
 		(pin "1"
-			(uuid c49fde7f-75ca-4b4c-be9b-89e7fe45af6b)
+			(uuid b98e9136-ad44-4167-9d32-72c41d749031)
 		)
 		(pin "2"
-			(uuid cdf8feb5-1830-4620-8be1-a8cbaf027491)
+			(uuid 13c24899-dfbb-4577-9510-2940ae958ac7)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R319")
 					(unit 1)
 				)
@@ -9155,7 +9575,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 74fd88b8-2209-4f37-b25d-6da9611ec399)
+		(uuid 422772e1-4707-559e-995a-3f8466a4720a)
 		(property "Reference" "R320"
 			(at 306.705 124.46 90)
 			(effects
@@ -9170,7 +9590,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 302.26 125.73 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 302.26 125.73 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -9206,14 +9633,14 @@
 			)
 		)
 		(pin "1"
-			(uuid b3528415-5d7e-40db-ae92-5ac181a2bd61)
+			(uuid c8964d5c-5f84-41c4-baff-aa29ce700708)
 		)
 		(pin "2"
-			(uuid eaeb8309-da0d-4206-849d-9360c265e759)
+			(uuid 9f71de36-2425-4642-be16-59fe3c276eb3)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R320")
 					(unit 1)
 				)
@@ -9227,7 +9654,7 @@
 	(wire
 		(pts (xy 297.18 101.6) (xy 297.18 99.06))
 		(stroke (width 0) (type default))
-		(uuid ec0a7ed3-ffb1-4ac3-ab15-e063e87ff628)
+		(uuid 473f7b67-357f-4acb-95c2-e7a9f07faf95)
 	)
 	(label "T1_MDI_CM"
 		(at 297.18 99.06 90)
@@ -9235,12 +9662,12 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 955bbf09-80d3-4d44-bfad-afead08cc1f8)
+		(uuid 86ef2fc1-ec65-4fcc-b345-62dcfc7c67e8)
 	)
 	(wire
 		(pts (xy 304.8 129.54) (xy 304.8 132.08))
 		(stroke (width 0) (type default))
-		(uuid fc7df7c3-d9c2-4495-8b7c-b0f490020f5e)
+		(uuid bb2d56ce-bb84-4825-a9ed-a6539dd7b4af)
 	)
 	(label "T1_MDI_CM"
 		(at 304.8 132.08 270)
@@ -9248,7 +9675,7 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid fef8a4bb-c4c4-4afb-b749-e3762abb22b7)
+		(uuid 96e7be95-0fd5-44e8-be8f-b39d373a8a39)
 	)
 	(symbol
 		(lib_id "05_HPM_Connector_KF2EDGR:KF2EDGR_3.81_2P")
@@ -9257,7 +9684,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 1c596323-7a27-45da-9ac9-2a3003320ad7)
+		(uuid d021e9db-491d-5cfc-8caf-b4e9e963c1fd)
 		(property "Reference" "J16"
 			(at 345.44 109.22 0)
 			(effects
@@ -9270,7 +9697,14 @@
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_MC:PhoenixContact_MC_1,5_2-G-3.81_1x02_P3.81mm_Horizontal"
+		(property "Footprint" "lcsc:CONN-TH_2P-P3.81_KF2EDGR-3.81-2P"
+			(at 345.44 113.03 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C441182"
 			(at 345.44 113.03 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -9306,14 +9740,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 7feee16e-0e38-4633-bcaa-914a71efac57)
+			(uuid cc688dd3-fcd2-4598-99af-2a80ca7bc716)
 		)
 		(pin "2"
-			(uuid 213918f8-781c-4381-be82-ed872f76f5b6)
+			(uuid 45b85240-eb1e-4b54-bcd7-45fd5ddedb2e)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "J16")
 					(unit 1)
 				)
@@ -9327,54 +9761,54 @@
 	(wire
 		(pts (xy 287.02 109.22) (xy 297.18 109.22))
 		(stroke (width 0) (type default))
-		(uuid 06e7ad86-8b20-42a4-81a9-03882aebefe5)
+		(uuid eadd5da9-fe12-4445-aa8e-495d18e7974e)
 	)
 	(wire
 		(pts (xy 297.18 109.22) (xy 330.2 109.22))
 		(stroke (width 0) (type default))
-		(uuid b044ecde-f961-4053-bfb7-7b1c8382fe3f)
+		(uuid dd6081b9-d393-4f76-90f8-7ce258d45a91)
 	)
 	(wire
 		(pts (xy 330.2 109.22) (xy 330.2 111.76))
 		(stroke (width 0) (type default))
-		(uuid 58776cee-a589-433d-a9a6-0f74dcb72365)
+		(uuid 3fe8e06a-5e72-483f-9ade-618287276ff0)
 	)
 	(wire
 		(pts (xy 330.2 111.76) (xy 340.36 111.76))
 		(stroke (width 0) (type default))
-		(uuid 18f4d736-d40c-40f8-9adf-a9e2b06f34ed)
+		(uuid 9e893f72-95eb-461b-903f-9ad15e0e4c79)
 	)
 	(junction
 		(at 297.18 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 01ca1b83-e427-46a8-adc9-d9e07d4fe602)
+		(uuid c3c72ceb-1d4d-41a2-9532-f13ee2c81737)
 	)
 	(wire
 		(pts (xy 287.02 121.92) (xy 304.8 121.92))
 		(stroke (width 0) (type default))
-		(uuid 8b5af756-e4be-48f7-bb45-f51dbb287a27)
+		(uuid 1f1dfb42-ca97-4182-b0a9-3bcb114dbd64)
 	)
 	(wire
 		(pts (xy 304.8 121.92) (xy 332.74 121.92))
 		(stroke (width 0) (type default))
-		(uuid c00ca504-ee17-45df-91db-2c217dc37579)
+		(uuid ee3248e1-924e-4041-9a3e-95881154c040)
 	)
 	(wire
 		(pts (xy 332.74 121.92) (xy 332.74 114.3))
 		(stroke (width 0) (type default))
-		(uuid 91eedd4e-e39d-400c-a64d-0b2352035a7f)
+		(uuid b99dbaa1-5e83-4854-b1e3-78821f5d03f0)
 	)
 	(wire
 		(pts (xy 332.74 114.3) (xy 340.36 114.3))
 		(stroke (width 0) (type default))
-		(uuid 66b1eb2b-89e4-4cb2-8c57-3b90d15ec383)
+		(uuid 14d844a5-0ea5-4dd4-9176-8fd04cd2d700)
 	)
 	(junction
 		(at 304.8 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid 418670cd-a66c-4bbc-a4d1-65045157cc9c)
+		(uuid e3bdb912-dd30-4eeb-8fc2-ba3785559cf5)
 	)
 	(label "T1_MDI_P"
 		(at 309.88 109.22 0)
@@ -9382,7 +9816,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 4c6cca07-d353-40e0-a7ce-905747f29119)
+		(uuid a9ece5a8-7922-4f4e-bff9-4129a87badda)
 	)
 	(label "T1_MDI_N"
 		(at 309.88 121.92 0)
@@ -9390,7 +9824,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 8733d4b6-3f5a-4abf-82f7-38fb86726865)
+		(uuid 29e77795-809c-45a6-a75b-2d66e6e3d76f)
 	)
 	(symbol
 		(lib_id "03_HPM_Capacitance:4.7nF,50V_0402")
@@ -9399,7 +9833,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 86c30ff6-b69b-4822-905f-c700149e7b38)
+		(uuid e9893783-bb22-5ff8-9255-e3ad455d135c)
 		(property "Reference" "C322"
 			(at 324.485 142.24 0)
 			(effects
@@ -9414,7 +9848,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "03_HPM_Capacitance:C_0402_1005Metric"
+		(property "Footprint" "lcsc:C0402"
+			(at 326.39 151.13 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C84705"
 			(at 326.39 151.13 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -9450,14 +9891,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 8b8675bb-5860-4605-beec-059a1ae847ab)
+			(uuid 780ad4c1-9f8f-41eb-bdb4-5a0007b7376e)
 		)
 		(pin "2"
-			(uuid eea68c5a-73ee-43d1-b877-1af098dcb8cd)
+			(uuid 4f11c2c8-6bab-4630-a9fb-79a947556c5b)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "C322")
 					(unit 1)
 				)
@@ -9471,7 +9912,7 @@
 	(wire
 		(pts (xy 322.58 139.7) (xy 322.58 137.16))
 		(stroke (width 0) (type default))
-		(uuid a36c2d46-7dbb-46c6-9085-05924d340a6d)
+		(uuid 2e96e8d2-b43e-475d-abd3-cc1cf238d7db)
 	)
 	(label "T1_MDI_CM"
 		(at 322.58 137.16 90)
@@ -9479,7 +9920,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 5ebe8c30-557c-4588-9d4a-eeeb2f9bf698)
+		(uuid 57e4015d-b3ce-4ff7-bd8d-9a64747268f3)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9488,7 +9929,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 837b0533-ce74-49fc-8637-1034b499cea2)
+		(uuid fe9c46fc-9500-5fcc-811d-c75ccf145ce3)
 		(property "Reference" "#PWR534"
 			(at 322.58 153.67 0)
 			(effects
@@ -9517,11 +9958,11 @@
 			)
 		)
 		(pin "1"
-			(uuid 88d6bc2c-3f90-4731-81ed-82bf64b8fd53)
+			(uuid 6f722ab5-00b2-4d21-8d9e-58b55effecdf)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR534")
 					(unit 1)
 				)
@@ -9539,7 +9980,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid 4b543e02-aaad-4201-a513-4c6bd6617abf)
+		(uuid 5eb27424-8da0-52f7-8934-31bee055f69e)
 		(property "Reference" "R321"
 			(at 334.645 142.24 90)
 			(effects
@@ -9554,7 +9995,14 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "02_HPM_Resistor:R_0402_1005Metric"
+		(property "Footprint" "lcsc:R0402"
+			(at 330.2 143.51 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C25741"
 			(at 330.2 143.51 0)
 			(effects
 				(font (size 1.27 1.27))
@@ -9590,14 +10038,14 @@
 			)
 		)
 		(pin "1"
-			(uuid 637cd85e-65b5-47ab-9840-adbe3de4ce1a)
+			(uuid 27dc3fcc-193d-47a5-bcb3-6054d0e2b589)
 		)
 		(pin "2"
-			(uuid 40380541-965f-4474-a8a6-5ccc83f53f1a)
+			(uuid 9d103a2c-5fff-47d4-9562-3728f0e83cb1)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "R321")
 					(unit 1)
 				)
@@ -9611,7 +10059,7 @@
 	(wire
 		(pts (xy 332.74 139.7) (xy 332.74 137.16))
 		(stroke (width 0) (type default))
-		(uuid 1036fbab-2586-49b4-a9b6-2100ad19d78b)
+		(uuid afa1913e-3b47-4f49-a2f4-bc80bcd078a0)
 	)
 	(label "T1_MDI_CM"
 		(at 332.74 137.16 90)
@@ -9619,7 +10067,7 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 5e470ddf-ed39-42bf-892f-f41c0132e891)
+		(uuid a921a3b7-8abf-4c91-828a-fbab9f0b38da)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -9628,7 +10076,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid b86ea94f-0c4a-46c3-adea-3f66e2c8e81f)
+		(uuid f443abe8-beaa-5cad-8e47-e95a2d9c566d)
 		(property "Reference" "#PWR535"
 			(at 332.74 153.67 0)
 			(effects
@@ -9657,11 +10105,11 @@
 			)
 		)
 		(pin "1"
-			(uuid fa693f01-0e20-4645-93a6-96c990ddfe7a)
+			(uuid 4c6e70a1-4495-45bb-bd7d-68ac6c85a19e)
 		)
 		(instances
 			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/2879c715-21ae-4cfc-a0f5-4d083e79909c"
+				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/a7954fe4-ba93-4956-94e3-ae1db24a196c"
 					(reference "#PWR535")
 					(unit 1)
 				)
@@ -9678,6 +10126,6 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 41d286e2-f1c2-4dcf-a1fa-19399fc13e0c)
+		(uuid e29943ec-cfb4-4fcf-9a30-88323893ba85)
 	)
 )

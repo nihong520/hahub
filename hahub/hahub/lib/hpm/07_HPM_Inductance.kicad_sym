@@ -1,0 +1,1145 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "hahub_build")
+	(symbol "4.7uH_1.6A"
+		(pin_numbers hide)
+		(pin_names
+			(offset 1.016)
+			hide
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "L"
+			(at 0 2.54 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "4.7uH_1.6A"
+			(at 0 -2.54 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:IND-SMD_L3.2-W2.5_L3225"
+			(at 0 -7.62 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C703083"
+			(at 0 -7.62 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 7.493 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "DFE322512F-4R7M=P2"
+			(at -1.27 -5.08 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "muRata(村田)"
+			(at -1.27 -10.16 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_description" "DFE322512F-4R7M=P2"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "4.7uH_1.6A_1_1"
+			(arc
+				(start -3.2766 1.0922)
+				(mid -4.0214 0.7672)
+				(end -4.2926 0)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start -2.286 0)
+				(mid -2.5476 0.7513)
+				(end -3.2766 1.0922)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start -1.143 1.0922)
+				(mid -1.8885 0.7665)
+				(end -2.1336 0)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start -0.127 0)
+				(mid -0.3961 0.7692)
+				(end -1.143 1.0922)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 1.016 1.0922)
+				(mid 0.2712 0.7672)
+				(end 0 0)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 2.032 0)
+				(mid 1.7629 0.7692)
+				(end 1.016 1.0922)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 3.2004 1.0922)
+				(mid 2.4549 0.7665)
+				(end 2.2098 0)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 4.2164 0)
+				(mid 3.9473 0.7692)
+				(end 3.2004 1.0922)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 0.762)
+				(name "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at 5.08 0 180)
+				(length 0.762)
+				(name "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+	(symbol "4.7uH_2A"
+		(pin_numbers hide)
+		(pin_names
+			(offset 1.016)
+			hide
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "L"
+			(at -1.27 2.54 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "4.7uH_2A"
+			(at 0 -2.54 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:IND-SMD_L3.2-W2.5_CMI3225XX"
+			(at 0 -7.62 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C2045343"
+			(at 0 -7.62 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 7.493 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "DFE322520FD-4R7M=P2"
+			(at -1.27 -5.08 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "muRata(村田)"
+			(at -2.54 -10.16 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_description" "DFE322520FD-4R7M=P2"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "4.7uH_2A_1_1"
+			(arc
+				(start -3.2766 1.0922)
+				(mid -4.0214 0.7672)
+				(end -4.2926 0)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start -2.286 0)
+				(mid -2.5476 0.7513)
+				(end -3.2766 1.0922)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start -1.143 1.0922)
+				(mid -1.8885 0.7665)
+				(end -2.1336 0)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start -0.127 0)
+				(mid -0.3961 0.7692)
+				(end -1.143 1.0922)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 1.016 1.0922)
+				(mid 0.2712 0.7672)
+				(end 0 0)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 2.032 0)
+				(mid 1.7629 0.7692)
+				(end 1.016 1.0922)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 3.2004 1.0922)
+				(mid 2.4549 0.7665)
+				(end 2.2098 0)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 4.2164 0)
+				(mid 3.9473 0.7692)
+				(end 3.2004 1.0922)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 0.762)
+				(name "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin input line
+				(at 5.08 0 180)
+				(length 0.762)
+				(name "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+	(symbol "ACT1210D-510-2P-TL00"
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "L"
+			(at 8.89 -1.27 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "ACT1210D-510-2P-TL00"
+			(at 8.89 -9.525 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:FILTER-SMD_4P-L3.9-W2.5-ACT1210D-510-2P-TL00"
+			(at 10.16 -12.065 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C6492633"
+			(at 10.16 -12.065 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "ACT1210D-510-2P-TL00"
+			(at 10.16 -13.97 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "TDK"
+			(at 8.89 -16.51 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_description" "共模滤波器"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "ACT1210D-510-2P-TL00_1_0"
+			(polyline
+				(pts (xy 3.81 -5.588) (xy 13.97 -5.588))
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 3.81 -4.572) (xy 13.97 -4.572))
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 3.81 -2.54)
+				(mid 5.08 -3.8045)
+				(end 6.35 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 6.35 -7.62)
+				(mid 5.08 -6.3555)
+				(end 3.81 -7.62)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 6.35 -2.54)
+				(mid 7.62 -3.8045)
+				(end 8.89 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 8.89 -7.62)
+				(mid 7.62 -6.3555)
+				(end 6.35 -7.62)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 8.89 -2.54)
+				(mid 10.16 -3.8045)
+				(end 11.43 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 11.43 -7.62)
+				(mid 10.16 -6.3555)
+				(end 8.89 -7.62)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 11.43 -2.54)
+				(mid 12.7 -3.8045)
+				(end 13.97 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 13.97 -7.62)
+				(mid 12.7 -6.3555)
+				(end 11.43 -7.62)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(pin passive line
+				(at 1.27 -7.62 0)
+				(length 2.54)
+				(name ""
+					(effects
+						(font (size 0 0))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 1.27 -2.54 0)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font (size 0 0))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 16.51 -2.54 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font (size 0 0))
+					)
+				)
+				(number "3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 16.51 -7.62 180)
+				(length 2.54)
+				(name "4"
+					(effects
+						(font (size 0 0))
+					)
+				)
+				(number "4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+	(symbol "ACT1210L-201-2P-TL00"
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "L"
+			(at 8.89 -1.27 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "ACT1210L-201-2P-TL00"
+			(at 8.89 -9.525 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:FILTER-SMD_4P-L3.2-W2.5-BL_ACT1210"
+			(at 10.16 -12.065 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C131444"
+			(at 10.16 -12.065 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "ACT1210L-201-2P-TL00"
+			(at 10.16 -13.97 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "TDK"
+			(at 8.89 -16.51 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_description" "100BASE-T1 共模扼流圈 200uH"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "ACT1210L-201-2P-TL00_1_0"
+			(polyline
+				(pts (xy 3.81 -5.588) (xy 13.97 -5.588))
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 3.81 -4.572) (xy 13.97 -4.572))
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 3.81 -2.54)
+				(mid 5.08 -3.8045)
+				(end 6.35 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 6.35 -7.62)
+				(mid 5.08 -6.3555)
+				(end 3.81 -7.62)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 6.35 -2.54)
+				(mid 7.62 -3.8045)
+				(end 8.89 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 8.89 -7.62)
+				(mid 7.62 -6.3555)
+				(end 6.35 -7.62)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 8.89 -2.54)
+				(mid 10.16 -3.8045)
+				(end 11.43 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 11.43 -7.62)
+				(mid 10.16 -6.3555)
+				(end 8.89 -7.62)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 11.43 -2.54)
+				(mid 12.7 -3.8045)
+				(end 13.97 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 13.97 -7.62)
+				(mid 12.7 -6.3555)
+				(end 11.43 -7.62)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(pin passive line
+				(at 1.27 -7.62 0)
+				(length 2.54)
+				(name ""
+					(effects
+						(font (size 0 0))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 1.27 -2.54 0)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font (size 0 0))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 16.51 -2.54 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font (size 0 0))
+					)
+				)
+				(number "3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 16.51 -7.62 180)
+				(length 2.54)
+				(name "4"
+					(effects
+						(font (size 0 0))
+					)
+				)
+				(number "4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+	(symbol "DLW21SN900SQ2L"
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "L"
+			(at 8.89 -1.27 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "DLW21SN900SQ2L"
+			(at 8.89 -9.525 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "lcsc:FILTER-SMD_4P-L2.0-W1.2-BL_DLW21H"
+			(at 10.16 -12.065 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C97856"
+			(at 10.16 -12.065 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "DLW21SN900SQ2L"
+			(at 10.16 -13.97 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" "muRata(村田)"
+			(at 8.89 -16.51 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_description" "共模滤波器"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "DLW21SN900SQ2L_1_0"
+			(polyline
+				(pts (xy 3.81 -5.588) (xy 13.97 -5.588))
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 3.81 -4.572) (xy 13.97 -4.572))
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 3.81 -2.54)
+				(mid 5.08 -3.8045)
+				(end 6.35 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 6.35 -7.62)
+				(mid 5.08 -6.3555)
+				(end 3.81 -7.62)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 6.35 -2.54)
+				(mid 7.62 -3.8045)
+				(end 8.89 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 8.89 -7.62)
+				(mid 7.62 -6.3555)
+				(end 6.35 -7.62)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 8.89 -2.54)
+				(mid 10.16 -3.8045)
+				(end 11.43 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 11.43 -7.62)
+				(mid 10.16 -6.3555)
+				(end 8.89 -7.62)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 11.43 -2.54)
+				(mid 12.7 -3.8045)
+				(end 13.97 -2.54)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(arc
+				(start 13.97 -7.62)
+				(mid 12.7 -6.3555)
+				(end 11.43 -7.62)
+				(stroke (width 0.254) (type default))
+				(fill (type none))
+			)
+			(pin passive line
+				(at 1.27 -7.62 0)
+				(length 2.54)
+				(name ""
+					(effects
+						(font (size 0 0))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 16.51 -7.62 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font (size 0 0))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 16.51 -2.54 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font (size 0 0))
+					)
+				)
+				(number "3"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 1.27 -2.54 0)
+				(length 2.54)
+				(name ""
+					(effects
+						(font (size 0 0))
+					)
+				)
+				(number "4"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+	(symbol "磁珠-100Ω@100MHz_2A-0805"
+		(pin_numbers hide)
+		(pin_names
+			(offset 0)
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "FB"
+			(at -2.54 1.27 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "100Ω@100MHz_2A"
+			(at -6.35 -3.81 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc:L0805"
+			(at 2.54 -5.715 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C370079"
+			(at 2.54 -5.715 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" "~"
+			(at 2.54 0 90)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "PZ2012U101-2R0TF"
+			(at 3.81 -7.62 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" " Sunlord(顺络)"
+			(at 1.27 -10.16 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_description" "PZ2012U101-2R0TF"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "磁珠-100Ω@100MHz_2A-0805_0_1"
+			(polyline
+				(pts (xy 1.27 0) (xy 1.7526 0))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 3.429 0) (xy 3.8354 0))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts
+					(xy 2.8194 1.8288)
+					(xy 4.0386 1.1176)
+					(xy 2.3368 -1.8288)
+					(xy 1.1176 -1.1176)
+					(xy 2.8194 1.8288)
+				)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+		)
+		(symbol "磁珠-100Ω@100MHz_2A-0805_1_1"
+			(pin passive line
+				(at 5.08 0 180)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 0)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+	(symbol "磁珠-100Ω@100MHz_2A_0603"
+		(pin_numbers hide)
+		(pin_names
+			(offset 0)
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "FB"
+			(at -2.54 1.27 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Value" "100Ω@100MHz_2A"
+			(at -6.35 -3.81 0)
+			(effects
+				(font (size 1.27 1.27))
+				(justify left)
+			)
+		)
+		(property "Footprint" "lcsc:L0603"
+			(at 2.54 -5.715 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "LCSC" "C370058"
+			(at 2.54 -5.715 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Datasheet" "~"
+			(at 2.54 0 90)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Model" "PZ1608D101-2R0TF"
+			(at 3.81 -7.62 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "Company" " Sunlord(顺络)"
+			(at 1.27 -10.16 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ASSY_OPT" ""
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_description" "PZ1608D101-2R0TF"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(at 0 0 0)
+			(effects
+				(font (size 1.27 1.27))
+				hide
+			)
+		)
+		(symbol "磁珠-100Ω@100MHz_2A_0603_0_1"
+			(polyline
+				(pts (xy 1.27 0) (xy 1.7526 0))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 3.429 0) (xy 3.8354 0))
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts
+					(xy 2.8194 1.8288)
+					(xy 4.0386 1.1176)
+					(xy 2.3368 -1.8288)
+					(xy 1.1176 -1.1176)
+					(xy 2.8194 1.8288)
+				)
+				(stroke (width 0) (type default))
+				(fill (type none))
+			)
+		)
+		(symbol "磁珠-100Ω@100MHz_2A_0603_1_1"
+			(pin passive line
+				(at 5.08 0 180)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "1"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 0)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+				(number "2"
+					(effects
+						(font (size 1.27 1.27))
+					)
+				)
+			)
+		)
+	)
+)
