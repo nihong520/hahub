@@ -2587,12 +2587,6 @@
 		(uuid 261748b0-18a7-4153-bc09-6a12f640a6d4)
 	)
 	(junction
-		(at 270.51 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid 262bf5a5-f8c7-44a4-8656-1f3420ea29cb)
-	)
-	(junction
 		(at 62.23 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2685,11 +2679,6 @@
 		(pts (xy 53.34 78.74) (xy 53.34 81.28))
 		(stroke (width 0) (type default))
 		(uuid 04815e79-2f53-459e-9d09-5ca067035fbf)
-	)
-	(wire
-		(pts (xy 270.51 74.93) (xy 270.51 67.31))
-		(stroke (width 0) (type default))
-		(uuid 08b1ad52-684f-449b-b153-c7f24a12cda9)
 	)
 	(polyline
 		(pts (xy 173.99 83.82) (xy 173.99 101.6))
@@ -2812,24 +2801,9 @@
 		(uuid 819d212d-90dc-4f7a-ac2c-d82d93b3d3d1)
 	)
 	(wire
-		(pts (xy 270.51 67.31) (xy 270.51 63.5))
-		(stroke (width 0) (type default))
-		(uuid 834a0aa8-f63d-4095-bdc3-ca5cfba1257b)
-	)
-	(wire
-		(pts (xy 226.06 74.93) (xy 232.41 74.93))
-		(stroke (width 0) (type default))
-		(uuid 85624bcb-0281-47f1-8195-8153acaf3893)
-	)
-	(wire
 		(pts (xy 53.34 54.61) (xy 53.34 57.15))
 		(stroke (width 0) (type default))
 		(uuid 8a72fd32-065b-44b9-9b3a-e3c58024cbda)
-	)
-	(wire
-		(pts (xy 240.03 74.93) (xy 247.65 74.93))
-		(stroke (width 0) (type default))
-		(uuid 8bcdbede-a440-42be-9153-bfb4d5097f8e)
 	)
 	(wire
 		(pts (xy 62.23 40.64) (xy 92.71 40.64))
@@ -2850,11 +2824,6 @@
 		(pts (xy 53.34 76.2) (xy 53.34 78.74))
 		(stroke (width 0) (type default))
 		(uuid 96d02d6d-0199-4a6f-aa86-b3f1297662e9)
-	)
-	(wire
-		(pts (xy 257.81 74.93) (xy 270.51 74.93))
-		(stroke (width 0) (type default))
-		(uuid a32c39c0-45ae-4b85-8586-80ea67dc5c6c)
 	)
 	(wire
 		(pts (xy 68.58 66.04) (xy 68.58 72.39))
@@ -2941,20 +2910,10 @@
 		(stroke (width 1) (type solid))
 		(uuid df8cbef6-c4c7-4686-8d21-c2e655184a32)
 	)
-	(wire
-		(pts (xy 240.03 67.31) (xy 247.65 67.31))
-		(stroke (width 0) (type default))
-		(uuid e640dafc-2483-4f47-8499-000dc956a457)
-	)
 	(polyline
 		(pts (xy 218.44 83.82) (xy 173.99 83.82))
 		(stroke (width 1) (type default))
 		(uuid e974397d-1312-4986-94a7-ab9c421052fa)
-	)
-	(wire
-		(pts (xy 226.06 67.31) (xy 232.41 67.31))
-		(stroke (width 0) (type default))
-		(uuid ec1bb86f-0613-4d48-b8cc-9e0c16684b91)
 	)
 	(wire
 		(pts (xy 107.95 40.64) (xy 120.65 40.64))
@@ -2975,19 +2934,6 @@
 		(pts (xy 53.34 68.58) (xy 60.96 68.58))
 		(stroke (width 0) (type default))
 		(uuid ff60c895-819a-4097-a297-efea551da1fd)
-	)
-	(wire
-		(pts (xy 257.81 67.31) (xy 270.51 67.31))
-		(stroke (width 0) (type default))
-		(uuid ffc18253-659e-4e89-9920-dce70d8a63c6)
-	)
-	(text "LED"
-		(at 222.25 58.42 0)
-		(effects
-			(font (size 2.54 2.54) (thickness 0.508) bold)
-			(justify left bottom)
-		)
-		(uuid 7acfa6d4-45b8-4c29-a7fb-f1dd8df19adf)
 	)
 	(text "USB (device, ISP via USB0)"
 		(at 27.94 24.13 0)
@@ -3023,16 +2969,6 @@
 		)
 		(uuid cd69d84b-9387-4943-a7fb-2ba29ae76fc4)
 	)
-	(hierarchical_label "LEDA"
-		(shape input)
-		(at 226.06 67.31 180)
-		(fields_autoplaced)
-		(effects
-			(font (size 1.27 1.27))
-			(justify right)
-		)
-		(uuid 1cf2ddfa-f370-4c90-8608-824a4ed66524)
-	)
 	(hierarchical_label "USB0_P"
 		(shape input)
 		(at 120.65 40.64 0)
@@ -3052,16 +2988,6 @@
 			(justify left)
 		)
 		(uuid 6ad39a64-9c2e-40c1-b03f-a91a1bba7008)
-	)
-	(hierarchical_label "LEDB"
-		(shape input)
-		(at 226.06 74.93 180)
-		(fields_autoplaced)
-		(effects
-			(font (size 1.27 1.27))
-			(justify right)
-		)
-		(uuid 7f920ad8-8ecf-4d8f-a8a7-9ed3cd2c8a2c)
 	)
 	(hierarchical_label "USB0_N"
 		(shape input)
@@ -3558,53 +3484,6 @@
 		)
 	)
 	(symbol
-		(lib_id "00_HPM_power:VCC")
-		(at 270.51 63.5 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 4c575b87-e289-467d-8f33-d3af6cb6ea55)
-		(property "Reference" "#PWR?"
-			(at 270.51 67.31 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Value" "VCC"
-			(at 270.51 59.69 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" ""
-			(at 270.51 63.5 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 63.5 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid e33bdef4-c0c8-4dd6-b642-c50ce3c48489)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/ede36aad-ac34-4d4f-8b81-cc1b3553ddbb"
-					(reference "#PWR0156")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 204.47 41.91 0)
 		(unit 1)
@@ -3695,83 +3574,6 @@
 			(project "hahub"
 				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/ede36aad-ac34-4d4f-8b81-cc1b3553ddbb"
 					(reference "#PWR0121")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "01-HPM-Peripheral:LED_GREEN")
-		(at 254 67.31 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid 50c39062-0463-43f0-a840-7e601dcc75ec)
-		(property "Reference" "LED?"
-			(at 246.38 66.04 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Value" "LED_GREEN"
-			(at 260.35 66.04 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" "lcsc:LED0603-RD"
-			(at 254 71.12 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "LCSC" "C84264"
-			(at 254 71.12 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 254 61.849 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "NCD0603C1"
-			(at 252.73 76.2 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" "国星光电"
-			(at 252.73 73.66 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 251.46 67.31 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 0358c7a9-c9db-469f-bda0-4b861b3dca90)
-		)
-		(pin "2"
-			(uuid ec736915-8e76-4508-b8b4-d65d17462986)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/ede36aad-ac34-4d4f-8b81-cc1b3553ddbb"
-					(reference "LED22")
 					(unit 1)
 				)
 			)
@@ -4357,83 +4159,6 @@
 		)
 	)
 	(symbol
-		(lib_id "02_HPM_Resistor:1K_0402")
-		(at 236.22 74.93 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid a095453e-8a29-41fd-85f1-46135f4434d1)
-		(property "Reference" "R?"
-			(at 231.14 73.66 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Value" "1K"
-			(at 240.03 73.66 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" "lcsc:R0402"
-			(at 236.22 77.47 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 236.22 77.47 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 236.22 74.93 90)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "0402WGF1001TCE"
-			(at 236.22 82.55 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" "UNI-ROYAL(厚声)"
-			(at 236.22 80.01 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 236.22 74.93 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 2f4381c2-b644-4fc3-b253-e1a42b71036c)
-		)
-		(pin "2"
-			(uuid 74ab94fc-091d-4ba5-af29-c64e0701ee3b)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/ede36aad-ac34-4d4f-8b81-cc1b3553ddbb"
-					(reference "R97")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 146.05 46.99 0)
 		(unit 1)
@@ -4779,83 +4504,6 @@
 		)
 	)
 	(symbol
-		(lib_id "01-HPM-Peripheral:LED_GREEN")
-		(at 254 74.93 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid c5bfe542-d4e2-4226-b1ff-0e7f1f5eb3bc)
-		(property "Reference" "LED?"
-			(at 246.38 73.66 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Value" "LED_GREEN"
-			(at 260.35 73.66 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" "lcsc:LED0603-RD"
-			(at 254 78.74 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "LCSC" "C84264"
-			(at 254 78.74 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 254 69.469 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "NCD0603C1"
-			(at 252.73 83.82 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" "国星光电"
-			(at 252.73 81.28 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 251.46 74.93 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 8ea573ee-4396-4be8-a49b-0dadf10a64c0)
-		)
-		(pin "2"
-			(uuid 4897a699-db43-4974-bd62-41818acb6a9f)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/ede36aad-ac34-4d4f-8b81-cc1b3553ddbb"
-					(reference "LED23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 226.06 36.83 0)
 		(unit 1)
@@ -5041,83 +4689,6 @@
 			(project "hahub"
 				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/ede36aad-ac34-4d4f-8b81-cc1b3553ddbb"
 					(reference "#PWR0114")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "02_HPM_Resistor:1K_0402")
-		(at 236.22 67.31 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid e3b82080-9937-4cab-9128-c537f3efe0a0)
-		(property "Reference" "R?"
-			(at 231.14 66.04 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Value" "1K"
-			(at 240.03 66.04 0)
-			(effects
-				(font (size 1.27 1.27))
-			)
-		)
-		(property "Footprint" "lcsc:R0402"
-			(at 236.22 69.85 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 236.22 69.85 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" ""
-			(at 236.22 67.31 90)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Model" "0402WGF1001TCE"
-			(at 236.22 74.93 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Company" "UNI-ROYAL(厚声)"
-			(at 236.22 72.39 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "ASSY_OPT" ""
-			(at 236.22 67.31 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(pin "1"
-			(uuid 941c2bc7-ed08-4137-88f4-a22c3fc3c5a2)
-		)
-		(pin "2"
-			(uuid cf3ff465-7517-4f6b-9b76-9fb5b189bad6)
-		)
-		(instances
-			(project "hahub"
-				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00/ede36aad-ac34-4d4f-8b81-cc1b3553ddbb"
-					(reference "R96")
 					(unit 1)
 				)
 			)
