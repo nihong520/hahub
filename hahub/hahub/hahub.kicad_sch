@@ -225,7 +225,7 @@
 		)
 		(uuid 0b35bc9f-4116-459f-bea1-5e3637eeec85)
 	)
-	(text "USB-OTG\nTYPE C\n"
+	(text "USB TYPE-C\n(device)\n"
 		(at 38.1 85.09 0)
 		(effects
 			(font

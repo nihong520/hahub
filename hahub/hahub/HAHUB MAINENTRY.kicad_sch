@@ -4400,7 +4400,7 @@
 		)
 		(uuid 8e1efc4d-9c30-4fb5-adc3-91c098371975)
 	)
-	(text "基于 HPM6E00FULLPORTRevB 修改:\n1. MCU 换为 HPM6E8YIGN1 (BGA196, 片内 4MB Flash; 片内以太网 PHY 不用)\n2. 保留 8路 CAN-FD (TJA1042T/3), USB2.0 OTG (TYPE-C)\n3. TSN 交换机 2 端口: P1/P3 = TJA1103A 100BASE-T1 (16-TSN-T1)\n4. 删除 RASPBERRY-PI, TFTLCD, 3路 ETHERCAT, YT8531, 外部 Flash,\n   RTC 晶振, WAKEUP 键, 1.8V IO LDO, VANA LDO, VBAT 超级电容\n5. 删除 CH340 USB转串口和 4个用户按键,\n   UART0 (PA00/PA01) 引出到排针 J18 调试"
+	(text "基于 HPM6E00FULLPORTRevB 修改:\n1. MCU 换为 HPM6E8YIGN1 (BGA196, 片内 4MB Flash; 片内以太网 PHY 不用)\n2. 保留 8路 CAN-FD (TJA1042T/3), USB2.0 设备口 (TYPE-C, 支持 USB0 ISP)\n3. TSN 交换机 2 端口: P1/P3 = TJA1103A 100BASE-T1 (16-TSN-T1)\n4. 删除 RASPBERRY-PI, TFTLCD, 3路 ETHERCAT, YT8531, 外部 Flash,\n   RTC 晶振, WAKEUP 键, 1.8V IO LDO, VANA LDO, VBAT 超级电容\n5. 删除 CH340 USB转串口和 4个用户按键,\n   UART0 (PA00/PA01) 引出到排针 J18 调试"
 		(at 259.08 25.4 0)
 		(effects
 			(font

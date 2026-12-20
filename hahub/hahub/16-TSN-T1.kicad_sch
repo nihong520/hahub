@@ -9769,12 +9769,12 @@
 		(uuid dd6081b9-d393-4f76-90f8-7ce258d45a91)
 	)
 	(wire
-		(pts (xy 330.2 109.22) (xy 330.2 111.76))
+		(pts (xy 330.2 109.22) (xy 330.2 114.3))
 		(stroke (width 0) (type default))
 		(uuid 3fe8e06a-5e72-483f-9ade-618287276ff0)
 	)
 	(wire
-		(pts (xy 330.2 111.76) (xy 340.36 111.76))
+		(pts (xy 330.2 114.3) (xy 340.36 114.3))
 		(stroke (width 0) (type default))
 		(uuid 9e893f72-95eb-461b-903f-9ad15e0e4c79)
 	)
@@ -9795,12 +9795,12 @@
 		(uuid ee3248e1-924e-4041-9a3e-95881154c040)
 	)
 	(wire
-		(pts (xy 332.74 121.92) (xy 332.74 114.3))
+		(pts (xy 332.74 121.92) (xy 332.74 111.76))
 		(stroke (width 0) (type default))
 		(uuid b99dbaa1-5e83-4854-b1e3-78821f5d03f0)
 	)
 	(wire
-		(pts (xy 332.74 114.3) (xy 340.36 114.3))
+		(pts (xy 332.74 111.76) (xy 340.36 111.76))
 		(stroke (width 0) (type default))
 		(uuid 14d844a5-0ea5-4dd4-9176-8fd04cd2d700)
 	)
@@ -10120,7 +10120,7 @@
 			)
 		)
 	)
-	(text "J: 1 = T1+ (P), 2 = T1- (N)\n双绞线, 15m 以内"
+	(text "J: 1 = T1- (N), 2 = T1+ (P)\n双绞线, 15m 以内"
 		(at 340.36 125.73 0)
 		(effects
 			(font (size 1.27 1.27))
