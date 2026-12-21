@@ -1,0 +1,6 @@
+(version 1)
+# 0.8 mm BGA escape: JLC 6-layer minimum spacing (3.5 mil) inside the U2 courtyard
+(rule "U2_BGA_escape"
+	(condition "A.intersectsCourtyard('U2') || B.intersectsCourtyard('U2')")
+	(constraint clearance (min 0.09mm)))
+
