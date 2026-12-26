@@ -628,338 +628,212 @@
 				)
 			)
 		)
-		(symbol "lcsc:1786905"
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "CN"
-				(id 0)
-				(at 0 15.24 0)
-				(effects
-					(font (size 1.27 1.27))
-				)
-			)
-			(property "Value" "1786905"
-				(id 1)
-				(at 0 -15.24 0)
-				(effects
-					(font (size 1.27 1.27))
-				)
-			)
-			(property "Footprint" "lcsc:CONN-TH_18P-P3.50_1786905"
-				(id 2)
-				(at 0 -17.78 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "LCSC" "C6043132"
-				(id 2)
-				(at 0 -17.78 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C6043132.pdf"
-				(id 3)
-				(at 0 -20.32 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "Manufacturer" "Phoenix Contact(菲尼克斯)"
-				(id 4)
-				(at 0 -22.86 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "MPN" "1786905"
-				(id 5)
-				(at 0 -25.40 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(property "LCSC Part" "C6043132"
-				(id 6)
-				(at 0 -27.94 0)
-				(effects
-					(font (size 1.27 1.27))
-					hide
-				)
-			)
-			(symbol "1786905_0_1"
-				(rectangle
-					(start -5.08 12.70)
-					(end 5.08 -12.70)
-					(stroke (width 0) (type default))
-					(fill (type background))
-				)
-				(circle
-					(center -3.81 11.43)
-					(radius 0.38)
-					(stroke (width 0) (type default))
-					(fill (type none))
-				)
-				(pin unspecified line
-					(at -7.62 10.16 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "1"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 -10.16 180)
-					(length 2.54)
-					(name "18"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "18"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at -7.62 7.62 0)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "3"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 -7.62 180)
-					(length 2.54)
-					(name "16"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "16"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at -7.62 5.08 0)
-					(length 2.54)
-					(name "5"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "5"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 -5.08 180)
-					(length 2.54)
-					(name "14"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "14"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "7"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "7"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name "12"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "12"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at -7.62 -0.00 0)
-					(length 2.54)
-					(name "9"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "9"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 -0.00 180)
-					(length 2.54)
-					(name "10"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "10"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "11"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "11"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name "8"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "8"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at -7.62 -5.08 0)
-					(length 2.54)
-					(name "13"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "13"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 5.08 180)
-					(length 2.54)
-					(name "6"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "6"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at -7.62 -7.62 0)
-					(length 2.54)
-					(name "15"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "15"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 7.62 180)
-					(length 2.54)
-					(name "4"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "4"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at -7.62 -10.16 0)
-					(length 2.54)
-					(name "17"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "17"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 10.16 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-					(number "2"
-						(effects
-							(font (size 1.27 1.27))
-						)
-					)
-				)
-			)
-		)
+		(symbol "lcsc:XDFH-0259-2*11P"
+    (in_bom yes)
+    (on_board yes)
+    (property
+      "Reference"
+      "U"
+      (id 0)
+      (at 0 17.78 0)
+      (effects (font (size 1.27 1.27) ) )
+    )
+    (property
+      "Value"
+      "XDFH-0259-2*11P"
+      (id 1)
+      (at 0 -17.78 0)
+      (effects (font (size 1.27 1.27) ) )
+    )
+    (property
+      "Footprint"
+      "lcsc:CONN-TH_22P-P2.54_LX_XDFH-0259-2X11P"
+      (id 2)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    )
+    (property
+      "Datasheet"
+      "https://www.lcsc.com/datasheet/C19193825.pdf"
+      (id 3)
+      (at 0 -22.86 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    )
+    (property
+      "Manufacturer"
+      "LX(连欣科技)"
+      (id 4)
+      (at 0 -25.40 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    )
+    (property
+      "MPN"
+      "XDFH-0259-2*11P"
+      (id 5)
+      (at 0 -27.94 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    )
+    (property
+      "LCSC Part"
+      "C19193825"
+      (id 6)
+      (at 0 -30.48 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    )
+    (property
+      "ki_keywords"
+      "IDC Connectors"
+      (id 8)
+      (at 0 -33.02 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    )
+    (symbol "XDFH-0259-2*11P_0_1"
+      (rectangle
+        (start -5.08 15.24)
+        (end 5.08 -15.24)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (circle
+        (center -3.81 13.97)
+        (radius 0.38)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin unspecified line
+        (at -7.62 12.70 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at 7.62 -12.70 180)
+        (length 2.54)
+        (name "22" (effects (font (size 1.27 1.27))))
+        (number "22" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at -7.62 10.16 0)
+        (length 2.54)
+        (name "3" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at 7.62 -10.16 180)
+        (length 2.54)
+        (name "20" (effects (font (size 1.27 1.27))))
+        (number "20" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at -7.62 7.62 0)
+        (length 2.54)
+        (name "5" (effects (font (size 1.27 1.27))))
+        (number "5" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at 7.62 -7.62 180)
+        (length 2.54)
+        (name "18" (effects (font (size 1.27 1.27))))
+        (number "18" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at -7.62 5.08 0)
+        (length 2.54)
+        (name "7" (effects (font (size 1.27 1.27))))
+        (number "7" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at 7.62 -5.08 180)
+        (length 2.54)
+        (name "16" (effects (font (size 1.27 1.27))))
+        (number "16" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at -7.62 2.54 0)
+        (length 2.54)
+        (name "9" (effects (font (size 1.27 1.27))))
+        (number "9" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at 7.62 -2.54 180)
+        (length 2.54)
+        (name "14" (effects (font (size 1.27 1.27))))
+        (number "14" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at -7.62 -0.00 0)
+        (length 2.54)
+        (name "11" (effects (font (size 1.27 1.27))))
+        (number "11" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at 7.62 -0.00 180)
+        (length 2.54)
+        (name "12" (effects (font (size 1.27 1.27))))
+        (number "12" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at -7.62 -2.54 0)
+        (length 2.54)
+        (name "13" (effects (font (size 1.27 1.27))))
+        (number "13" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at 7.62 2.54 180)
+        (length 2.54)
+        (name "10" (effects (font (size 1.27 1.27))))
+        (number "10" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at -7.62 -5.08 0)
+        (length 2.54)
+        (name "15" (effects (font (size 1.27 1.27))))
+        (number "15" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at 7.62 5.08 180)
+        (length 2.54)
+        (name "8" (effects (font (size 1.27 1.27))))
+        (number "8" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at -7.62 -7.62 0)
+        (length 2.54)
+        (name "17" (effects (font (size 1.27 1.27))))
+        (number "17" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at 7.62 7.62 180)
+        (length 2.54)
+        (name "6" (effects (font (size 1.27 1.27))))
+        (number "6" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at -7.62 -10.16 0)
+        (length 2.54)
+        (name "19" (effects (font (size 1.27 1.27))))
+        (number "19" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at 7.62 10.16 180)
+        (length 2.54)
+        (name "4" (effects (font (size 1.27 1.27))))
+        (number "4" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at -7.62 -12.70 0)
+        (length 2.54)
+        (name "21" (effects (font (size 1.27 1.27))))
+        (number "21" (effects (font (size 1.27 1.27))))
+      )
+      (pin unspecified line
+        (at 7.62 12.70 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    )
+  )
 	)
 	(wire
 		(pts (xy 238.76 66.04) (xy 245.11 66.04))
@@ -2638,7 +2512,23 @@
 			)
 			(uuid c1dd59a2-4c79-49aa-8390-2ab661844c6e)
 		)
-		(instances
+				(pin "T1_MDI_P" bidirectional
+			(at 279.4 205.74 270)
+			(effects
+				(font (size 1.27 1.27))
+				(justify right)
+			)
+			(uuid c3d12b2e-68a2-450e-b306-fe4378a0bbda)
+		)
+		(pin "T1_MDI_N" bidirectional
+			(at 292.1 205.74 270)
+			(effects
+				(font (size 1.27 1.27))
+				(justify right)
+			)
+			(uuid c4097e0e-cda5-4b02-b595-b4d9323caff3)
+		)
+(instances
 			(project "hahub"
 				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00"
 					(page "21")
@@ -3109,7 +2999,23 @@
 			)
 			(uuid 8283e200-196a-46f8-bf63-ff1517571bad)
 		)
-		(instances
+				(pin "T1_MDI_P" bidirectional
+			(at 279.4 240.03 270)
+			(effects
+				(font (size 1.27 1.27))
+				(justify right)
+			)
+			(uuid 8dbe1f51-4851-41eb-9c8c-f4448fee05a3)
+		)
+		(pin "T1_MDI_N" bidirectional
+			(at 292.1 240.03 270)
+			(effects
+				(font (size 1.27 1.27))
+				(justify right)
+			)
+			(uuid 7243825c-f7fc-4713-8c70-b605be6f2f05)
+		)
+(instances
 			(project "hahub"
 				(path "/ea1d4c71-eccf-4fca-b40b-02a19c47a45f/f1049d94-3709-48ef-97b5-91120e738f00"
 					(page "22")
@@ -3554,7 +3460,7 @@
 		(uuid "ba2befdc-67b8-47d6-b781-14fa4eddfaae")
 	)
 	(symbol
-		(lib_id "lcsc:1786905")
+		(lib_id "lcsc:XDFH-0259-2*11P")
 		(at 304.8 81.28 0)
 		(unit 1)
 		(in_bom yes)
@@ -3562,120 +3468,103 @@
 		(dnp no)
 		(uuid ffa0de80-67d2-5c84-940a-4a5fc481650f)
 		(property "Reference" "J5"
-			(at 304.8 67.31 0)
-			(at 0 15.24 0)
+			(at 304.8 64.77 0)
 			(effects
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Value" "1786905"
-			(at 304.8 95.25 0)
-			(at 0 -15.24 0)
+		(property "Value" "XDFH-0259-2*11P"
+			(at 304.8 97.79 0)
 			(effects
 				(font (size 1.27 1.27))
 			)
 		)
-		(property "Footprint" "lcsc:CONN-TH_18P-P3.50_1786905"
-			(id 2)
-			(at 304.8 99.06 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "LCSC" "C6043132"
-			(id 2)
-			(at 304.8 99.06 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C6043132.pdf"
-			(id 3)
+		(property "Footprint" "lcsc:CONN-TH_22P-P2.54_LX_XDFH-0259-2X11P"
 			(at 304.8 101.6 0)
 			(effects
 				(font (size 1.27 1.27))
 				hide
 			)
 		)
-		(property "Manufacturer" "Phoenix Contact(菲尼克斯)"
-			(id 4)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19193825.pdf"
 			(at 304.8 104.14 0)
 			(effects
 				(font (size 1.27 1.27))
 				hide
 			)
 		)
-		(property "MPN" "1786905"
-			(id 5)
+		(property "LCSC" "C19193825"
 			(at 304.8 106.68 0)
 			(effects
 				(font (size 1.27 1.27))
 				hide
 			)
 		)
-		(property "LCSC Part" "C6043132"
-			(id 6)
-			(at 304.8 109.22 0)
-			(effects
-				(font (size 1.27 1.27))
-				hide
-			)
-		)
 		(pin "1"
-			(uuid 2ea32044-fed3-49f0-8e6b-7ab7a4b246fd)
-		)
-		(pin "18"
-			(uuid fad3e863-3830-4ea9-8955-02d0dc38e737)
-		)
-		(pin "3"
-			(uuid 9e7c2c98-890a-411d-b3a8-c04535b8558d)
-		)
-		(pin "16"
-			(uuid 28ddadec-3a1d-42b6-b41a-b259fc2d90b4)
-		)
-		(pin "5"
-			(uuid 08672814-8f5e-434e-afdc-8bce48b840a1)
-		)
-		(pin "14"
-			(uuid a76cce89-7ffa-42a5-b16b-66f13ddd93bb)
-		)
-		(pin "7"
-			(uuid 1790049f-10a3-40a3-b273-5f2847b8c31e)
-		)
-		(pin "12"
-			(uuid 85602bdf-0ffa-480c-8cc6-be9eb56da987)
-		)
-		(pin "9"
-			(uuid 73f2bfe0-bed3-41f0-8ebf-213443824bfc)
-		)
-		(pin "10"
-			(uuid 319aa9c0-2e93-4746-a6f8-a504d35e4ca8)
-		)
-		(pin "11"
-			(uuid 4116face-9ac7-49de-9603-34402c3cc6c8)
-		)
-		(pin "8"
-			(uuid eb10e19b-03ed-4a23-8f86-0f6d4cb0da99)
-		)
-		(pin "13"
-			(uuid f2c6bffe-5bbe-494e-a2bf-dab318b0e40c)
-		)
-		(pin "6"
-			(uuid 346fdba9-a55d-4c9a-a3c7-f872c909a656)
-		)
-		(pin "15"
-			(uuid 2e3cbaf5-9c22-44bf-abff-0e914e68fe46)
-		)
-		(pin "4"
-			(uuid 5740bf81-c922-45a3-b3ff-34bc87012285)
-		)
-		(pin "17"
-			(uuid 42dee483-4f54-4e44-93ba-66a545aa68b7)
+			(uuid d04f2206-6888-4ce0-9480-52f0e2c3a1f1)
 		)
 		(pin "2"
-			(uuid f9ecfddf-4036-4277-ad7e-8fbac35487d8)
+			(uuid cbd72008-1e89-4c78-850a-71ba856129d1)
+		)
+		(pin "3"
+			(uuid 796470f7-8e49-46f1-8d95-693e866dcbb2)
+		)
+		(pin "4"
+			(uuid 24439b1a-ea88-438c-a8ff-f8a5ad58502a)
+		)
+		(pin "5"
+			(uuid 01cca3ec-e964-4b53-afe0-29e2ed9baa56)
+		)
+		(pin "6"
+			(uuid 56278238-5420-4813-9415-78f0b8058f6f)
+		)
+		(pin "7"
+			(uuid 5998667d-6b2d-4935-a58d-0f4f62109f81)
+		)
+		(pin "8"
+			(uuid 0e661afc-a638-45ed-861c-6d96cd04f049)
+		)
+		(pin "9"
+			(uuid 319ed0df-cef7-4a03-aa35-adb1d7d32316)
+		)
+		(pin "10"
+			(uuid 109c40ce-4bbb-435e-a2cd-ea76c7ad9a12)
+		)
+		(pin "11"
+			(uuid 50d71999-fd0f-4291-a3ec-366ad43684ab)
+		)
+		(pin "12"
+			(uuid 432638d6-d555-42ed-81a1-3e257c4f1078)
+		)
+		(pin "13"
+			(uuid 2a3e633b-98f3-4ef1-a90a-ae258c12dac2)
+		)
+		(pin "14"
+			(uuid 125d3e34-7c59-4bbd-a6fa-893a70fb3143)
+		)
+		(pin "15"
+			(uuid fbdfc4fc-31a2-4e48-8edf-f9030a2d7fa8)
+		)
+		(pin "16"
+			(uuid 15be301b-701a-4a11-8cde-b8ea9ae944e2)
+		)
+		(pin "17"
+			(uuid cdeafe7f-40db-4ac9-aca7-c4e7e420ac2a)
+		)
+		(pin "18"
+			(uuid c16b305e-5a2b-4425-8f6b-967ed737f7d9)
+		)
+		(pin "19"
+			(uuid c4599aa5-8868-4659-b23a-49700b669802)
+		)
+		(pin "20"
+			(uuid 2cf35dc2-f7cd-4fef-a17b-2981e5f09fe6)
+		)
+		(pin "21"
+			(uuid 51cff90c-4497-4f8f-a73b-690db5a34396)
+		)
+		(pin "22"
+			(uuid 9558372b-b3a8-488b-8d22-33d7537985c5)
 		)
 		(instances
 			(project "hahub"
@@ -3686,10 +3575,12 @@
 			)
 		)
 	)
+	
+	
 	(wire
 		(pts (xy 297.18 71.12) (xy 294.64 71.12))
 		(stroke (width 0) (type default))
-		(uuid 286e1128-b2eb-40d9-9614-16404fb9e232)
+		(uuid 61ff3547-5b1d-4a81-b8dc-9bfb5fb0ed27)
 	)
 	(label "CAN0_H"
 		(at 294.64 71.12 180)
@@ -3697,12 +3588,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 7aa534b0-3cd2-44a7-9c9c-bcd132d95b45)
+		(uuid 5a01e7d6-171f-45ec-a5ad-4d7970ed3f93)
 	)
 	(wire
 		(pts (xy 312.42 71.12) (xy 314.96 71.12))
 		(stroke (width 0) (type default))
-		(uuid fa2038b7-a7ce-4093-9d73-8a79b55a6817)
+		(uuid 73b481a6-8c8d-4da8-b812-40b4e8d9ab78)
 	)
 	(label "CAN0_L"
 		(at 314.96 71.12 0)
@@ -3710,142 +3601,124 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 1b7beee6-a364-427d-9ba9-edd746e9268d)
+		(uuid ac58045c-1b86-4da0-8b94-eca7acb17c7f)
 	)
 	(wire
 		(pts (xy 297.18 73.66) (xy 294.64 73.66))
 		(stroke (width 0) (type default))
-		(uuid 462d9ac4-85ef-4f2f-9b94-c4d58c7cdb5a)
+		(uuid febb3d9d-1fbb-4d46-bc9e-904ea58d708c)
 	)
-	(label "CAN1_H"
+	(label "CAN4_H"
 		(at 294.64 73.66 180)
 		(effects
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid ac43e583-064f-4e1c-82de-bbf4f15d4256)
+		(uuid 67b88b4c-c9ef-42e1-bff4-e6ed187d102b)
 	)
 	(wire
 		(pts (xy 312.42 73.66) (xy 314.96 73.66))
 		(stroke (width 0) (type default))
-		(uuid c7fafa61-a16c-444a-99f9-0c7742518e67)
+		(uuid 49bde75b-695c-4ff6-b946-415878eb4fba)
 	)
-	(label "CAN1_L"
+	(label "CAN4_L"
 		(at 314.96 73.66 0)
 		(effects
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid e44fdc63-d7ea-4ac5-884a-83f9a0a536b6)
+		(uuid 0ffbf9b1-44ba-493a-a198-664f083fa236)
 	)
 	(wire
 		(pts (xy 297.18 76.2) (xy 294.64 76.2))
 		(stroke (width 0) (type default))
-		(uuid dc9c5d15-14cf-4124-be5e-8b3270911529)
+		(uuid 068ed0b9-d2f8-4d2f-a56e-5073ed811146)
 	)
-	(label "CAN2_H"
+	(label "CAN1_H"
 		(at 294.64 76.2 180)
 		(effects
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 15ba223f-fe85-4520-bbe2-94fa8c26d9e3)
+		(uuid 259a55de-9f29-47b7-bb30-2d4fb86b9cd8)
 	)
 	(wire
 		(pts (xy 312.42 76.2) (xy 314.96 76.2))
 		(stroke (width 0) (type default))
-		(uuid 60e53619-89ae-4177-88c6-1406b2cf4ebe)
+		(uuid 573e4aa1-7107-4981-a8cf-98051d8c8a53)
 	)
-	(label "CAN2_L"
+	(label "CAN1_L"
 		(at 314.96 76.2 0)
 		(effects
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 90d44eca-b54b-4d7e-bb4e-cff11a8c8490)
+		(uuid 6c707d9f-a1e5-4579-87b0-67ff2f514c2c)
 	)
-	(wire
-		(pts (xy 297.18 78.74) (xy 294.64 78.74))
-		(stroke (width 0) (type default))
-		(uuid 7c164657-480e-4677-b483-f94eff7a7fd7)
+	(no_connect
+		(at 297.18 78.74)
+		(uuid 754caa34-5632-4e88-9904-92e2a6250abe)
 	)
-	(label "CAN3_H"
-		(at 294.64 78.74 180)
-		(effects
-			(font (size 1.27 1.27))
-			(justify right bottom)
-		)
-		(uuid eb992bbd-e591-4cde-a992-13b303eb3b23)
-	)
-	(wire
-		(pts (xy 312.42 78.74) (xy 314.96 78.74))
-		(stroke (width 0) (type default))
-		(uuid 28c66856-c5a6-4735-853a-886d126c0c1f)
-	)
-	(label "CAN3_L"
-		(at 314.96 78.74 0)
-		(effects
-			(font (size 1.27 1.27))
-			(justify left bottom)
-		)
-		(uuid 9a998ddc-d040-4168-9728-48ef179c46ea)
+	(no_connect
+		(at 312.42 78.74)
+		(uuid 4295ade4-02f0-4584-bd00-e65670ebaaac)
 	)
 	(wire
 		(pts (xy 297.18 81.28) (xy 294.64 81.28))
 		(stroke (width 0) (type default))
-		(uuid bd4bdfd0-f208-4ecc-bd7c-ee5610625e90)
+		(uuid 593384fd-403b-43b9-9ff6-e69f01df97fd)
 	)
-	(label "CAN4_H"
+	(label "CAN5_H"
 		(at 294.64 81.28 180)
 		(effects
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 6eddaf1c-84eb-48c0-b68e-1d66e99bfc85)
+		(uuid 8c061ecf-7e58-475d-9cdd-a4786d88e77c)
 	)
 	(wire
 		(pts (xy 312.42 81.28) (xy 314.96 81.28))
 		(stroke (width 0) (type default))
-		(uuid 557a5cef-8bd0-4c1f-be4a-748535958891)
+		(uuid 13cee05b-18e1-4d4a-91ae-b9b5f42151e2)
 	)
-	(label "CAN4_L"
+	(label "CAN5_L"
 		(at 314.96 81.28 0)
 		(effects
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid fe32ffdf-ca14-47ed-a4c6-8c2bfe4f51a6)
+		(uuid ece79f39-ad36-4644-9002-3bde81b33c79)
 	)
 	(wire
 		(pts (xy 297.18 83.82) (xy 294.64 83.82))
 		(stroke (width 0) (type default))
-		(uuid 42337eab-ed20-4899-9237-b288f195b126)
+		(uuid 160efbda-fe8c-46c4-a2b3-bedc4765b4ed)
 	)
-	(label "CAN5_H"
+	(label "CAN2_H"
 		(at 294.64 83.82 180)
 		(effects
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 960975bf-35a5-46e9-88b6-83ce5ae04567)
+		(uuid 7c4a6bbd-0011-4bab-b117-e183f428886d)
 	)
 	(wire
 		(pts (xy 312.42 83.82) (xy 314.96 83.82))
 		(stroke (width 0) (type default))
-		(uuid abfafc23-23ab-4b9a-be32-1a564e083087)
+		(uuid 77a709e9-f4d3-42f7-8ca9-94aa3424713a)
 	)
-	(label "CAN5_L"
+	(label "CAN2_L"
 		(at 314.96 83.82 0)
 		(effects
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid c6c81d02-f763-4837-b5a5-aeb6fe509926)
+		(uuid 4ae8debf-fb2f-4d49-b222-9309c9fccba9)
 	)
 	(wire
 		(pts (xy 297.18 86.36) (xy 294.64 86.36))
 		(stroke (width 0) (type default))
-		(uuid 74a88dcb-c4ff-4157-bd70-b5f805e59409)
+		(uuid 86880334-3940-4d06-bbb3-ef7a4a60c446)
 	)
 	(label "CAN6_H"
 		(at 294.64 86.36 180)
@@ -3853,12 +3726,12 @@
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid 935b0ab7-71b6-4248-a311-fda2905b74eb)
+		(uuid 8fee34b8-80e0-4b39-8aaa-72956f700530)
 	)
 	(wire
 		(pts (xy 312.42 86.36) (xy 314.96 86.36))
 		(stroke (width 0) (type default))
-		(uuid 7f88e712-8514-48f8-aac6-801185357396)
+		(uuid b7d5d6ed-9649-42ee-8e6b-8df402f2fa25)
 	)
 	(label "CAN6_L"
 		(at 314.96 86.36 0)
@@ -3866,48 +3739,172 @@
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid ddb234a7-3d71-4bb4-9ce8-bbac84950a8d)
+		(uuid 823b7e30-8d27-4ec1-b292-61055f737641)
 	)
 	(wire
 		(pts (xy 297.18 88.9) (xy 294.64 88.9))
 		(stroke (width 0) (type default))
-		(uuid 446b4db9-b78d-4d53-b3c0-5db7fb514f8e)
+		(uuid 9dd7af20-0c85-4dd2-a767-8c5197611003)
 	)
-	(label "CAN7_H"
+	(label "CAN3_H"
 		(at 294.64 88.9 180)
 		(effects
 			(font (size 1.27 1.27))
 			(justify right bottom)
 		)
-		(uuid f748b09e-f46e-4536-a8f9-cf1637dc7013)
+		(uuid 27693869-b88b-4491-982c-d49ca04863ab)
 	)
 	(wire
 		(pts (xy 312.42 88.9) (xy 314.96 88.9))
 		(stroke (width 0) (type default))
-		(uuid 0ae350ab-7ad2-4139-a470-b5aa7d624d3a)
+		(uuid ce7d6ef0-1257-4034-a8ea-65106c2ee1fa)
 	)
-	(label "CAN7_L"
+	(label "CAN3_L"
 		(at 314.96 88.9 0)
 		(effects
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 1656d79d-73e0-4069-bd83-a8e5be11fd2b)
+		(uuid e4b1f37f-28ee-4dd2-9297-1b965371c0aa)
 	)
-	(no_connect
-		(at 297.18 91.44)
-		(uuid a0e0cce0-5c04-4f68-956e-83d2eec81b51)
+	
+	
+	(wire
+		(pts (xy 297.18 93.98) (xy 294.64 93.98))
+		(stroke (width 0) (type default))
+		(uuid 9877fe8f-3e3b-4790-979c-7eaad141b28c)
 	)
-	(no_connect
-		(at 312.42 91.44)
-		(uuid b570d654-43d8-4f42-bc40-b6277f881e51)
+	(label "CAN7_H"
+		(at 294.64 93.98 180)
+		(effects
+			(font (size 1.27 1.27))
+			(justify right bottom)
+		)
+		(uuid 2317d668-ce6e-48a4-9e2c-665464fbce39)
 	)
-	(text "CAN 总线插座 2x9P 3.5mm (Phoenix 1786905)\n第k列: 奇数脚=CANk_H, 偶数脚=CANk_L; 17/18 预留不接"
-		(at 285.75 99.06 0)
+	(wire
+		(pts (xy 312.42 93.98) (xy 314.96 93.98))
+		(stroke (width 0) (type default))
+		(uuid 7dd26668-3880-4eec-a1e3-b019bb65f828)
+	)
+	(label "CAN7_L"
+		(at 314.96 93.98 0)
 		(effects
 			(font (size 1.27 1.27))
 			(justify left bottom)
 		)
-		(uuid 18cf07f7-ec5a-4b19-b95e-e2b2ccf2b84a)
+		(uuid f231079a-eae3-4ea6-9168-8536ac61aa54)
+	)
+	(wire
+		(pts (xy 297.18 68.58) (xy 294.64 68.58))
+		(stroke (width 0) (type default))
+		(uuid 88c2a09d-3077-46e4-bf76-b1c6a46897d0)
+	)
+	(label "P3_T1_MDI_P"
+		(at 294.64 68.58 180)
+		(effects
+			(font (size 1.27 1.27))
+			(justify right bottom)
+		)
+		(uuid 25140553-cfde-406f-afa2-2658baeeb249)
+	)
+	(wire
+		(pts (xy 312.42 68.58) (xy 314.96 68.58))
+		(stroke (width 0) (type default))
+		(uuid c23d888e-f173-4fd6-b158-3ee8400d3ace)
+	)
+	(label "P3_T1_MDI_N"
+		(at 314.96 68.58 0)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid 5dc526a6-cffb-4f1d-a6a4-0a416c6a4a9f)
+	)
+	(wire
+		(pts (xy 297.18 91.44) (xy 294.64 91.44))
+		(stroke (width 0) (type default))
+		(uuid 14d10968-b21a-4703-9586-f6b770e50561)
+	)
+	(label "P1_T1_MDI_P"
+		(at 294.64 91.44 180)
+		(effects
+			(font (size 1.27 1.27))
+			(justify right bottom)
+		)
+		(uuid 13631262-8f82-480a-b2f3-ed377b266865)
+	)
+	(wire
+		(pts (xy 312.42 91.44) (xy 314.96 91.44))
+		(stroke (width 0) (type default))
+		(uuid 4617ea50-a608-421b-93ba-d9228b528d18)
+	)
+	(label "P1_T1_MDI_N"
+		(at 314.96 91.44 0)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid 63b778f6-dd57-4986-bd63-338fa2f7d0f9)
+	)
+	(wire
+		(pts (xy 279.4 205.74) (xy 279.4 210.82))
+		(stroke (width 0) (type default))
+		(uuid 2bf835ee-fe21-4ad0-9b08-5f4608cf8bd2)
+	)
+	(label "P1_T1_MDI_P"
+		(at 279.4 210.82 270)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid a6087859-1a91-4184-9f3c-3b96b454d749)
+	)
+	(wire
+		(pts (xy 292.1 205.74) (xy 292.1 210.82))
+		(stroke (width 0) (type default))
+		(uuid e854ba2f-fb0d-487e-92ed-a5840344cfbc)
+	)
+	(label "P1_T1_MDI_N"
+		(at 292.1 210.82 270)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid f376e734-b526-48b0-a777-d8c2bcad2881)
+	)
+	(wire
+		(pts (xy 279.4 240.03) (xy 279.4 245.11))
+		(stroke (width 0) (type default))
+		(uuid 842b7d0b-c58c-48ac-bc4c-ce8b9a247d20)
+	)
+	(label "P3_T1_MDI_P"
+		(at 279.4 245.11 270)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid 7c9de808-5637-4a84-ac55-4d8f56ba875c)
+	)
+	(wire
+		(pts (xy 292.1 240.03) (xy 292.1 245.11))
+		(stroke (width 0) (type default))
+		(uuid af230711-d492-430b-8550-aff76d10de37)
+	)
+	(label "P3_T1_MDI_N"
+		(at 292.1 245.11 270)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid c23e6cb9-1fd7-4994-ba01-0420dbcbbc03)
+	)
+	(text "CAN 与 T1 共用插座 2x11P 2.54mm (C19193825)\n1/2=P3 T1 P/N, 3/4=CAN0, 5/6=CAN4, 7/8=CAN1, 9/10预留, 11/12=CAN5, 13/14=CAN2, 15/16=CAN6, 17/18=CAN3, 19/20=P1 T1 P/N, 21/22=CAN7。左列靠电路"
+		(at 285.75 101.6 0)
+		(effects
+			(font (size 1.27 1.27))
+			(justify left bottom)
+		)
+		(uuid dae8729d-e39a-4e2a-988c-10b9da730273)
 	)
 )

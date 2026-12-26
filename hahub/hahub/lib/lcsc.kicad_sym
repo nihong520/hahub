@@ -7854,4 +7854,210 @@
       )
     )
   )
+  (symbol "XDFH-0259-2*11P"
+      (in_bom yes)
+      (on_board yes)
+      (property
+        "Reference"
+        "U"
+        (id 0)
+        (at 0 17.78 0)
+        (effects (font (size 1.27 1.27) ) )
+      )
+      (property
+        "Value"
+        "XDFH-0259-2*11P"
+        (id 1)
+        (at 0 -17.78 0)
+        (effects (font (size 1.27 1.27) ) )
+      )
+      (property
+        "Footprint"
+        "lcsc:CONN-TH_22P-P2.54_LX_XDFH-0259-2X11P"
+        (id 2)
+        (at 0 -20.32 0)
+        (effects (font (size 1.27 1.27) ) hide)
+      )
+      (property
+        "Datasheet"
+        "https://www.lcsc.com/datasheet/C19193825.pdf"
+        (id 3)
+        (at 0 -22.86 0)
+        (effects (font (size 1.27 1.27) ) hide)
+      )
+      (property
+        "Manufacturer"
+        "LX(连欣科技)"
+        (id 4)
+        (at 0 -25.40 0)
+        (effects (font (size 1.27 1.27) ) hide)
+      )
+      (property
+        "MPN"
+        "XDFH-0259-2*11P"
+        (id 5)
+        (at 0 -27.94 0)
+        (effects (font (size 1.27 1.27) ) hide)
+      )
+      (property
+        "LCSC Part"
+        "C19193825"
+        (id 6)
+        (at 0 -30.48 0)
+        (effects (font (size 1.27 1.27) ) hide)
+      )
+      (property
+        "ki_keywords"
+        "IDC Connectors"
+        (id 8)
+        (at 0 -33.02 0)
+        (effects (font (size 1.27 1.27) ) hide)
+      )
+      (symbol "XDFH-0259-2*11P_0_1"
+        (rectangle
+          (start -5.08 15.24)
+          (end 5.08 -15.24)
+          (stroke (width 0) (type default))
+          (fill (type background))
+        )
+        (circle
+          (center -3.81 13.97)
+          (radius 0.38)
+          (stroke (width 0) (type default))
+          (fill (type none))
+        )
+        (pin unspecified line
+          (at -7.62 12.70 0)
+          (length 2.54)
+          (name "1" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at 7.62 -12.70 180)
+          (length 2.54)
+          (name "22" (effects (font (size 1.27 1.27))))
+          (number "22" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at -7.62 10.16 0)
+          (length 2.54)
+          (name "3" (effects (font (size 1.27 1.27))))
+          (number "3" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at 7.62 -10.16 180)
+          (length 2.54)
+          (name "20" (effects (font (size 1.27 1.27))))
+          (number "20" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at -7.62 7.62 0)
+          (length 2.54)
+          (name "5" (effects (font (size 1.27 1.27))))
+          (number "5" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at 7.62 -7.62 180)
+          (length 2.54)
+          (name "18" (effects (font (size 1.27 1.27))))
+          (number "18" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at -7.62 5.08 0)
+          (length 2.54)
+          (name "7" (effects (font (size 1.27 1.27))))
+          (number "7" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at 7.62 -5.08 180)
+          (length 2.54)
+          (name "16" (effects (font (size 1.27 1.27))))
+          (number "16" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at -7.62 2.54 0)
+          (length 2.54)
+          (name "9" (effects (font (size 1.27 1.27))))
+          (number "9" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at 7.62 -2.54 180)
+          (length 2.54)
+          (name "14" (effects (font (size 1.27 1.27))))
+          (number "14" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at -7.62 -0.00 0)
+          (length 2.54)
+          (name "11" (effects (font (size 1.27 1.27))))
+          (number "11" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at 7.62 -0.00 180)
+          (length 2.54)
+          (name "12" (effects (font (size 1.27 1.27))))
+          (number "12" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at -7.62 -2.54 0)
+          (length 2.54)
+          (name "13" (effects (font (size 1.27 1.27))))
+          (number "13" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at 7.62 2.54 180)
+          (length 2.54)
+          (name "10" (effects (font (size 1.27 1.27))))
+          (number "10" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at -7.62 -5.08 0)
+          (length 2.54)
+          (name "15" (effects (font (size 1.27 1.27))))
+          (number "15" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at 7.62 5.08 180)
+          (length 2.54)
+          (name "8" (effects (font (size 1.27 1.27))))
+          (number "8" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at -7.62 -7.62 0)
+          (length 2.54)
+          (name "17" (effects (font (size 1.27 1.27))))
+          (number "17" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at 7.62 7.62 180)
+          (length 2.54)
+          (name "6" (effects (font (size 1.27 1.27))))
+          (number "6" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at -7.62 -10.16 0)
+          (length 2.54)
+          (name "19" (effects (font (size 1.27 1.27))))
+          (number "19" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at 7.62 10.16 180)
+          (length 2.54)
+          (name "4" (effects (font (size 1.27 1.27))))
+          (number "4" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at -7.62 -12.70 0)
+          (length 2.54)
+          (name "21" (effects (font (size 1.27 1.27))))
+          (number "21" (effects (font (size 1.27 1.27))))
+        )
+        (pin unspecified line
+          (at 7.62 12.70 180)
+          (length 2.54)
+          (name "2" (effects (font (size 1.27 1.27))))
+          (number "2" (effects (font (size 1.27 1.27))))
+        )
+      )
+    )
 )
