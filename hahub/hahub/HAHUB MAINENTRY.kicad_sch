@@ -3774,7 +3774,7 @@
 		(stroke (width 0) (type default))
 		(uuid 9877fe8f-3e3b-4790-979c-7eaad141b28c)
 	)
-	(label "CAN7_H"
+	(label "P1_T1_MDI_P"
 		(at 294.64 93.98 180)
 		(effects
 			(font (size 1.27 1.27))
@@ -3787,7 +3787,7 @@
 		(stroke (width 0) (type default))
 		(uuid 7dd26668-3880-4eec-a1e3-b019bb65f828)
 	)
-	(label "CAN7_L"
+	(label "P1_T1_MDI_N"
 		(at 314.96 93.98 0)
 		(effects
 			(font (size 1.27 1.27))
@@ -3826,7 +3826,7 @@
 		(stroke (width 0) (type default))
 		(uuid 14d10968-b21a-4703-9586-f6b770e50561)
 	)
-	(label "P1_T1_MDI_P"
+	(label "CAN7_H"
 		(at 294.64 91.44 180)
 		(effects
 			(font (size 1.27 1.27))
@@ -3839,7 +3839,7 @@
 		(stroke (width 0) (type default))
 		(uuid 4617ea50-a608-421b-93ba-d9228b528d18)
 	)
-	(label "P1_T1_MDI_N"
+	(label "CAN7_L"
 		(at 314.96 91.44 0)
 		(effects
 			(font (size 1.27 1.27))
@@ -3899,7 +3899,7 @@
 		)
 		(uuid c23e6cb9-1fd7-4994-ba01-0420dbcbbc03)
 	)
-	(text "CAN 与 T1 共用插座 2x11P 2.54mm (C19193825)\n1/2=P3 T1 P/N, 3/4=CAN0, 5/6=CAN4, 7/8=CAN1, 9/10预留, 11/12=CAN5, 13/14=CAN2, 15/16=CAN6, 17/18=CAN3, 19/20=P1 T1 P/N, 21/22=CAN7。左列靠电路"
+	(text "CAN 与 T1 共用插座 2x11P 2.54mm (C19193825)\n1/2=P3 T1 P/N, 3/4=CAN0, 5/6=CAN4, 7/8=CAN1, 9/10预留, 11/12=CAN5, 13/14=CAN2, 15/16=CAN6, 17/18=CAN3, 19/20=CAN7, 21/22=P1 T1 P/N。左列靠电路"
 		(at 285.75 101.6 0)
 		(effects
 			(font (size 1.27 1.27))
