@@ -637,7 +637,10 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
+    "net_colors": {
+      "GNDA": "rgb(102, 70, 255)",
+      "VDD_SOC": "rgb(255, 93, 124)"
+    },
     "netclass_assignments": {},
     "netclass_patterns": [
       {
