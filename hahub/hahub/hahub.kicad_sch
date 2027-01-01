@@ -259,7 +259,7 @@
 		)
 		(uuid 19acb71e-3406-4b9a-a040-c791d57ba2c7)
 	)
-	(text "TSN-P1/P3\n100BASE-T1\nTJA1103A"
+	(text "以太网\n已删除"
 		(at 113.03 132.08 0)
 		(effects
 			(font
@@ -298,7 +298,7 @@
 		)
 		(uuid 35c2d829-f7a3-485d-a981-e23448976782)
 	)
-	(text "基于 HPM6E00FULLPORTRevB:\n1、MCU 换 HPM6E8YIGN1\n   (BGA196, 片内4MB Flash)\n\n2、删除 RASPBERRY-PI,\n   TFTLCD, 3路 ETHERCAT\n\n3、删除 CH340 和 4个按键,\n   UART0 引出到排针 J18\n\n4、TSN-P1/P3: TJA1103A\n   (不用片内PHY/TX口)\n\n5、精简: 外部Flash/RTC/\n   1V8 LDO/VANA LDO/VBAT"
+	(text "基于 HPM6E00FULLPORTRevB:\n1、MCU 换 HPM6E8YIGN1\n   (BGA196, 片内4MB Flash)\n\n2、删除 RASPBERRY-PI,\n   TFTLCD, 3路 ETHERCAT\n\n3、删除 CH340 和 4个按键,\n   UART0 引出到排针 J18\n\n4、删除以太网 / T1-PHY\n\n5、精简: 外部Flash/RTC/\n   1V8 LDO/VANA LDO/VBAT"
 		(at 180.34 154.94 0)
 		(effects
 			(font
@@ -397,7 +397,7 @@
 		)
 		(uuid a1f44efb-de91-4a03-9244-27eb25c34466)
 	)
-	(text "T1 端子\nKF2EDGR x2"
+	(text "预留"
 		(at 114.3 105.41 0)
 		(effects
 			(font
@@ -410,7 +410,7 @@
 		)
 		(uuid b5b9a2ef-fdb6-4b01-bc96-9163c6281a80)
 	)
-	(text "2路TSN\n交换机\nP1/P3:T1"
+	(text "以太网\n已删除"
 		(at 38.1 160.02 0)
 		(effects
 			(font

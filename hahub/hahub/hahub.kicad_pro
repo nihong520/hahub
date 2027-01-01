@@ -642,12 +642,7 @@
       "VDD_SOC": "rgb(255, 93, 124)"
     },
     "netclass_assignments": {},
-    "netclass_patterns": [
-      {
-        "netclass": "MII",
-        "pattern": "/HAHUB MAINENTRY/*-TSN-*/T1_*"
-      }
-    ]
+    "netclass_patterns": []
   },
   "pcbnew": {
     "last_paths": {
@@ -890,14 +885,6 @@
     [
       "640904f5-3865-4197-986a-d9cae93179b5",
       "20-CAN7"
-    ],
-    [
-      "a7954fe4-ba93-4956-94e3-ae1db24a196c",
-      "24-TSN-P1-T1"
-    ],
-    [
-      "e9e00b37-10a8-45fd-b547-add61cdb7ccb",
-      "26-TSN-P3-T1"
     ]
   ],
   "text_variables": {},
